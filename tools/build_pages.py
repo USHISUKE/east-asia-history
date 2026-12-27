@@ -18,11 +18,11 @@ def site_url(s):
  if u.scheme!='https' or not re.fullmatch(r'[A-Za-z0-9-]+\.github\.io',u.netloc) or u.query or u.fragment or not re.fullmatch(r'/(?:[A-Za-z0-9_.-]+/)?',u.path or '/') or '..' in u.path:raise ValueError('Use https://OWNER.github.io/REPOSITORY/ (no custom domain/query/fragment)')
  return 'https://'+u.netloc+(u.path or '/')
 def hash_file(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-def ensure_safe(doc):
+def ensure_safe(doc,map_page=False):
  for x in doc.xpath('//*'):
   tag=x.tag.lower() if isinstance(x.tag,str) else ''
   if tag in ('iframe','object','embed','base','svg','math'):raise ValueError('Unexpected active element '+tag)
-  if tag=='script' and (x.get('src')!='/app.js' or (x.text or '').strip()):raise ValueError('Unexpected script')
+  if tag=='script' and (x.get('src') not in ({'/app.js','/geography.js','/vendor/leaflet/leaflet.js'} if map_page else {'/app.js'}) or (x.text or '').strip()):raise ValueError('Unexpected script')
   for k,v in x.attrib.items():
    if k.lower().startswith('on') or k.lower() in ('srcdoc','style'):raise ValueError('Unexpected active attribute '+k)
    if k.lower() in ('href','src','action','formaction') and re.match(r'\s*(javascript|vbscript|data):',v,re.I):raise ValueError('Unexpected URI scheme '+v)
@@ -39,6 +39,7 @@ def build(url,sha,strict):
  DIST.mkdir()
  for p in (ROOT/'assets').iterdir():
   if p.is_file():shutil.copyfile(p,DIST/p.name)
+  elif p.name=='vendor':shutil.copytree(p,DIST/p.name)
  subprocess.run([sys.executable,'build.py'],cwd=ROOT,check=True,env={**os.environ,'PYTHONDONTWRITEBYTECODE':'1','PYTHONUTF8':'1'})
  rows=extract(DIST);baseline=json.loads((ROOT/'baseline/records.json').read_text(encoding='utf-8'))
  counts=validate(rows,baseline,{k:v['original_sha256'] for k,v in baseline.items()})
@@ -55,12 +56,14 @@ def build(url,sha,strict):
  htmlfiles=sorted(DIST.rglob('*.html'))
  for p in htmlfiles:
   doc=html.parse(str(p),html.HTMLParser(encoding='utf-8')).getroot()
-  ensure_safe(doc)
   rel=p.relative_to(DIST).as_posix()
+  ensure_safe(doc,rel=='map.html')
   head=doc.xpath('./head')[0]
   if head.xpath('./link[@rel="icon"]/@href')!=['/favicon.ico','/favicon-32.png'] or head.xpath('./link[@rel="apple-touch-icon"]/@href')!=['/apple-touch-icon.png'] or doc.xpath('//a[@class="brand"]/img[@class="emblem"]/@src')!=['/icon-192.png']:
    raise ValueError('Missing shared header/favicon assets: '+rel)
-  head.insert(1,html.Element('meta',{'http-equiv':'Content-Security-Policy','content':POLICY.format(goatcounter=counter)}))
+  policy=POLICY.format(goatcounter=counter)
+  if rel=='map.html':policy=policy.replace("img-src 'self' data:;","img-src 'self' data: https://tile.openstreetmap.org;")
+  head.insert(1,html.Element('meta',{'http-equiv':'Content-Security-Policy','content':policy}))
   head.append(html.Element('script',{'src':'/count.js','data-goatcounter':counter,'async':'async'}))
   for node in doc.xpath('//*[@href or @src or @action]'):
    for attr in ('href','src','action'):
@@ -107,6 +110,11 @@ def build(url,sha,strict):
   for h in root.xpath('//@href|//@src|//@action'):
    if h:check(h,current)
  for row in data:check(row['url'],'search.html')
+ geo=json.loads((DIST/'geography-data.json').read_text(encoding='utf8'))
+ if {r['id'] for r in geo['articles']}!={r['id'] for r in rows}:raise ValueError('geography article IDs differ')
+ for row in geo['articles']:
+  row['url']=root_href(row['url'],prefix);check(row['url'],'map.html')
+ (DIST/'geography-data.json').write_text(json.dumps(geo,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf8',newline='\n')
  # All files except the manifest itself; compare its bytes separately during deployment checks.
  files={p.relative_to(DIST).as_posix():hash_file(p) for p in sorted(DIST.rglob('*')) if p.is_file()}
  manifest={'schema':1,'commit_sha':sha,'site_url':url,'files':files,'record_count':len(rows),'counts':dict(counts),'records':{r['id']:{'original_sha256':r['original_sha256'],'content_sha256':record_hash(r),'review_sha256':record_hash({**r,'related_urls':re.sub(r'(/person/[^"#]+)#event-\d+',r'\1',r['related_urls'])})} for r in rows}}

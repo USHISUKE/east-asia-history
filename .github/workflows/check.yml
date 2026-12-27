@@ -22,4 +22,7 @@ jobs:
           python -m pip install --require-hashes --only-binary=:all: -r requirements-ci.txt
       - run: python tools/check_records.py
       - run: node --check assets/app.js
+      - run: node --check assets/geography.js
       - run: python tools/build_pages.py --site-url https://example.github.io/east-asia-history/ --release-sha "$GITHUB_SHA"
+      - run: python tools/check_geography.py
+      - run: node tools/check_map_logic.cjs

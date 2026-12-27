@@ -205,3 +205,25 @@ footer nav{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
 .site-copyright a:hover{color:var(--accent)}
 
 .canonical-site{font-size:.75rem;overflow-wrap:anywhere;margin:.35rem 0 0}
+
+/* Article geography: same presentation and threshold as related people. */
+.geo-related{font-size:14px;margin:10px 0 1px;padding-top:8px;border-top:1px dashed #dce5e2;color:var(--sub)}
+.geo-related span,.geo-related details summary{font-weight:650;color:#44625d}
+.geo-related span{margin-right:4px}
+.geo-related details summary{cursor:pointer;min-height:32px}
+.geo-related details div{margin-top:4px}
+.article-map-row{display:flex;justify-content:flex-end;margin:0 0 4px}
+.article-map-button{display:inline-flex;align-items:center;justify-content:center;padding:3px 10px;min-height:32px;border:1px solid #cbd8d5;border-radius:5px;color:#285b58;background:#f6f9f7;text-decoration:none;font-size:13px;font-weight:600}
+.article-map-button:hover,.article-map-button:focus-visible{background:#e6f0eb}
+.tab-scroll-shell{position:relative}
+.tab-scroll-hint{display:none}
+@media(max-width:760px){
+ .tab-scroll-shell .nav{margin-inline:15px;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+ .tab-scroll-shell .nav::-webkit-scrollbar{display:none}
+ .tab-scroll-hint{display:grid;position:absolute;top:0;bottom:0;width:15px;place-items:center;color:rgba(226,239,234,.62);font-size:13px;font-weight:400;pointer-events:none;visibility:hidden;user-select:none}
+ .tab-scroll-hint-left{left:0}.tab-scroll-hint-right{right:0}
+ .tab-scroll-shell.can-scroll-left .tab-scroll-hint-left,.tab-scroll-shell.can-scroll-right .tab-scroll-hint-right{visibility:visible}
+ .article-map-button{min-height:38px}
+}
+.article-map-row{float:right;margin:0 0 5px 8px;position:relative;z-index:1}
+article:has(>.article-map-row)>.recordtop{overflow:hidden}

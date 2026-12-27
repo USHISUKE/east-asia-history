@@ -105,3 +105,11 @@ if(peopleGrid&&personQuery&&personContext&&personCount){
  filterPeople();
  fetch(sitePath('variants.json')).then(r=>r.ok?r.json():{}).then(v=>{map=v;filterPeople()}).catch(()=>{});
 }
+
+// Navigation swipe hints: only the sides with more tabs, never intercept touches.
+document.querySelectorAll('.tab-scroll-shell').forEach(shell=>{
+ const nav=shell.querySelector('.nav');if(!nav)return;
+ const update=()=>{shell.classList.toggle('can-scroll-left',nav.scrollLeft>2);shell.classList.toggle('can-scroll-right',nav.scrollLeft+nav.clientWidth<nav.scrollWidth-2)};
+ const active=nav.querySelector('[aria-current="page"]');if(active&&nav.scrollWidth>nav.clientWidth)nav.scrollLeft=Math.max(0,active.offsetLeft-(nav.clientWidth-active.offsetWidth)/2);
+ nav.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);if(typeof ResizeObserver!=='undefined')new ResizeObserver(update).observe(nav);update();
+});
