@@ -30,6 +30,7 @@ def jp(a):
     return re.sub(r'^日本語(?:（内容訳）)?\s*[：:]\s*','',txt(ps[0])) if ps else ''
 def group_id(a):
     i=a.get('id')
+    if a.get('data-region'):return a.get('data-region')
     if i in SUPP:return SUPP[i]
     if i.startswith(('C','U')):return 'china'
     if i.startswith('P'):return 'peoples'
@@ -88,8 +89,9 @@ def add_person_links(doc,PERSONS):
     return len(back),sum(map(len,back.values()))
 
 def build_indexes(doc,where,save,search,PERSONS):
-    arts=[a for a in doc.xpath('//article[@id][.//*[@class="original"]]') if a.get('id') in where]
-    assert len(arts)==405 and len({a.get('id') for a in arts})==405
+    arts=doc.xpath('//article[@id][.//*[@class="original"]]')
+    assert all(a.get('id') in where for a in arts),[a.get('id') for a in arts if a.get('id') not in where]
+    assert len({a.get('id') for a in arts})==len(arts)
     by_id={a.get('id'):a for a in arts}
     by_group={g:[a for a in arts if group_id(a)==g] for g,_ in GROUPS}
     counts={g:len(v) for g,v in by_group.items()}

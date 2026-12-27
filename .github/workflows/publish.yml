@@ -3,6 +3,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      approved_removals:
+        description: '削除を認める記事ID（空白区切り。通常は空欄）'
+        required: false
+        default: ''
 permissions:
   contents: read
 concurrency:
@@ -35,6 +40,8 @@ jobs:
           python tools/build_pages.py --site-url "$SITE_URL" --release-sha "$GITHUB_SHA"
       - name: Compare to active successful deployment
         shell: bash
+        env:
+          APPROVED_REMOVALS: ${{ inputs.approved_removals }}
         run: |
           set -euo pipefail
           prev="$(python tools/latest_deployment.py --allow-none)"
@@ -48,7 +55,7 @@ jobs:
             "$RUNNER_TEMP/previous-venv/bin/python" -m pip install --require-hashes --only-binary=:all: -r requirements-ci.txt
             "$RUNNER_TEMP/previous-venv/bin/python" tools/build_pages.py --site-url "$SITE_URL" --release-sha "$prev"
             cd "$GITHUB_WORKSPACE"
-            python tools/release_summary.py dist/integrity.json "$RUNNER_TEMP/previous-site/dist/integrity.json" | tee -a "$GITHUB_STEP_SUMMARY"
+            python tools/release_summary.py dist/integrity.json "$RUNNER_TEMP/previous-site/dist/integrity.json" --approve-removals "$APPROVED_REMOVALS" | tee -a "$GITHUB_STEP_SUMMARY"
           fi
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:

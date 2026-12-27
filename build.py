@@ -12,6 +12,7 @@ from photo_audit import apply_photo_audit, PHOTO_HISTORY
 from biography_audit import apply_biography_audit, HISTORY as BIO_HISTORY
 from shirai_audit import apply_shirai
 from goguryeo_stele import apply_stele
+from new_records import apply_new_records
 from indexes import add_person_links, build_indexes
 from people_full import catalog
 ROOT=Path(__file__).resolve().parent
@@ -31,7 +32,8 @@ print(json.dumps(photo_results,ensure_ascii=False))
 print(json.dumps(apply_biography_audit(doc),ensure_ascii=False))
 shirai_results=apply_shirai(doc)
 print(json.dumps(shirai_results,ensure_ascii=False))
-stele_units=apply_stele(doc)
+apply_stele(doc)
+apply_new_records(doc)
 TITLE='中国・朝鮮史料対照年表 後漢から西晋の統一まで（168～280年）'
 # Retain original historic record text exactly; neutral wording only in editorial prose.
 repls={
@@ -67,7 +69,6 @@ doc.xpath('//*[@id="sources"]')[0].append(html.fragment_fromstring('<section cla
 
 # The Japanese body is already distinct from the collapsible original; omit repeated visual labels.
 translation_prefix=re.compile(r'^\s*日本語(?:（内容訳）)?\s*[：:]\s*')
-translation_count=0
 for para in doc.xpath('//article[@id]/p'):
     label=translation_prefix.match(para.text_content())
     if not label:continue
@@ -81,8 +82,10 @@ for para in doc.xpath('//article[@id]/p'):
         para.text=(para.text or '').lstrip()
     assert para.text_content()==before[label.end():],before
     para.set('class',(para.get('class','')+' translation').strip())
-    translation_count+=1
-assert translation_count==380+shirai_results["new_originals"]+stele_units,translation_count
+# Every record with an original has exactly one Japanese translation, and no other article has one.
+for a in doc.xpath('//article[@id]'):
+    has_original=bool(a.xpath('.//*[@class="original"]'))
+    assert len(a.xpath('./p[contains(concat(" ",normalize-space(@class)," ")," translation ")]'))==int(has_original),a.get('id')
 
 def get(i):return doc.xpath('//*[@id=$i]',i=i)[0]
 def outer(e):return html.tostring(e,encoding='unicode',method='html',with_tail=False)
@@ -190,7 +193,7 @@ legend=outer(process(get('dating')))
 total_originals=sum(original_counter(doc).values())
 intro=f'''<section class="intro"><h1>中国・朝鮮史料対照年表<span class="title-sub">後漢から西晋の統一まで（168～280年）</span></h1><p class="lead">後漢霊帝即位から西晋の統一まで、高句麗を軸に中国・新羅・百済と周辺諸族・諸国の動向を対照します。</p><div class="facts"><div><strong>113</strong><span>対象年数</span></div><div><strong>{total_originals}</strong><span>漢文原文収録単位</span></div><div><strong>5</strong><span>対照列</span></div></div><div class="primary-actions">{jump()}<a class="button" href="/year/168.html">168年から読む</a></div></section>'''
 
-body=intro+'<section class="panel"><h2>主要な年</h2><div class="keylist">'+''.join(f'<a href="/year/{y}.html"><b>{y}年</b><span>{escape(t)}</span></a>' for y,t in points)+'</div></section><section class="panel"><h2>年一覧</h2>'+years+'</section><section class="panel"><h2>関連史料・研究</h2><div class="linklist">'+''.join(f'<a href="{p}"><b>{t}</b><span>{s}</span></a>' for p,t,s in [('/undated.html','中国・周辺の年代不詳記事',f'{len(units)}件・年代分類別'),('/source-index.html','史料索引','五分野・書名と巻・主題別'),('/people.html','人物索引',f'{len(people)}人・読み順'),('/korean-supp.html','三国史記の補遺','国別9件'),('/supp-other.html','その他の朝鮮史料','三国遺事1件'),('/issues.html','主要論点・異説','13件'),('/research.html','先行研究','関連研究・照合'),('/genealogy.html','史料系統','成立・出典の関係'),('/calendar.html','紀年・暦法','年次・暦日換算の定義と典拠'),('/sources.html','出典・収録方針','原典へのリンク'),('/audit.html','調査監査','東洋文庫版・列伝の照合と確認範囲'),('/history.html','更新履歴','改訂記録')])+'</div></section>'+legend
+body=intro+'<section class="panel"><h2>主要な年</h2><div class="keylist">'+''.join(f'<a href="/year/{y}.html"><b>{y}年</b><span>{escape(t)}</span></a>' for y,t in points)+'</div></section><section class="panel"><h2>年一覧</h2>'+years+'</section><section class="panel"><h2>関連史料・研究</h2><div class="linklist">'+''.join(f'<a href="{p}"><b>{t}</b><span>{s}</span></a>' for p,t,s in [('/undated.html','中国・周辺の年代不詳記事',f'{len(units)}件・年代分類別'),('/source-index.html','史料索引','五分野・書名と巻・主題別'),('/people.html','人物索引',f'{len(people)}人・読み順'),('/korean-supp.html','三国史記の補遺',f'国別{len(get("korean-supp").xpath("./article"))}件'),('/supp-other.html','その他の朝鮮史料',f'{len(get("supp-other").xpath("./article"))}件'),('/issues.html','主要論点・異説','13件'),('/research.html','先行研究','関連研究・照合'),('/genealogy.html','史料系統','成立・出典の関係'),('/calendar.html','紀年・暦法','年次・暦日換算の定義と典拠'),('/sources.html','出典・収録方針','原典へのリンク'),('/audit.html','調査監査','東洋文庫版・列伝の照合と確認範囲'),('/history.html','更新履歴','改訂記録')])+'</div></section>'+legend
 save('index.html','年一覧',body)
 # Date category overview and pagination.
 cat_names={'A':'年明記','B':'年代幅・在位期間等','C':'先行研究による比定','D':'地誌・制度・風俗','E':'年代不明・範囲不確実'}
