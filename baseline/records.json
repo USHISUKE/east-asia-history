@@ -1,0 +1,2432 @@
+{
+  "C059": {
+    "original_sha256": "69953e046dde2cf64c854e06bf551d649eb36432f1c9b8c9c1045bb0291cf117",
+    "fixed_path": "/year/168.html#C059",
+    "description": "正月庚子、霊帝が12歳で即位し建寧に改元。",
+    "source": "後漢書 巻8 孝霊帝紀・建寧元年正月"
+  },
+  "K-GOG-168-01": {
+    "original_sha256": "74cf663fb01e7e8f8f9501f6c93406fde6c2b8783c0e07217c7dc2fbf9725c47",
+    "fixed_path": "/year/168.html#K-GOG-168-01",
+    "description": "漢の玄菟太守耿臨が攻め、軍数百人が殺された。王は降り玄菟への所属を求めた。",
+    "source": "三国史記 巻16 高句麗本紀 第四・新大王"
+  },
+  "K-SILLA-168-01": {
+    "original_sha256": "2e0c141cc8dca2b934c9c8024fff3fea18ab536e7c9085409270351bed534fdc",
+    "fixed_path": "/year/168.html#K-SILLA-168-01",
+    "description": "夏4月、伊飡継元が死去。興宣を伊飡とした。",
+    "source": "三国史記 巻2 新羅本紀 第二・阿達羅尼師今"
+  },
+  "P001": {
+    "original_sha256": "b81218211027e6a397fcff78107ce06897bf8c0c1c88243a6a9dd1392453b810",
+    "fixed_path": "/year/168.html#P001",
+    "description": "12月、鮮卑と濊貊が幽州・并州を侵した。",
+    "source": "後漢書 巻8 孝霊帝紀・建寧元年12月"
+  },
+  "C060": {
+    "original_sha256": "c9b6934af2cf388839b6a1fa76eab4a9a1197cce3d6df92ce197756d81cd7e16",
+    "fixed_path": "/year/169.html#C060",
+    "description": "玄菟太守耿臨が高句麗を討ち、伯固は降服して玄菟への所属を願った。",
+    "source": "後漢書 巻85 東夷列伝・高句驪・建寧二年"
+  },
+  "C061": {
+    "original_sha256": "63f817043abc6b08ee35d094640b9bfa7740d749f61f8c4bd190738df43f4a0a",
+    "fixed_path": "/year/169.html#C061",
+    "description": "耿臨が討ち、伯固は降って遼東に所属。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・高句麗・建寧二年"
+  },
+  "K-GOG-169-01": {
+    "original_sha256": "d75522f1ca595fb6af1dcc7a31c254508c38befb9bc3ee6dd10cb5afb37fb3f0",
+    "fixed_path": "/year/169.html#K-GOG-169-01",
+    "description": "王は大加優居・主簿然人らに兵を率いさせ、玄菟太守公孫度を助けて富山の賊を討たせた。",
+    "source": "三国史記 巻16 高句麗本紀 第四・新大王"
+  },
+  "P002": {
+    "original_sha256": "42fb120063b171fb5ac24d4b82dd38a375adb06e8c585699c6ab8ffe4bcf1c85",
+    "fixed_path": "/year/169.html#P002",
+    "description": "鮮卑が并州を侵した。",
+    "source": "後漢書 巻8 孝霊帝紀・建寧二年11月"
+  },
+  "K-BAEKJE-170-01": {
+    "original_sha256": "94d3d53a8678cc3a91f13053eb1a3b80478fdc4c62b09c54ca3eaec41fa83913",
+    "fixed_path": "/year/170.html#K-BAEKJE-170-01",
+    "description": "春3月丙寅晦、日食。冬10月、出兵し新羅の辺境を侵した。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-SILLA-170-01": {
+    "original_sha256": "e30959cf1e5f6a618ce2b0ed40e2912cb0758f0b417ce42a7ff14184e4106dca",
+    "fixed_path": "/year/170.html#K-SILLA-170-01",
+    "description": "春2月、始祖廟を修築。秋7月、京師で地震、霜・雹が穀物を害す。冬10月、百済が辺境を侵した。",
+    "source": "三国史記 巻2 新羅本紀 第二・阿達羅尼師今"
+  },
+  "K-SILLA-171-01": {
+    "original_sha256": "5c538624d234989f1dff10a305eee548eb292feda52f64d620d4f9cb15dca89b",
+    "fixed_path": "/year/171.html#K-SILLA-171-01",
+    "description": "春、穀物が高騰し民が飢えた。",
+    "source": "三国史記 巻2 新羅本紀 第二・阿達羅尼師今"
+  },
+  "P003": {
+    "original_sha256": "51fa0d2b5c1bfafdc0df771350b18fd44162e76f438079f17bf9ec78c388d501",
+    "fixed_path": "/year/171.html#P003",
+    "description": "冬、鮮卑が并州を侵した。",
+    "source": "後漢書 巻8 孝霊帝紀・建寧四年冬"
+  },
+  "K-GOG-172-01": {
+    "original_sha256": "375f64ef472d5e377853c557e49081e5ddca301d33bf507ee585e784398c02cd",
+    "fixed_path": "/year/172.html#K-GOG-172-01",
+    "description": "冬11月、漢軍が来襲。群臣は険しい地形を利用した迎撃を主張したが、明臨答夫は漢の兵力と遠征軍の補給負担を指摘し、守備を固め食糧を敵に与えず疲弊を待つ策を提案した。王は籠城を選んだ。漢軍は攻略できず撤退し、答夫が追撃して坐原で勝利。王は坐原・質山を食邑として与えた。",
+    "source": "三国史記 巻16 高句麗本紀 第四・新大王"
+  },
+  "K-GOG-172-02": {
+    "original_sha256": "05848c4d16ee4c79a79796af161ab08ea68d58341f1cd9bda20aee4eeda0f530",
+    "fixed_path": "/year/172.html#K-GOG-172-02",
+    "description": "後漢の玄菟郡太守・耿臨が大軍を発して高句麗を攻めようとした。王が戦うか守るかを諮ると、群臣は険しい地形を利用して迎撃するよう主張した。明臨答夫は漢軍の強さと遠距離の補給負担を指摘し、守備を固め、敵に食糧を得させず疲弊を待つよう進言。王が採用すると漢軍は攻略できず、飢えて撤退した。答夫は坐原で漢軍を破り、王から坐原・質山を食邑として与えられた。",
+    "source": "三国史記 巻45 列伝第五・明臨答夫伝"
+  },
+  "K-SILLA-172-01": {
+    "original_sha256": "1b38e38b2dfc308afa4905e70ddec7228db82f84b3ef54712113b783458c52b3",
+    "fixed_path": "/year/172.html#K-SILLA-172-01",
+    "description": "春1月、仇道を波珍飡、仇須兮を一吉飡とした。2月に始祖廟で祭祀。都で疫病が流行。",
+    "source": "三国史記 巻2 新羅本紀 第二・阿達羅尼師今"
+  },
+  "P004": {
+    "original_sha256": "42fb120063b171fb5ac24d4b82dd38a375adb06e8c585699c6ab8ffe4bcf1c85",
+    "fixed_path": "/year/172.html#P004",
+    "description": "鮮卑が并州を侵した。",
+    "source": "後漢書 巻8 孝霊帝紀・熹平元年12月"
+  },
+  "K-SILLA-173-01": {
+    "original_sha256": "12f701f45df1be94134f9ea7e604cbaf214a58fa2491efc37b9d39c6642c8ef4",
+    "fixed_path": "/year/173.html#K-SILLA-173-01",
+    "description": "夏5月、倭の女王卑弥乎が使者を遣わして来聘した。",
+    "source": "三国史記 巻2 新羅本紀 第二・阿達羅尼師今"
+  },
+  "P005": {
+    "original_sha256": "b246914236f00e11eee0608f02cda5cc5f63cdc12bf84500b924c53937cf1d86",
+    "fixed_path": "/year/173.html#P005",
+    "description": "鮮卑が幽州・并州を侵した。",
+    "source": "後漢書 巻8 孝霊帝紀・熹平二年12月"
+  },
+  "K-SILLA-174-01": {
+    "original_sha256": "44a15d20f0d7760ef85bbe34e6278b0f145667d2a0aec1b2f0d94503744691cf",
+    "fixed_path": "/year/174.html#K-SILLA-174-01",
+    "description": "春1月、土が降った。2月に旱魃、井戸・泉が涸れた。",
+    "source": "三国史記 巻2 新羅本紀 第二・阿達羅尼師今"
+  },
+  "P006": {
+    "original_sha256": "3a2c36f4614d544ab825ddfa55258a15f7987895ca9c0e81ab2325ccf20d3ec9",
+    "fixed_path": "/year/174.html#P006",
+    "description": "夫餘国が使者を遣わし貢献した。",
+    "source": "後漢書 巻8 孝霊帝紀・熹平三年春正月"
+  },
+  "P007": {
+    "original_sha256": "2d3508fb14a527710bcf9331893d8eec5f296b16727c88cf06abdc91ee2d1ef4",
+    "fixed_path": "/year/174.html#P007",
+    "description": "鮮卑が北地を侵し夏育が撃破。鮮卑はさらに并州を侵した。",
+    "source": "後漢書 巻8 孝霊帝紀・熹平三年12月"
+  },
+  "P015": {
+    "original_sha256": "c8992de110bb1151f19d2baab9e4b378647ef115d5311e2f5d29e0cba82ad277",
+    "fixed_path": "/year/174.html#P015",
+    "description": "夫餘は再び上表し貢献した。",
+    "source": "後漢書 巻85 東夷列伝・夫餘国・熹平三年"
+  },
+  "P016": {
+    "original_sha256": "4dcb8935e7183965bb0c961a0d270fc36cd5ec5f7e724fa3baddb5bb69bcf768",
+    "fixed_path": "/year/174.html#P016",
+    "description": "鮮卑が北地に入り、夏育が休著屠各を率いて撃破し護烏桓校尉に昇進。",
+    "source": "後漢書 巻90 烏桓鮮卑列伝・鮮卑・熹平三年冬"
+  },
+  "P008": {
+    "original_sha256": "69bd4ab95f5c1d8d6a8560619b2a9a2e1fe33f891ed58b2eb3a24cb8a035e4cf",
+    "fixed_path": "/year/175.html#P008",
+    "description": "鮮卑が幽州を侵した。",
+    "source": "後漢書 巻8 孝霊帝紀・熹平四年5月"
+  },
+  "K-GOG-176-01": {
+    "original_sha256": "74c457e36c5d7f25707b739d3a2d600927e1fbfcc584451e380d61926ffd60b2",
+    "fixed_path": "/year/176.html#K-GOG-176-01",
+    "description": "春1月、群臣が太子を立てるよう求め、3月に王子男武を王太子とした。",
+    "source": "三国史記 巻16 高句麗本紀 第四・新大王"
+  },
+  "P009": {
+    "original_sha256": "ca6296552d0406a6293f6baa6c6c9b1e7446d236b0a8d74e4a13fc3469aeb766",
+    "fixed_path": "/year/176.html#P009",
+    "description": "鮮卑が幽州を侵した。",
+    "source": "後漢書 巻8 孝霊帝紀・熹平五年是歳"
+  },
+  "P010": {
+    "original_sha256": "05350445c2786bcec74ef7a3b48cca09d01363f866fd46ab58320825f3d172a6",
+    "fixed_path": "/year/177.html#P010",
+    "description": "鮮卑が三辺を侵す。8月、漢の田晏・臧旻・夏育らが鮮卑を討つが大敗。12月に鮮卑が遼西を侵した。",
+    "source": "後漢書 巻8 孝霊帝紀・熹平六年夏4月・8月・12月"
+  },
+  "P017": {
+    "original_sha256": "bb73cccc0acdcc3bd4f8431555f0aefa33e210e5bd2429058d298ae21db6f86c",
+    "fixed_path": "/year/177.html#P017",
+    "description": "蔡邕の反対を退け漢は鮮卑を討ったが、檀石槐の三部が対抗して漢軍は大敗。三将は処罰された。冬、鮮卑が遼西を侵した。",
+    "source": "後漢書 巻90 烏桓鮮卑列伝・鮮卑・熹平六年"
+  },
+  "P018": {
+    "original_sha256": "0f9609651ffc50043e36cd64858eb59ad2721429793d784e0cf5993cecb2c87d",
+    "fixed_path": "/year/177.html#P018",
+    "description": "三将の遠征を檀石槐が撃退した。帰還した兵馬は十分の一とする。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・鮮卑 裴注引魏書・熹平六年"
+  },
+  "K-GOG-178-01": {
+    "original_sha256": "abb5702915cabd51419b3a0dcc5994e6e69203c753a4838a09507b2ea88fad70",
+    "fixed_path": "/year/178.html#K-GOG-178-01",
+    "description": "冬10月丙子晦、日食。",
+    "source": "三国史記 巻16 高句麗本紀 第四・新大王"
+  },
+  "P011": {
+    "original_sha256": "95b98b6815eff9c6b4e17f3e0c8a95dbab1910a2b5465ee2b8a8f762c3c8f180",
+    "fixed_path": "/year/178.html#P011",
+    "description": "鮮卑が酒泉を侵した。",
+    "source": "後漢書 巻8 孝霊帝紀・光和元年是歳"
+  },
+  "K-GOG-179-01": {
+    "original_sha256": "e2dac5cace72d9aafa2ad13319eb75d1920b82367e29f2436f1d116866be7914",
+    "fixed_path": "/year/179.html#K-GOG-179-01",
+    "description": "秋9月、国相明臨答夫が113歳で死去。王は自ら弔い7日間朝廷を休み、質山に礼をもって葬り守墓20家を置いた。冬12月、王が薨じ故国谷に葬られ新大王と号した。",
+    "source": "三国史記 巻16 高句麗本紀 第四・新大王"
+  },
+  "K-GOG-179-02": {
+    "original_sha256": "dbae92aa7589e4cfee052f1766ef8d7a02f083e04a15b9dbd32b85d4e3dc0948",
+    "fixed_path": "/year/179.html#K-GOG-179-02",
+    "description": "新大王15年秋9月、明臨答夫が113歳で死去した。王は自ら弔問して悲しみ、7日間朝会を休んだ。礼に従って質山に葬り、墓を守る20家を置いた。",
+    "source": "三国史記 巻45 列伝第五・明臨答夫伝"
+  },
+  "P012": {
+    "original_sha256": "b246914236f00e11eee0608f02cda5cc5f63cdc12bf84500b924c53937cf1d86",
+    "fixed_path": "/year/179.html#P012",
+    "description": "鮮卑が幽州・并州を侵した。",
+    "source": "後漢書 巻8 孝霊帝紀・光和二年12月"
+  },
+  "K-GOG-180-01": {
+    "original_sha256": "67e67d534c249d5efda00d37c6cdedadcfc1f65973e0ae820b1cfe7c30d2ace8",
+    "fixed_path": "/year/180.html#K-GOG-180-01",
+    "description": "春2月、妃于氏を王后とする。椽那部の于素の娘。秋9月、王が卒本へ行き始祖廟を祭る。",
+    "source": "三国史記 巻16 高句麗本紀 第四・故国川王"
+  },
+  "P013": {
+    "original_sha256": "542df47d547f2418c22b03ea4ffc9acbf61974467c62113577ccea16b0eb1b3c",
+    "fixed_path": "/year/180.html#P013",
+    "description": "鮮卑が幽州・并州を侵した。",
+    "source": "後漢書 巻8 孝霊帝紀・光和三年冬閏月"
+  },
+  "P014": {
+    "original_sha256": "b246914236f00e11eee0608f02cda5cc5f63cdc12bf84500b924c53937cf1d86",
+    "fixed_path": "/year/181.html#P014",
+    "description": "鮮卑が幽州・并州を侵した。",
+    "source": "後漢書 巻8 孝霊帝紀・光和四年冬10月"
+  },
+  "K-GOG-182-01": {
+    "original_sha256": "a8ce197f64cb8dc8b12d7bd2d52d91a6ccbfc22c6e115773ad6a29807eadc1e9",
+    "fixed_path": "/year/182.html#K-GOG-182-01",
+    "description": "春3月甲寅の夜、蛇のような赤気が太微を貫く。秋7月、太微に彗星が現れる。",
+    "source": "三国史記 巻16 高句麗本紀 第四・故国川王"
+  },
+  "K-GOG-184-01": {
+    "original_sha256": "148361a5c7ae84b3e1b2902763735a209f636749a1790fc2df340143c62d3f86",
+    "fixed_path": "/year/184.html#K-GOG-184-01",
+    "description": "後漢の遼東太守が侵攻。王子罽須が迎撃するが勝てず、王が精鋭騎兵を率い坐原で漢軍を破り、斬首が山のように積み重なったと記す。",
+    "source": "三国史記 巻16 高句麗本紀 第四・故国川王"
+  },
+  "K-SILLA-184-01": {
+    "original_sha256": "8a930ef528eec708fb0ccef0c5702d978ccc727ee226ff1191e3035c6f87582a",
+    "fixed_path": "/year/184.html#K-SILLA-184-01",
+    "description": "31年春3月、王が薨去。",
+    "source": "三国史記 巻2 新羅本紀 第二・阿達羅尼師今"
+  },
+  "K-SILLA-184-02": {
+    "original_sha256": "9755996a8a9be3bf4cbcc9a3327fedaa2d894ece8ed598c5e2e82ac6b2f242c4",
+    "fixed_path": "/year/184.html#K-SILLA-184-02",
+    "description": "伐休（別名発暉）が即位。昔姓。脱解王の子・仇鄒角干の子で、母は金氏只珍内礼夫人。阿達羅王に子がなく、国人が擁立。風雲から洪水・旱魃や豊凶を予知し、人の邪正も見抜くため、聖人と称された。",
+    "source": "三国史記 巻2 新羅本紀 第二・伐休尼師今"
+  },
+  "K-SILLA-185-01": {
+    "original_sha256": "0accdc38268fb7c92c17f15524400aa771fa989c7ce0247da2811529e7da6c6d",
+    "fixed_path": "/year/185.html#K-SILLA-185-01",
+    "description": "春正月、王が始祖廟を親祭し、大赦。2月、波珍飡仇道と一吉飡仇須兮を左右軍主に任じ、召文国を討つ。軍主の名称が始まる。",
+    "source": "三国史記 巻2 新羅本紀 第二・伐休尼師今"
+  },
+  "K-SILLA-185-02": {
+    "original_sha256": "dc32d90db8aaa4e7dcaa6209353310878fb99b6858dba75625d515b8a19aa71a",
+    "fixed_path": "/year/185.html#K-SILLA-185-02",
+    "description": "聞韶郡はもと召文国で、景徳王が改名し、編纂時には義城府。召文国の征服年は本紀185年。地理志はその年を明記しないため参考として収録。",
+    "source": "三国史記 巻34 雑志 第三（地理一）・聞韶郡"
+  },
+  "K-BAEKJE-186-01": {
+    "original_sha256": "f700938e641526943ae2ed66c5bb7e64d7773972febd017d6524fa3b625a3402",
+    "fixed_path": "/year/186.html#K-BAEKJE-186-01",
+    "description": "冬10月、雲がないのに雷。西北に彗星が現れ20日で消滅。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-GOG-186-01": {
+    "original_sha256": "efb53efe8e2628ed0bca1ed14f174a071b0831229f237b00c696ff029d883f68",
+    "fixed_path": "/year/186.html#K-GOG-186-01",
+    "description": "夏4月乙卯、熒惑（火星）が心宿に留まる。5月壬辰晦、日食。",
+    "source": "三国史記 巻16 高句麗本紀 第四・故国川王"
+  },
+  "K-SILLA-186-01": {
+    "original_sha256": "0b7906a9ac96f1635edd9f8b7cfd2ff61791dfb0b47a71484e09d7795ac4faf2",
+    "fixed_path": "/year/186.html#K-SILLA-186-01",
+    "description": "春正月、州郡を巡幸し風俗を観察。夏5月壬申晦、日食。秋7月、南新県が嘉禾を献上。",
+    "source": "三国史記 巻2 新羅本紀 第二・伐休尼師今"
+  },
+  "C053": {
+    "original_sha256": "464bfe6afd252e40c7cc48bd8cfe906f3319ebc2ffa4cdfd976b90e00fd49f63",
+    "fixed_path": "/year/187.html#C053",
+    "description": "中平4年、張純らは烏桓の大人と連合して薊を攻め、各地を荒廃させ、百姓を捕らえ、護烏桓校尉箕稠・右北平太守劉政・遼東太守陽終らを殺した。集団は十余万に達したという。",
+    "source": "『後漢書』巻73 劉虞公孫瓚陶謙列伝・劉虞伝・中平四年"
+  },
+  "K-BAEKJE-187-01": {
+    "original_sha256": "fdd872c9f48808f8e5e488ab9697414302bcbb8587e2b039aa91304fd91829ac",
+    "fixed_path": "/year/187.html#K-BAEKJE-187-01",
+    "description": "夏5月、王都の井戸と漢水がすべて涸れる。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-SILLA-187-01": {
+    "original_sha256": "c99fd89086fcc95d5df85bd259c6761d3f6f666562c10b33fce5da261b6efc9e",
+    "fixed_path": "/year/187.html#K-SILLA-187-01",
+    "description": "春3月、州郡に農繁期を奪う土木工事を禁じる。冬10月、北地に深さ1丈の大雪。",
+    "source": "三国史記 巻2 新羅本紀 第二・伐休尼師今"
+  },
+  "P019": {
+    "original_sha256": "26bbe1b0b5c0780bb290dbeba43cef0b9b22948d00802d06ba4397e7b894a892",
+    "fixed_path": "/year/187.html#P019",
+    "description": "張純は丘力居のもとに入り自称王・烏桓の元帥となって四州を侵した。",
+    "source": "後漢書 巻90 烏桓鮮卑列伝・烏桓・中平四年"
+  },
+  "K-BAEKJE-188-01": {
+    "original_sha256": "cddbc02bb483341484a266f26ba811a1093ec88e2afca42a65ab525a018ec999",
+    "fixed_path": "/year/188.html#K-BAEKJE-188-01",
+    "description": "春2月、宮室を修復し、新羅の母山城を攻める。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-SILLA-188-01": {
+    "original_sha256": "877d671bffc67cce6f1b5ae533d95471831cefb982bb8b0533d8981f6a69795f",
+    "fixed_path": "/year/188.html#K-SILLA-188-01",
+    "description": "春2月、百済が母山城を攻撃。波珍飡仇道に出兵して防がせる。",
+    "source": "三国史記 巻2 新羅本紀 第二・伐休尼師今"
+  },
+  "P020": {
+    "original_sha256": "d27ad246b759ec6da538c3982eead53e43d64b4f70bf448e111c12f8ac54027e",
+    "fixed_path": "/year/188.html#P020",
+    "description": "劉虞が幽州牧となり懸賞により張純を殺害させ、北州が平定されたとする。",
+    "source": "後漢書 巻90 烏桓鮮卑列伝・烏桓・中平五年"
+  },
+  "K-BAEKJE-189-01": {
+    "original_sha256": "311cd0f986dc0a8fc7a3fae73eaf96040587a8ceb93bfacaff6549fa1a2ed334",
+    "fixed_path": "/year/189.html#K-BAEKJE-189-01",
+    "description": "夏4月丙午朔、日食。秋7月、狗壌で新羅軍に敗れ、500余人が死亡。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-SILLA-189-01": {
+    "original_sha256": "8e7a53b81dd0a1eb8e40bddd878c48321d1d5972b36515155e726440aec413cd",
+    "fixed_path": "/year/189.html#K-SILLA-189-01",
+    "description": "秋7月、仇道が百済と狗壌で戦い勝利、500余人を殺害または捕虜とした。",
+    "source": "三国史記 巻2 新羅本紀 第二・伐休尼師今"
+  },
+  "K-BAEKJE-190-01": {
+    "original_sha256": "4a49a4c58d5a59281feff8c7f02a4cb22baa786472c66c37e9415f2b0ca5f211",
+    "fixed_path": "/year/190.html#K-BAEKJE-190-01",
+    "description": "秋8月、新羅西境の円山郷を襲い缶谷城を囲む。新羅将仇道が騎兵500で迎撃。百済軍は偽退却して蛙山までおびき寄せ反撃し大勝。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-GOG-190-01": {
+    "original_sha256": "0f35c54d74b9cfb0c6de49578f06a5c613f40107dd9dc06788af975c188aa257",
+    "fixed_path": "/year/190.html#K-GOG-190-01",
+    "description": "秋9月、都に6尺の積雪。中畏大夫・沛者の於畀留と評者の左可慮は王后の親戚として国権を掌握、子弟も権勢を頼みにおごり、他人の子女や田宅を奪って国人の怨みを買った。王が処罰しようとすると左可慮らは四椽那と謀叛を企てる。",
+    "source": "三国史記 巻16 高句麗本紀 第四・故国川王"
+  },
+  "K-SILLA-190-01": {
+    "original_sha256": "30fa7ea0ea457b5493c91c3dee7dc616b370f5905c6bd49435b1982b4649b053",
+    "fixed_path": "/year/190.html#K-SILLA-190-01",
+    "description": "秋8月、百済が西境の円山郷を襲い、缶谷城を包囲。仇道は精鋭騎兵500で迎撃したが、百済軍の偽退却に乗り蛙山まで追って敗北。仇道を缶谷城主に降格し、薛支を左軍主とした。",
+    "source": "三国史記 巻2 新羅本紀 第二・伐休尼師今"
+  },
+  "C054": {
+    "original_sha256": "8e08644154caaf9061756d62136e24024813087e283f218c5bb070f760261c9f",
+    "fixed_path": "/year/191.html#C054",
+    "description": "初平2年、韓馥・袁紹らは幼帝が董卓に迫られ遠く隔たって安否を知らないことから、宗室の年長者である劉虞を擁立しようと議し、前楽浪太守張岐らに議を持参させ尊号を奉ろうとした。獻帝十歳という部分は原注。",
+    "source": "『後漢書』巻73 劉虞公孫瓚陶謙列伝・劉虞伝・初平二年"
+  },
+  "K-BAEKJE-191-01": {
+    "original_sha256": "a0547605d66b21a1cc9c242ed4ab8e7e22473beb6fd8d02ed5ad1dead49d7120",
+    "fixed_path": "/year/191.html#K-BAEKJE-191-01",
+    "description": "秋9月、角・亢に蚩尤旗（彗星に類する星）が現れる。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-GOG-191-01": {
+    "original_sha256": "e411e1c21f99fd30f88615c4fc628a113e6b089f3e66f9b79911ee9c9ecc7ca1",
+    "fixed_path": "/year/191.html#K-GOG-191-01",
+    "description": "夏4月、左可慮らが衆を集め王都を攻撃。王は畿内の軍を召集して平定し、寵愛で官を授け徳により昇進させなかったため民に害を及ぼし王家を揺るがしたのは自分の不明だと述べ、四部に埋もれた賢良を推挙するよう命令。四部は東部の晏留を推薦し、王が国政を委ねようとしたが、晏留は自分の才が足りず、西鴨淥谷左勿村の乙巴素（琉璃王の臣乙素の孫）が剛毅で思慮深く農耕で自活しており、国を治めるには不可欠だと推薦。王はへりくだった言葉と厚礼で招聘し、中畏大夫に任じ、爵位を于台として、薄徳短才の自分を助け民と社稷のために尽力してほしいと求めた。乙巴素は職が事業を成すに足りないことを悟り、賢者に高官を授けて大業を成すよう進言。王はその意を理解し国相に任命して政事を総括させた。朝臣・外戚は新参が旧臣を退けるとして憎むが、王は身分を問わず国相に従わぬ者は一族を罰すると命じた。乙巴素は時に遇わなければ隠れ、遇えば仕えるのが士の常であり、この厚遇を受けて隠遁を思うべきでないと語り、至誠をもって奉公し政治教化を明らかにし賞罰を慎み、民は安んじて内外に事件がなくなった。冬10月、王は晏留の推薦のおかげで諸政が成ったと褒め、大使者に任じた。",
+    "source": "三国史記 巻16 高句麗本紀 第四・故国川王"
+  },
+  "K-GOG-191-02": {
+    "original_sha256": "94e197c1149e896cb8f89c11cb4d5ab1517edeb44173042d452547b6f384c048",
+    "fixed_path": "/year/191.html#K-GOG-191-02",
+    "description": "編者の論：古の明王は賢者を身分に拘らず登用し、疑わずに任用した。殷高宗の傅説、蜀先主の孔明、秦の苻堅の王猛が例である。適材を置いて政教が明らかとなり国が保たれる。王が衆議に動じず乙巴素を抜擢し、さらに推薦者にも賞を与えたのは先王の法にかなうと評する。",
+    "source": "三国史記 巻16 高句麗本紀 第四・故国川王"
+  },
+  "K-GOG-191-03": {
+    "original_sha256": "64431703bc8e061775e4b5eac9d1c327670531e990475ce2642ac6aad21e746b",
+    "fixed_path": "/year/191.html#K-GOG-191-03",
+    "description": "乙巴素は高句麗人。国川王時、外戚の沛者・於畀留、評者・左可慮らが専権し、不義を重ね、民が怨んだ。王が誅殺を考えると左可慮らが反乱し、王は誅罰・流放した。王は寵愛による任官と徳を欠く昇進を自らの責任とし、四部に賢良を求める。四部は東部の晏留を推挙、晏留は西鴨淥谷左勿村の乙巴素（琉璃王の大臣乙素の孫）を推薦した。彼は剛毅・思慮深く不遇のため農耕で自活し、政治に必要な人物とする。王は謙辞と厚礼で招いて中畏大夫に任じ、爵位を于台として尽力を求めたが、乙巴素は任務に足りる官位ではないと判断し、賢者を高官として大業を成すよう求める。王は国相に抜擢し、朝臣・国戚が憎むと命令に従わぬ者は一族を罰すると宣言。乙巴素は時に応じて隠れ、仕えるのが士の常であり、厚遇を受けた以上隠遁できないと語り、至誠で奉公して政教と賞罰を正し民を安んじた。王は晏留の功を認め大使者に任じる。年次は本紀の190～191年に比定。",
+    "source": "三国史記 巻45 列伝 第五・乙巴素伝"
+  },
+  "K-SILLA-191-01": {
+    "original_sha256": "15f3f9a6878ba342cf31559f47cae369518e56841c10e1cf7a1848dcdde47661",
+    "fixed_path": "/year/191.html#K-SILLA-191-01",
+    "description": "秋9月、角・亢（星宿）に蚩尤旗（彗星に類する星）が現れた。",
+    "source": "三国史記 巻2 新羅本紀 第二・伐休尼師今"
+  },
+  "K-SILLA-192-01": {
+    "original_sha256": "e318b784c3276bdbc32543dac977f7dafde5ba9015d0455c1e2d14d9304399b3",
+    "fixed_path": "/year/192.html#K-SILLA-192-01",
+    "description": "春正月、国良を阿飡、述明を一吉飡に任命。3月、都の積雪3尺。夏5月、大水害、山崩れ10余か所。",
+    "source": "三国史記 巻2 新羅本紀 第二・伐休尼師今"
+  },
+  "K-SILLA-193-01": {
+    "original_sha256": "9462371cc5f07e46d0d644e03db524f7751c44c021fe3f6beacc7a44bae7c3e8",
+    "fixed_path": "/year/193.html#K-SILLA-193-01",
+    "description": "春正月甲寅朔、日食。3月、漢祇部の女性が一度に男児4人・女児1人を産む。6月、倭人の大飢饉で食を求めて来た者が1000余人。",
+    "source": "三国史記 巻2 新羅本紀 第二・伐休尼師今"
+  },
+  "K-GOG-194-01": {
+    "original_sha256": "6ef24816688969103c2bc70ab04bdfaedf01db91653ba9949faa80f4250b90c1",
+    "fixed_path": "/year/194.html#K-GOG-194-01",
+    "description": "秋7月、霜で穀物が枯れて飢饉となり、倉を開き救済。冬10月、王が質陽で狩猟し、路上で泣く男に理由を尋ねた。母を養うため日雇いをしていたが、凶作で働き口がなくわずかな食糧も得られないと答えた。王は民の父母である自分の罪だと嘆き、衣食を与えた。内外の官に命じ、配偶者のない者、孤児、扶養者のいない老人、老病者、貧しく自存できない者を広く調べ救済した。毎年春3月から秋7月まで官穀を家族人数に応じて貸し付け、冬10月に返納させる制度を恒例とし、内外が喜んだ。",
+    "source": "三国史記 巻16 高句麗本紀 第四・故国川王"
+  },
+  "K-SILLA-194-01": {
+    "original_sha256": "817ecafdaa5f88ebcf7e847531db80b8b8ce6aede99260bd36d4cefa7ea4dce0",
+    "fixed_path": "/year/194.html#K-SILLA-194-01",
+    "description": "夏6月乙巳晦、日食。",
+    "source": "三国史記 巻2 新羅本紀 第二・伐休尼師今"
+  },
+  "K-SILLA-196-01": {
+    "original_sha256": "47d674fa4e6c8586641f22fa891530429ec1a7a6fc5e55dc38f9a804d84f1951",
+    "fixed_path": "/year/196.html#K-SILLA-196-01",
+    "description": "春2月、宮室を修復。3月、旱魃。夏4月、宮南の大木と金城東門に落雷。王が薨去。",
+    "source": "三国史記 巻2 新羅本紀 第二・伐休尼師今"
+  },
+  "K-SILLA-196-02": {
+    "original_sha256": "98febf3977b037dae06d58b1d7d189e350058e1bf3bb66cc75176cd4ba2df07f",
+    "fixed_path": "/year/196.html#K-SILLA-196-02",
+    "description": "奈解が即位。伐休王の孫。母は内礼夫人、妃は昔氏で助賁王の妹。容姿雄偉で俊才。前王の太子骨正と次子伊買が先に死に、嫡孫（大孫）はまだ幼いため伊買の子を立てた。この年は正月から4月まで雨がなかったが即位日に大雨が降り、民は喜んだ。伝本に子の語に関する注記あり。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-GOG-197-01": {
+    "original_sha256": "b7389abfaec4cfe5bba1f65cc74d0eedf3a111aef1eb8424bb0689ff6ef5b074",
+    "fixed_path": "/year/197.html#K-GOG-197-01",
+    "description": "中国の大乱から逃れて投じた漢人が非常に多かった。漢献帝の建安2年。夏5月、王が薨去。故国川原に葬り故国川王と称した。",
+    "source": "三国史記 巻16 高句麗本紀 第四・故国川王"
+  },
+  "K-GOG-197-02": {
+    "original_sha256": "5ff8681c4807c5cf6b20d90da69e0edae1ec4f33c15e634d83b37aec248e7d2e",
+    "fixed_path": "/year/197.html#K-GOG-197-02",
+    "description": "山上王は諱を延優（一名位宮）といい、故国川王の弟。引用する『魏書』では朱蒙の子孫宮（太祖）は生まれてすぐ目を開き、曾孫のこの王も同様だったため、高句麗語で「似る」を表す位を加え位宮と呼んだとする。故国川王に子がなく延優が継いだ。王后于氏は王の死を秘し、夜に王弟発歧を訪れ後継を勧めたが、発歧は王の死を知らず、天命は軽々しく議せず女性が夜行するのは礼に反すると拒んだ。王后は恥じて延優を訪ねる。延優は衣冠を整え迎え入れ宴を設け、王后は王の死と発歧の無礼を告げた。延優が自ら肉を切り指を傷つけると王后が裙帯で包む。夜が深いので宮まで送れと言われ、延優が同行すると王后は手を執って入宮。翌朝、先王の命を偽り群臣に延優を即位させた。発歧は怒って王宮を囲み兄が死ねば弟が継ぐのが礼、順序を越えて簒奪したと非難。延優は3日間閉門し国人も発歧に従わず、発歧は妻子を伴って遼東太守公孫康に赴き、自分は男武の同母弟なのに延優と嫂于氏が天倫を破ったと訴え3万の兵を借りようとした。公孫康は承諾。延優は弟罽須に迎撃させ、漢兵は敗北した。追撃された発歧が兄を害するのかと問うと、罽須は殺さず、延優が譲らぬのは不義だが一時の怒りで宗国を滅ぼして死後祖先にどう会うのかと諭す。発歧は恥じ悔い裴川で自刎。罽須は嘆き遺体を仮葬して帰還。王は喜悲相半ばして宴を開くが、発歧を殺さず見逃したうえ哭したことを非難。罽須は死を覚悟して、兄に位を譲らなかった王にも友恭の義がなく、遺体を葬ったのは王の美徳を成すため、兄の喪礼で葬れば不義とは言われないと諫言。王は過ちを認め互いに礼をして和解。秋9月、発歧の遺体を迎え王礼で裴嶺に葬り、于氏によって位を得たので別の妻を娶らず于氏を王后とした。公孫康の官職時期などは他史料と異なる可能性がある。",
+    "source": "三国史記 巻16 高句麗本紀 第四・山上王"
+  },
+  "K-SILLA-197-01": {
+    "original_sha256": "7aae63dd449db61d5e13f47d60c499d2cdc0bae4bf6705ad5139c3d4d8a2efab",
+    "fixed_path": "/year/197.html#K-SILLA-197-01",
+    "description": "春正月、始祖廟を参拝。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-GOG-198-01": {
+    "original_sha256": "a9d0295bcf59dfb387d7f53ecc804a372023df5c14e9f786856f8193894cd8b7",
+    "fixed_path": "/year/198.html#K-GOG-198-01",
+    "description": "春2月、丸都城を築く。夏4月、国内の罪人を二罪以下について赦免（絞刑・斬刑の二罪と解する）。",
+    "source": "三国史記 巻16 高句麗本紀 第四・山上王"
+  },
+  "K-SILLA-198-01": {
+    "original_sha256": "064dbdb9709aaa158324dd873da972296943d5165428b21c7f4dadce88a682fd",
+    "fixed_path": "/year/198.html#K-SILLA-198-01",
+    "description": "夏4月、始祖廟前で倒れていた柳が自然に起立。5月、西部で大水害、被災州県の租調を1年間免除。秋7月、使者を遣わして慰問。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-BAEKJE-199-01": {
+    "original_sha256": "f3e6b176fb584e7755b4f45848e6778c2402faada3b0f02d047008135dad85fe",
+    "fixed_path": "/year/199.html#K-BAEKJE-199-01",
+    "description": "秋7月、地震。新羅の辺境に出兵。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-GOG-199-01": {
+    "original_sha256": "2cc17b65e6cd409f33a7f50b0efd92576af7af867accd02b0e19797cb641d702",
+    "fixed_path": "/year/199.html#K-GOG-199-01",
+    "description": "秋9月、質陽で狩猟。",
+    "source": "三国史記 巻16 高句麗本紀 第四・山上王"
+  },
+  "K-SILLA-199-01": {
+    "original_sha256": "3974939233f01d0a3856c82f88e2ceb1023e20a1b97b7ccd604c03ba34d0ecad",
+    "fixed_path": "/year/199.html#K-SILLA-199-01",
+    "description": "秋7月、百済が侵入。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-SILLA-200-01": {
+    "original_sha256": "01b83930309ece6120525d72d9e9f4de2306c20d1d6b8ccece9f410a72a5338e",
+    "fixed_path": "/year/200.html#K-SILLA-200-01",
+    "description": "秋7月、太白（金星）が昼に見え、霜が草を枯らす。9月庚午朔、日食。閼川で大規模な閲兵。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-SILLA-201-01": {
+    "original_sha256": "2134dcc67407314c0381da2e02a799ae645b5d988a392c6332104909ff5497f9",
+    "fixed_path": "/year/201.html#K-SILLA-201-01",
+    "description": "春2月、加耶国が和を請う。3月丁卯朔、日食。大旱魃。内外の囚人を審査し軽罪者を赦免。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-GOG-203-01": {
+    "original_sha256": "1764050afe7c4685e4892268c1e9925dfb65ff72f3836b18f2a32ac9cdf64011",
+    "fixed_path": "/year/203.html#K-GOG-203-01",
+    "description": "春3月、王は子がなく山川に祈願。その月15日夜、天が夢に現れ少后に男児を産ませると告げる。王が少后がいないのにどうするか群臣に問うと、乙巴素は天命は測れないので待つよう答えた。秋8月、国相乙巴素が死去、国人が慟哭。高優婁を国相とする。",
+    "source": "三国史記 巻16 高句麗本紀 第四・山上王"
+  },
+  "K-GOG-203-02": {
+    "original_sha256": "a0276f20030e66cb863121cb75b7d6ff7f6e25b0171394bed1be95b4185c7b39",
+    "fixed_path": "/year/203.html#K-GOG-203-02",
+    "description": "山上王7年秋8月、乙巴素が死去し、国人が慟哭。",
+    "source": "三国史記 巻45 列伝 第五・乙巴素伝"
+  },
+  "K-SILLA-203-01": {
+    "original_sha256": "852e9b9f491ba3f0da3ee8b773fb6bd673be317aee574fd3fe6f2846653834a3",
+    "fixed_path": "/year/203.html#K-SILLA-203-01",
+    "description": "冬10月、靺鞨が侵入。桃・李が開花し、人々に疫病が大流行。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "C001": {
+    "original_sha256": "903c1a50d08de22b3aabc0a18bd24c11d26a2a945bfeaa2c1e6edf47f66b508a",
+    "fixed_path": "/year/204.html#C001",
+    "description": "公孫度が死去し、子の公孫康が位を継いだ。弟恭を永寧郷侯とした。この年が建安九年（204）である。",
+    "source": "『三国志』巻8 魏書・二公孫陶四張伝・公孫度伝・建安九年"
+  },
+  "K-BAEKJE-204-01": {
+    "original_sha256": "854ca93a4eb3eb66901efb50694a60cff7c542bd140046c1f589a2bd62dc27c9",
+    "fixed_path": "/year/204.html#K-BAEKJE-204-01",
+    "description": "秋7月、新羅の腰車城を攻略、城主薛夫を殺す。奈解王は伊伐飡利音に六部の精兵を率いさせ百済の沙峴城を攻める。冬10月、東井に彗星。新羅本紀はこの事件を214年に置く。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-BAEKJE-205-01": {
+    "original_sha256": "8295849083cc1ff67331e9af0111cff14c35a96662fec6ee5d477a2d01dfd53a",
+    "fixed_path": "/year/205.html#K-BAEKJE-205-01",
+    "description": "秋7月、金星が月に接近。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-SILLA-205-01": {
+    "original_sha256": "c337cf7770fc1ff7fac8daa3f017d9ac11fc44c5aced5176151e4e12babf41b8",
+    "fixed_path": "/year/205.html#K-SILLA-205-01",
+    "description": "春2月、真忠を一伐飡とし国政に参画させる。秋7月、霜・雹が穀物を害し、金星が月に接近。8月、金城と始祖廟の庭で狐が鳴く。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "P036": {
+    "original_sha256": "2b9419b5b887d82a59af602c71b6ffffdb671e6d0e68aa66adcc63c85c145e95",
+    "fixed_path": "/year/205.html#P036",
+    "description": "三郡の烏丸が鮮于輔を獷平で攻め、曹操が救援すると塞外へ退いた。",
+    "source": "三国志 巻1 魏書・武帝紀・建安十年"
+  },
+  "K-SILLA-207-01": {
+    "original_sha256": "574e2d0a0fc4c1f18385bd2340220b406e4a35d1f846260b982117701c3f308f",
+    "fixed_path": "/year/207.html#K-SILLA-207-01",
+    "description": "春正月、王子利音（別名奈音）を伊伐飡とし内外の軍事も統括させる。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "P021": {
+    "original_sha256": "8f7a3535964b93bc9f9cdfc08a28111cee00ed953095e934f8c63591173f16d1",
+    "fixed_path": "/year/207.html#P021",
+    "description": "曹操が烏丸・袁氏勢力を破り蹋頓が死去。遼東単于速僕丸、袁尚・袁熙らは遼東へ逃れ、9月に公孫康に殺害された。",
+    "source": "三国志 巻1 魏書・武帝紀・建安十二年8月・9月"
+  },
+  "P022": {
+    "original_sha256": "5ab1571069a162b3c6a893273f49bbf2c2836e82e35530e3b50b9d2be78a1a49",
+    "fixed_path": "/year/207.html#P022",
+    "description": "曹操が蹋頓を破り、遼東へ逃れた速附丸・楼班・烏延らは遼東で殺された。烏丸の多くの部落が中国内へ移住させられ、諸侯王・大人に従い従軍した。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・烏丸・建安十一年と記載"
+  },
+  "K-BAEKJE-208-01": {
+    "original_sha256": "0b5de1a8d57d0d7be801d53a1918d2c41cd1e1e8cc5bb374ec8fafda807a4b01",
+    "fixed_path": "/year/208.html#K-BAEKJE-208-01",
+    "description": "秋、蝗害・旱魃で穀物が実らず盗賊が多発。王が慰撫して安んじる。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-GOG-208-01": {
+    "original_sha256": "3ce01f7294411160c8c73ae4230da712a38de9f6ec2e24cbd475862d588f2d0f",
+    "fixed_path": "/year/208.html#K-GOG-208-01",
+    "description": "冬10月、祭祀用の豚が逃げ、係の者が酒桶村まで追ったが捕らえられず、20歳ほどの美しい女性が笑って捕らえた。王は異に思い、夜に身分を隠して女性宅を訪ね、従者から伝えさせ、家も王と知って拒めなかった。王が女性を召すと、女性は命令を避けられないが子ができたら見捨てないでほしいと願い、王は約束して夜半に帰宮。",
+    "source": "三国史記 巻16 高句麗本紀 第四・山上王"
+  },
+  "K-SILLA-208-01": {
+    "original_sha256": "8a1adf6df0de6812182846dd2226c939a17949aae95f81124974b345cfad11b2",
+    "fixed_path": "/year/208.html#K-SILLA-208-01",
+    "description": "春2月、西部の郡邑を巡幸し10日ほどで帰還。夏4月、倭人が侵入し伊伐飡利音に迎撃させる。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-BAEKJE-209-01": {
+    "original_sha256": "a2a6e6d174ac4bd5a5f6bee3c35f32c177153562b762cfc5765f8feebc82f6a4",
+    "fixed_path": "/year/209.html#K-BAEKJE-209-01",
+    "description": "冬10月、強風が樹木を抜く。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-GOG-209-01": {
+    "original_sha256": "62fc7015b85b249cf23d02f2a60261309b492deb31106d6a967e6c4165b4070b",
+    "fixed_path": "/year/209.html#K-GOG-209-01",
+    "description": "春3月、王后が酒桶村の女性への寵愛を知り嫉妬し、兵士をひそかに派遣して殺そうとする。女性は男装して逃げ、追いついた兵に王命か后命か、胎児は実の王子であり自分だけでなく王子まで殺すのかと問うた。兵は手出しできず報告。王后はなお殺そうとしたが果たせない。王は女性宅に再訪して誰の子か問うと、女性は兄弟とさえ同席しないのに異姓の男に近づくはずはなく王の子だと答えた。王は慰め厚い贈物をし、后に告げると后はついに害せなかった。秋9月、男児が誕生。王は天が跡継ぎを授けたと喜び、祭祀用の豚が縁で得た子なので郊彘と名づけ母を少后とする。少后の母が妊娠時に巫者から王后を産むと予言され、娘を后女と名づけていた。冬10月、丸都へ遷都。",
+    "source": "三国史記 巻16 高句麗本紀 第四・山上王"
+  },
+  "K-SILLA-209-01": {
+    "original_sha256": "ad154ec6dae1b6159deceb7eddd85859dbf4b98323f8f53175d132a27b9707e7",
+    "fixed_path": "/year/209.html#K-SILLA-209-01",
+    "description": "秋7月、浦上八国が加羅を攻めようとし、加羅王子が救援を求める。太子于老と伊伐飡利音に六部の兵を率いさせ、八国の将軍を討ち、捕虜となっていた6000人を奪還して帰した。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-SILLA-209-02": {
+    "original_sha256": "f2409258c6aeb90f4e1c61fdce2cf10a5521019defd2fe1ee85a8beeee87af35",
+    "fixed_path": "/year/209.html#K-SILLA-209-02",
+    "description": "勿稽子は奈解王時代の人。家柄は低かったが非凡で若くして壮志を抱いた。浦上八国が阿羅国攻撃を謀り、阿羅が使者を派遣し救援を請う。王は王孫捺音に近郡と六部軍を率いさせ救援し八国を破る。勿稽子に大功があったが王孫に憎まれ記録されず、恨みはないか、王に訴えればと問われても恨みはなく、功を誇り名を求めるのは志士のすることでなく時を待つだけだと答えた。本紀の加羅救援と関連する記事。",
+    "source": "三国史記 巻48 列伝 第八・勿稽子伝"
+  },
+  "K-BAEKJE-210-01": {
+    "original_sha256": "6c284681831be345c44bbdc21c103469b9fc7bb23dd40b015bb22540759932fc",
+    "fixed_path": "/year/210.html#K-BAEKJE-210-01",
+    "description": "春2月、赤峴・沙道の二城を築き東部の民戸を移す。冬10月、靺鞨が沙道城を攻めるが落とせず、城門を焼いて逃げる。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-SILLA-210-01": {
+    "original_sha256": "8006cc2dc0a832eb85d2670ee6695fc72ec4e678143f0307f3ee710b5893e032",
+    "fixed_path": "/year/210.html#K-SILLA-210-01",
+    "description": "春夏に旱魃。使者に郡邑の獄囚を調査させ、死罪2種（大逆・謀反と解する）を除き全員赦免。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-BAEKJE-211-01": {
+    "original_sha256": "e86da1583942d95925b98e38c498f1403eab885f2d269ad6383863310e3a6702",
+    "fixed_path": "/year/211.html#K-BAEKJE-211-01",
+    "description": "秋8月、南部で蝗が穀物を害し飢饉。冬11月、氷が張らず。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-SILLA-211-01": {
+    "original_sha256": "fe28e8f54bcaacf8e95b6289f52c3b55310c0f2ea0a5e2175324f62e0a6ee1ca",
+    "fixed_path": "/year/211.html#K-SILLA-211-01",
+    "description": "春正月、萱堅を伊飡、允宗を一吉飡に任命。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-BAEKJE-212-01": {
+    "original_sha256": "ea6bc1790f80b68ca94d531bc83ec1140ceddf56725c45f1ff14ee0975fd6290",
+    "fixed_path": "/year/212.html#K-BAEKJE-212-01",
+    "description": "夏6月庚寅晦、日食。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-SILLA-212-01": {
+    "original_sha256": "81780e1379f91f8de6546f2b614409752a2658956a65133578b8b04469841170",
+    "fixed_path": "/year/212.html#K-SILLA-212-01",
+    "description": "春3月、加耶が王子を人質に送る。夏5月、大雨で民家が流失・破壊。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-SILLA-212-02": {
+    "original_sha256": "90e8e393d95675842c4312dcf41d3efb94b341f819cb1fd91e5b23a3fc456125",
+    "fixed_path": "/year/212.html#K-SILLA-212-02",
+    "description": "3年後、骨浦・柒浦・古史浦の三国が竭火城を攻める。王が兵を率いて救い大勝。勿稽子は数十余級を斬獲したが論功で何も得ず、妻に臣として危難に命を捧げ身を忘れるべきであり、浦上・竭火の役でそれを尽くさなかったのは恥ずかしく世間に出られないと語る。髪を解き琴を携え師彘山に入り戻らなかった。",
+    "source": "三国史記 巻48 列伝 第八・勿稽子伝"
+  },
+  "K-BAEKJE-213-01": {
+    "original_sha256": "9096c110edf3c2101bb2f79111e1a94051e3d2164795cfbdbaab8aba7d093f8b",
+    "fixed_path": "/year/213.html#K-BAEKJE-213-01",
+    "description": "秋7月、西部の荀会が白鹿を捕え献上。王は瑞祥とし穀物100石を与える。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-GOG-213-01": {
+    "original_sha256": "71884bfb362f31936505710acb1cfd7c74cfa1b3963413c0b1d86e4bdba33e33",
+    "fixed_path": "/year/213.html#K-GOG-213-01",
+    "description": "春正月、郊彘を王太子とする。",
+    "source": "三国史記 巻16 高句麗本紀 第四・山上王"
+  },
+  "K-BAEKJE-214-01": {
+    "original_sha256": "64e5248a3cfad56185967e6d18ea412a5f872d78067aedab9185a48a91686c20",
+    "fixed_path": "/year/214.html#K-BAEKJE-214-01",
+    "description": "秋9月、北部の真果に兵1000を率いさせ靺鞨の石門城を襲取。冬10月、靺鞨が精鋭騎兵で述川まで侵入。王が薨去。",
+    "source": "三国史記 巻23 百済本紀 第一・肖古王"
+  },
+  "K-BAEKJE-214-02": {
+    "original_sha256": "c3cc91fcaa986b2a013a5516d38fd714e74f4def66a1e7ba178db67ed7c655f5",
+    "fixed_path": "/year/214.html#K-BAEKJE-214-02",
+    "description": "仇首王（貴須とも）は肖古王の長子、身長7尺、威儀秀異。肖古が在位49年で薨去し即位。",
+    "source": "三国史記 巻24 百済本紀 第二・仇首王"
+  },
+  "K-SILLA-214-01": {
+    "original_sha256": "f5bdaa25a9175a02355edbf5b9c9ccdb6c12e9e15d1abc8ef2c48676103f5109",
+    "fixed_path": "/year/214.html#K-SILLA-214-01",
+    "description": "春3月、強風で木が折れる。秋7月、百済が西の腰車城を攻め城主薛夫を殺す。伊伐飡利音に精兵6000を率いさせ、百済を討ち、沙城を攻略した。冬12月、雷。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-BAEKJE-216-01": {
+    "original_sha256": "2867b2806f2a7b02d788011281520d3ac958b11f9f2e86e77d6b4dced5691105",
+    "fixed_path": "/year/216.html#K-BAEKJE-216-01",
+    "description": "秋8月、靺鞨が赤峴城を包囲するが城主が固守し退却。王が精鋭騎兵800で追撃し沙道城下で大勝、多数を殺害または捕虜とした。",
+    "source": "三国史記 巻24 百済本紀 第二・仇首王"
+  },
+  "K-BAEKJE-217-01": {
+    "original_sha256": "b30eb440d9434fe30a8d849804b372bd05b891d202960acbebcf7e0b4cc91d46",
+    "fixed_path": "/year/217.html#K-BAEKJE-217-01",
+    "description": "春2月、沙道城の側に東西10里離れた2柵を設け、赤峴城兵を分けて守らせる。",
+    "source": "三国史記 巻24 百済本紀 第二・仇首王"
+  },
+  "K-GOG-217-01": {
+    "original_sha256": "94d006a93de4126b3d3410f5b93328914536da13a258f7983f3bf9090a60cc6f",
+    "fixed_path": "/year/217.html#K-GOG-217-01",
+    "description": "秋8月、漢の平州人夏瑤が民1000余家を連れて来投。受け入れ柵城に安置。冬10月、雷・地震、東北に彗星。",
+    "source": "三国史記 巻16 高句麗本紀 第四・山上王"
+  },
+  "K-BAEKJE-218-01": {
+    "original_sha256": "d370f6b3ddfb0a6b2ab815ccfcde3eaf887873bee72e2d5e4d6c6f0121ff777d",
+    "fixed_path": "/year/218.html#K-BAEKJE-218-01",
+    "description": "新羅の獐山城を包囲。新羅王が親征し百済軍敗北（新羅本紀の国山城記事と関連する可能性）。",
+    "source": "三国史記 巻24 百済本紀 第二・仇首王"
+  },
+  "K-SILLA-218-01": {
+    "original_sha256": "c3259a81e767b8014f821abfd39ae1787c4c7652cc6b8c93de56d2bc69da3129",
+    "fixed_path": "/year/218.html#K-SILLA-218-01",
+    "description": "秋7月、武庫の武器が自然に出た。百済人が国山城に来襲。王が自ら兵を率いて撃退。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "P023": {
+    "original_sha256": "c20617fd5d3b1033cbe62020aa9a1fb5ce4bdf32bb8df8e8a072dbf9016931f3",
+    "fixed_path": "/year/218.html#P023",
+    "description": "代郡烏丸の反乱に対して曹彰が北中郎将・行驍騎将軍となった。",
+    "source": "三国志 巻19 魏書・任城陳蕭王伝・任城威王彰・建安二十三年"
+  },
+  "K-GOG-219-01": {
+    "original_sha256": "1b39d76d6f230726e4a2b5f0b7f5c04ea766355e5ab8548aca6be8e1c6a3910c",
+    "fixed_path": "/year/219.html#K-GOG-219-01",
+    "description": "春2月壬子晦、日食。",
+    "source": "三国史記 巻16 高句麗本紀 第四・山上王"
+  },
+  "K-BAEKJE-220-01": {
+    "original_sha256": "d63cb8686b5ec624828ddcbd4d148ee4952f811b6db564f415db9fa643f9dfff",
+    "fixed_path": "/year/220.html#K-BAEKJE-220-01",
+    "description": "冬10月、王城西門で火災。靺鞨が北辺を襲い迎撃。",
+    "source": "三国史記 巻24 百済本紀 第二・仇首王"
+  },
+  "K-GOG-220-01": {
+    "original_sha256": "9e76617ab6241d306d69cf09aa971dce9ed959ebd9c44a8e1c1ecd057d5cea36",
+    "fixed_path": "/year/220.html#K-GOG-220-01",
+    "description": "夏4月、異様な鳥が王庭に集まる。",
+    "source": "三国史記 巻16 高句麗本紀 第四・山上王"
+  },
+  "K-SILLA-220-01": {
+    "original_sha256": "25646bc31c257baf5537b7092cb18a14e2a6e34cf43c991066ca688795b2480b",
+    "fixed_path": "/year/220.html#K-SILLA-220-01",
+    "description": "春3月、伊伐飡利音が死去。忠萱を伊伐飡として軍事を兼掌させる。秋7月、楊山の西で大閲兵。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "P024": {
+    "original_sha256": "fd9e032f51001aeacf101f80ada9843b010c81a2970c29f5f290e0c1b73610ec",
+    "fixed_path": "/year/220.html#P024",
+    "description": "軻比能は献馬し附義王、東部の素利・弥加も献馬し帰義王に封じられた。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・鮮卑・延康初"
+  },
+  "P038": {
+    "original_sha256": "85ee308ed54f5b08043b1994bd806e06fb28f12fed90197742b4f82dc68fb3cf",
+    "fixed_path": "/year/220.html#P038",
+    "description": "濊貊、扶餘の単于、焉耆・于闐の王がそれぞれ使者を遣わして献上した。",
+    "source": "三国志 巻2 魏書・文帝紀・延康元年3月"
+  },
+  "K-BAEKJE-221-01": {
+    "original_sha256": "6995f7cb6cc6952234f533a72af4d62a65c12f8aa4babdf84f70a735237f6c7d",
+    "fixed_path": "/year/221.html#K-BAEKJE-221-01",
+    "description": "夏5月、東部で大水害、山崩れ40余か所。6月戊辰晦、日食。秋8月、漢水の西で大閲兵。",
+    "source": "三国史記 巻24 百済本紀 第二・仇首王"
+  },
+  "P025": {
+    "original_sha256": "1404ddd78003bfde6ec8c1cbb77e09bc939305a6a4fb1ccb36200a8d94c11cbe",
+    "fixed_path": "/year/221.html#P025",
+    "description": "軻比能は鮮卑にいた魏の人々500余家を代郡に帰した。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・軻比能・黄初二年"
+  },
+  "K-BAEKJE-222-01": {
+    "original_sha256": "d9d30a69c12695d48de68a8e7142c8a4e32f44b2740023debbdf04883fcf37f7",
+    "fixed_path": "/year/222.html#K-BAEKJE-222-01",
+    "description": "春2月、堤防を修復させる。3月、農業を奨励。夏6月、都に魚が降る。冬10月、新羅の牛頭鎮に出兵し民戸を掠奪。新羅将忠萱は5000人で熊谷に迎撃するが大敗し単騎で逃れる。11月庚申晦、日食。",
+    "source": "三国史記 巻24 百済本紀 第二・仇首王"
+  },
+  "K-SILLA-222-01": {
+    "original_sha256": "3e4ae345a89b7c381c396b169726355f99a623c7a64f7309afbc0b83115e5734",
+    "fixed_path": "/year/222.html#K-SILLA-222-01",
+    "description": "夏4月、雹で豆・麦が損傷。南新県で死者がひと月を経て蘇生。冬10月、百済軍が牛頭州に入り、忠萱が熊谷で敗れ単騎で帰還。鎮主に降格し、連珍を伊伐飡・軍事統括に任命。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "P026": {
+    "original_sha256": "1da19b5c9742b8e1fb9e55ce3ec26d63bafeda00c44fd6a851407cc756ff7d9e",
+    "fixed_path": "/year/222.html#P026",
+    "description": "軻比能・代郡烏丸の脩武盧らが牛馬を交易し、魏の人々を上谷に移した。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・軻比能・黄初三年（明年）"
+  },
+  "K-BAEKJE-224-01": {
+    "original_sha256": "615dd501658e77b0bb08ff9a3ca9183145fef0ae9252782fd82a58836cc45483",
+    "fixed_path": "/year/224.html#K-BAEKJE-224-01",
+    "description": "秋7月、新羅の一吉飡連珍が侵入、烽山の麓で迎撃するが勝てず。冬10月、金星が昼に見える。",
+    "source": "三国史記 巻24 百済本紀 第二・仇首王"
+  },
+  "K-GOG-224-01": {
+    "original_sha256": "7e3ec910da4732e295c1a7c9c72d4acab737fc22f8f36b912eb99ab916d98f53",
+    "fixed_path": "/year/224.html#K-GOG-224-01",
+    "description": "王孫然弗が生まれる。",
+    "source": "三国史記 巻16 高句麗本紀 第四・山上王"
+  },
+  "K-SILLA-224-01": {
+    "original_sha256": "a8d8f4e1d049caa74745e619c47d8435a51f138e5bb8362d71507a25dc327558",
+    "fixed_path": "/year/224.html#K-SILLA-224-01",
+    "description": "秋7月、伊伐飡連珍が烽山の麓で百済軍を破り1000余人を殺害または捕虜とした。8月、烽山城を築く。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "P027": {
+    "original_sha256": "0c52987a004bdbc0a59346191960e3171b0e24757aa92555c696b6beca0250f4",
+    "fixed_path": "/year/224.html#P027",
+    "description": "歩度根が入貢。軻比能は素利を攻め、田豫が介入し瑣奴を破った。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・鮮卑・軻比能・黄初五年"
+  },
+  "C067": {
+    "original_sha256": "3ee9cc4eb3835bd4bfee7a01f5d35612de0854829991dbb7b98cdaa480780c29",
+    "fixed_path": "/year/226.html#C067",
+    "description": "曹植は文帝をたたえる誄（弔辞）で、肅慎は貢ぎ物を納め、越裳は珍品を献じ、遠方の条支からも侍子が来たと述べた。",
+    "source": "三国志 巻2 魏書・文帝紀・黄初七年 裴注所収曹植の誄"
+  },
+  "K-SILLA-226-01": {
+    "original_sha256": "045a473cdb1b903b6a6879a474a1a8432b3e0601204939444676efb6b8ad36d1",
+    "fixed_path": "/year/226.html#K-SILLA-226-01",
+    "description": "春から雨が降らず秋7月に降雨。飢民に倉を開いて救済。冬10月、内外の獄囚を審査して軽罪者赦免。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-BAEKJE-227-01": {
+    "original_sha256": "c86d8db40174c7938775e366c836bafbed7f76352c8459d58216c4fb7e84d2ec",
+    "fixed_path": "/year/227.html#K-BAEKJE-227-01",
+    "description": "春3月、雹。夏4月、大旱魃。王が東明廟に祈ると雨が降る。",
+    "source": "三国史記 巻24 百済本紀 第二・仇首王"
+  },
+  "K-GOG-227-01": {
+    "original_sha256": "f11e8b5d2fce9cd7c0f8599e8735511245a958c224f24f04fbb6a1d46141a230",
+    "fixed_path": "/year/227.html#K-GOG-227-01",
+    "description": "夏5月、王が薨去。山上陵に葬り山上王と号した。",
+    "source": "三国史記 巻16 高句麗本紀 第四・山上王"
+  },
+  "K-GOG-227-02": {
+    "original_sha256": "92a48fd620301a13f934d1db3fdaf4e70ef404598588632f9d0aefcc0bcae241",
+    "fixed_path": "/year/227.html#K-GOG-227-02",
+    "description": "東川王（東襄とも）は諱憂位居、幼名郊彘、山上王の子。母は酒桶村出身で山上王の少后、族姓は史書に残らない。前王17年に太子となり即位。寛仁な性格で、王后が試そうとして外出中に王の車を引く馬のたてがみを切らせると馬を可哀想といい、食事の汁をわざと衣服にこぼされても怒らなかった。",
+    "source": "三国史記 巻17 高句麗本紀 第五・東川王"
+  },
+  "K-SILLA-227-01": {
+    "original_sha256": "6d279afda6c88062f2a656d89108053baf27813544e376e88cf3100ac0d431ff",
+    "fixed_path": "/year/227.html#K-SILLA-227-01",
+    "description": "春2月、西南の郡邑を巡狩し3月帰還。波珍飡康萱を伊飡に任命。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "C055": {
+    "original_sha256": "b0fea0e6c3ea6e42eea516cb27ec1dd6ef6feda2dff2cc64565235fdaf078ae1",
+    "fixed_path": "/year/228.html#C055",
+    "description": "遼東太守公孫恭の兄の子公孫淵が恭の位を奪い、そこで淵に遼東太守を領させた。",
+    "source": "『三国志』巻3 魏書・明帝紀・太和二年12月条"
+  },
+  "K-GOG-228-01": {
+    "original_sha256": "ad2db4393ef62c1026de36505216bec5342ca8be7424f3ab7ebae39e30d8587b",
+    "fixed_path": "/year/228.html#K-GOG-228-01",
+    "description": "春2月、卒本へ行き始祖廟を祭る。大赦。3月、于氏を王太后に封ずる。",
+    "source": "三国史記 巻17 高句麗本紀 第五・東川王"
+  },
+  "K-GOG-228-02": {
+    "original_sha256": "edc0bd124acbe2a69847a85a0339231967ebd3ba49d8e97907d22a077e5c77fe",
+    "fixed_path": "/year/228.html#K-GOG-228-02",
+    "description": "春2月、卒本へ赴き始祖廟を祭る。（雑志が各王代の同様の祭祀をまとめて記す。）",
+    "source": "三国史記 巻32 雑志 第一（祭祀）・東川王"
+  },
+  "P028": {
+    "original_sha256": "30b05fd39480c80e5a0759d8363d63e486e25dddfcf999aa089e434b2ddbfc61",
+    "fixed_path": "/year/228.html#P028",
+    "description": "田豫の使者が殺害され、田豫が鬱築鞬を討つ。軻比能は田豫を包囲したが閻志が仲介。素利が死去し弟成律帰が代わって部衆を掌握。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・軻比能・素利・太和二年"
+  },
+  "K-BAEKJE-229-01": {
+    "original_sha256": "6b14cf864c78c04afdb6287edbf8c5d04339a026f01da1051386f57145b7a318",
+    "fixed_path": "/year/229.html#K-BAEKJE-229-01",
+    "description": "冬10月、寒泉で狩猟。11月、疫病大流行。靺鞨が牛谷に侵入して人と物を奪う。王は精兵300を派遣して迎撃するが、敵の伏兵に挟撃され大敗。",
+    "source": "三国史記 巻24 百済本紀 第二・仇首王"
+  },
+  "K-SILLA-229-01": {
+    "original_sha256": "012d3d870548349da9b964f4bc2f057344c9b0df1cfa7b17f518f2660b08fe39",
+    "fixed_path": "/year/229.html#K-SILLA-229-01",
+    "description": "夏4月、南庫で蛇が3日間鳴く。秋9月、地震。冬10月、5尺の大雪。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "C056": {
+    "original_sha256": "f61e81b9e7fd57c375916869f154a82fb0f7da570972eb643570822a4c787f31",
+    "fixed_path": "/year/230.html#C056",
+    "description": "癸巳、大将軍曹真を大司馬、驃騎将軍司馬宣王を大将軍、遼東太守公孫淵を車騎将軍とした。",
+    "source": "『三国志』巻3 魏書・明帝紀・太和四年2月癸巳（該当句）"
+  },
+  "K-GOG-230-01": {
+    "original_sha256": "98645c24fcdf24271d58a9225c12fe60bbeb5696a4054d4c954c49b95ddbcab3",
+    "fixed_path": "/year/230.html#K-GOG-230-01",
+    "description": "秋7月、国相高優婁が死去。于台（官位）の明臨於漱を国相とする。",
+    "source": "三国史記 巻17 高句麗本紀 第五・東川王"
+  },
+  "K-SILLA-230-01": {
+    "original_sha256": "af512418b7d84892a4cd3b213272918f2720dcf6da21795cc67484dd122462bc",
+    "fixed_path": "/year/230.html#K-SILLA-230-01",
+    "description": "春3月、王が薨去。",
+    "source": "三国史記 巻2 新羅本紀 第二・奈解尼師今"
+  },
+  "K-SILLA-230-02": {
+    "original_sha256": "182b8f86c89755af025424bb091c9136cea12079de88b91d92e7d89c02843dd6",
+    "fixed_path": "/year/230.html#K-SILLA-230-02",
+    "description": "助賁（別名諸貴）が即位。昔姓、伐休王の孫。父は骨正（忽争とも）葛文王、母は金氏玉帽夫人（仇道葛文王の娘）、妃は阿爾兮夫人（奈解王の娘）。前王が婿の助賁に継がせるよう遺言。長身で容姿が美しく、物事を明断して国人に畏敬された。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "K-SILLA-230-03": {
+    "original_sha256": "fb4f424e411be292aa9ec4a4348e7e4790be88e6508798c8211702afd6e8d6a7",
+    "fixed_path": "/year/230.html#K-SILLA-230-03",
+    "description": "元年、連忠を伊飡とし軍国の事を委ねる。秋7月、始祖廟を参拝。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "K-BAEKJE-231-01": {
+    "original_sha256": "d5193b442c81b985f252ad748d9aec255271e957ee69b38f4fa8119356329d87",
+    "fixed_path": "/year/231.html#K-BAEKJE-231-01",
+    "description": "夏4月、栗ほどの大きな雹が降り、当たった鳥雀が死ぬ。",
+    "source": "三国史記 巻24 百済本紀 第二・仇首王"
+  },
+  "K-SILLA-231-01": {
+    "original_sha256": "3f51bcc9d03f72e5e5d6a4a7c9f2240efd2e4909d470f0e47af7881a6dfcfcad",
+    "fixed_path": "/year/231.html#K-SILLA-231-01",
+    "description": "秋7月、伊飡于老を大将軍に任命し甘文国を討ち、その地を郡とする。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "K-SILLA-231-02": {
+    "original_sha256": "6a2798a3b1c1338bd06d544494f6bfd2b0a8486f5a89499fd35306d57e5a3fc1",
+    "fixed_path": "/year/231.html#K-SILLA-231-02",
+    "description": "昔于老は奈解王の子（角干水老の子とも）。助賁王2年7月、伊飡から大将軍となり甘文国を征服して郡県とした。",
+    "source": "三国史記 巻45 列伝 第五・昔于老伝"
+  },
+  "C042": {
+    "original_sha256": "e9358554a2eecf7801c49a502f007dda82356708247b82f6da72897b28267cef",
+    "fixed_path": "/year/232.html#C042",
+    "description": "3月、孫権は周賀・裴潜を海路で遼東に派遣した。9月、魏の田豫が迎撃し周賀を成山で討った。10月、遼東太守公孫淵は宿舒・孫綜を遣わして孫権に臣従を申し出、貂皮と馬を献じた。権は大いに喜び、公孫淵の爵位を加えた。",
+    "source": "『三国志』巻47 呉書・呉主伝・嘉禾元年3月、9月、10月"
+  },
+  "K-SILLA-232-01": {
+    "original_sha256": "9f84cddbc720c770fda2d72a2f62e7058a127aaa9ad36bfff2f49a5b60bd5683",
+    "fixed_path": "/year/232.html#K-SILLA-232-01",
+    "description": "夏4月、倭人が突然金城を包囲。王が親征すると倭軍敗走。軽騎で追撃し1000余人を殺害または捕虜とした。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "C002": {
+    "original_sha256": "0d4a933a01edd7a190ea8a7a59438cf8a17019510d0c88d960430243754dd363",
+    "fixed_path": "/year/233.html#C002",
+    "description": "公孫淵が孫権の使者張弥・許晏の首を魏へ送り、大司馬・楽浪公に任命された。",
+    "source": "『三国志』巻3 魏書・明帝紀・青龍元年12月"
+  },
+  "C003": {
+    "original_sha256": "215f385d0a323e563a4780dc21c358616d30bfe77366a6be11435cb30ea56847",
+    "fixed_path": "/year/233.html#C003",
+    "description": "呉の使者張弥・許晏一行が襄平に到着後、公孫淵は秦旦・張群・杜徳・黄疆らを玄菟郡に置いた。秦旦・黄疆が脱出して高句麗に達し王宮と主簿に呉の詔を伝えた。王宮は詔を受け張群・杜徳を迎え、同年皁衣25人を遣わして秦旦らを送り返し、臣を称する表、貂皮千枚・鶡鶏皮十具を献じた。孫権は四人を校尉とした。",
+    "source": "『三国志』巻47 呉書・呉主伝・嘉禾二年・裴注引『呉書』"
+  },
+  "C043": {
+    "original_sha256": "cec7768fdd886f7b6a264b8c67f6a15f6cd3e1f6984624697c7a3020d051d111",
+    "fixed_path": "/year/233.html#C043",
+    "description": "3月、孫権は宿舒・孫綜を帰し、張弥・許晏・賀達らを派遣して海路で公孫淵に金宝・珍貨および九錫を授けようとした。顧雍以下の群臣は淵が未だ信用できず待遇が厚すぎると諫め、少人数の護送を提案したが権は聴かなかった。淵は使者らを殺して魏に首を送り、兵資を没収した。権は怒り自ら討とうとしたが、薛綜らが強く諫めて中止した。",
+    "source": "『三国志』巻47 呉書・呉主伝・嘉禾二年3月（本文）"
+  },
+  "C063": {
+    "original_sha256": "d430b0a67938e0f7b750444b987b314a8aeead32ec6c905e3a0e432e4408a9fc",
+    "fixed_path": "/year/233.html#C063",
+    "description": "公孫淵が呉に帰順した後に背くと、孫権は怒って親征しようとした。薛綜は、遼東は小国で防備・武器・政治も十分でないと述べたうえで、寒冷で穀物が育ちにくく、人々は騎馬と移動に慣れていることなどを理由に親征を諫めた。",
+    "source": "三国志 巻53 呉書・張嚴程闞薛伝・薛綜伝"
+  },
+  "K-SILLA-233-01": {
+    "original_sha256": "142f655e3e381f213a6913b7c13dbe1d2611edb266bd1d401529414b2373343a",
+    "fixed_path": "/year/233.html#K-SILLA-233-01",
+    "description": "夏4月、強風で屋根瓦が飛ぶ。5月、倭軍が東辺を襲う。秋7月、伊飡于老が沙道で倭軍と戦い、風に乗じて船を焼き、敵は水に飛び込んで全滅したと記す。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "K-SILLA-233-02": {
+    "original_sha256": "bab6a56ba79d9964a770e1546f9934911970e3551c8dbbda08edeccc18a9128f",
+    "fixed_path": "/year/233.html#K-SILLA-233-02",
+    "description": "助賁王4年7月、沙道で倭軍を迎撃、風を利用して敵艦を焼き、倭軍はほぼ全滅。",
+    "source": "三国史記 巻45 列伝 第五・昔于老伝"
+  },
+  "P029": {
+    "original_sha256": "66e1b9380effae747f90c29080380eb29a6b892180e20b61d91b4ccb005a5c0b",
+    "fixed_path": "/year/233.html#P029",
+    "description": "軻比能と歩度根が和親し并州を侵す。魏は秦朗を派遣。泄帰泥は投降して帰義王に封じられ、歩度根は軻比能に殺された。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・鮮卑・青龍元年"
+  },
+  "K-BAEKJE-234-01": {
+    "original_sha256": "3a2d8c371025549bced552660a095ce1949a07f3cecaa0132421b3a65bbf0b40",
+    "fixed_path": "/year/234.html#K-BAEKJE-234-01",
+    "description": "王が薨去。",
+    "source": "三国史記 巻24 百済本紀 第二・仇首王"
+  },
+  "K-BAEKJE-234-02": {
+    "original_sha256": "6ab42270e96f01564ffab5d3679fa5714b985c8379b1ca3d198666cd131d80d6",
+    "fixed_path": "/year/234.html#K-BAEKJE-234-02",
+    "description": "古尒は蓋婁王の第2子。仇首王が在位21年で薨去すると長子沙伴が継いだが幼少で政治ができず、肖古王の同母弟古尒が即位した。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-GOG-234-01": {
+    "original_sha256": "1a286758b168cd74836747fe677fc5d5f71e86bd732a6b683c3d147b98d59c48",
+    "fixed_path": "/year/234.html#K-GOG-234-01",
+    "description": "魏が使者を遣わして国交を求めた。秋9月、太后于氏が薨去。臨終に自身の行いを恥じ、地下で故国壌王に会えないので、山上王陵の側に葬ってほしいと遺言。その通り葬る。巫者は故国壌王の霊が于氏が山上へ帰ったのを見て憤り争い、後で恥じて国人に顔を合わせられないため遮蔽物を置くよう言ったと伝え、陵前に松を7重に植えた。",
+    "source": "三国史記 巻17 高句麗本紀 第五・東川王"
+  },
+  "K-SILLA-235-01": {
+    "original_sha256": "c55d7155a6f5174a53a3836d336f3dc1116521b833de5fdae2848369142be9b6",
+    "fixed_path": "/year/235.html#K-SILLA-235-01",
+    "description": "春正月、東部を巡行し慰撫・救済。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "P030": {
+    "original_sha256": "fb70e69939e5b58e24966303370e255da91f2427269552242b5431c72b2eb766",
+    "fixed_path": "/year/235.html#P030",
+    "description": "王雄が韓龍に軻比能を殺害させ、その弟が立てられた。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・軻比能・青龍三年"
+  },
+  "C004": {
+    "original_sha256": "1c9e75002f11c5efe7e3032a9c84620eed6701ff3611e1d31fae81734aab8082",
+    "fixed_path": "/year/236.html#C004",
+    "description": "高句麗王宮が孫権の使者胡衛らの首を幽州に送った。",
+    "source": "『三国志』巻3 魏書・明帝紀・青龍四年7月"
+  },
+  "K-BAEKJE-236-01": {
+    "original_sha256": "1402109357dde862ccc8231491ff8fd53c6c6dd622e9df25deba876332e7abb8",
+    "fixed_path": "/year/236.html#K-BAEKJE-236-01",
+    "description": "冬10月、王は西海の大島で狩猟し、40頭の鹿を自ら射る。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-GOG-236-01": {
+    "original_sha256": "6eca1a635528ddd64e2faf49cf567a131cfebab2a6594f17eb096ef278a30009",
+    "fixed_path": "/year/236.html#K-GOG-236-01",
+    "description": "春2月、呉王孫権が使者胡衛を送り通和を求めた。王は使者を留め、秋7月に斬って首を魏へ送った。",
+    "source": "三国史記 巻17 高句麗本紀 第五・東川王"
+  },
+  "K-SILLA-236-01": {
+    "original_sha256": "a4f1afe959d0f6eb96d2924d11cd9c672f8bf5e64320bcc72aea36e5e7fc0aa0",
+    "fixed_path": "/year/236.html#K-SILLA-236-01",
+    "description": "春2月、骨伐国王阿音夫が衆を率いて降伏。邸宅・田荘を与え、その地を郡とする。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "P039": {
+    "original_sha256": "4975de48e5e5c898b41239ab88e6f67bd110156771fc618e037fc815ccff1625",
+    "fixed_path": "/year/236.html#P039",
+    "description": "5月丁巳、肅慎氏が楛（いばらに似た木）で作った矢を献上した。",
+    "source": "三国志 巻3 魏書・明帝紀・青龍四年5月"
+  },
+  "C005": {
+    "original_sha256": "c8ba7de995b6fc19d44ac511dbef533c534efb7273d6f87d0eb9ce30b6a76bee",
+    "fixed_path": "/year/237.html#C005",
+    "description": "孫権が使者を海路で高句麗に遣わし遼東を襲撃しようとしたと回顧。魏は毌丘儉らを派遣し公孫淵を召すが反抗され、大雨で魏軍は撤退。",
+    "source": "『三国志』巻3 魏書・明帝紀・景初元年7月条"
+  },
+  "C057": {
+    "original_sha256": "97a6c38c2d0765aa67d49f7ebaa0bbf152bd5eab7608c150f11cf1172e936a0c",
+    "fixed_path": "/year/237.html#C057",
+    "description": "遼東に居住する右北平烏丸単于寇婁敦、遼西烏丸都督王護留らが部衆を率いて毌丘儉に従い帰附した。己卯、公孫淵に脅され降伏できなかった遼東の将吏・士民を赦免するよう詔した。",
+    "source": "『三国志』巻3 魏書・明帝紀・景初元年7月条（C005に続く関連句）"
+  },
+  "K-GOG-237-01": {
+    "original_sha256": "0d237cb1d2109c4d73cec87f2248a3ec95764fa262e2ab4380d274ec1e5c531c",
+    "fixed_path": "/year/237.html#K-GOG-237-01",
+    "description": "魏に使者を送り改元を祝う。景初元年。",
+    "source": "三国史記 巻17 高句麗本紀 第五・東川王"
+  },
+  "K-SILLA-237-01": {
+    "original_sha256": "4e092873c1b9e8cb1ac35312dd377090635183708bee165e9cf374efdcac24a4",
+    "fixed_path": "/year/237.html#K-SILLA-237-01",
+    "description": "秋8月、蝗が穀物を害す。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "P031": {
+    "original_sha256": "f3c34d0a51f9a63501cbef200855ab80712759265832e6f7779f97356f4db34a",
+    "fixed_path": "/year/237.html#P031",
+    "description": "毌丘儉の来襲を知った寇婁敦・護留葉らが降り、寇婁敦は弟阿羅槃を朝貢させた。渠帥30余人が王とされた。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・烏丸 裴注引魏略・景初元年秋"
+  },
+  "C006": {
+    "original_sha256": "4a880305be7e0e79de65952a907f1c6ca4e1897690977fd3771b051122312f86",
+    "fixed_path": "/year/238.html#C006",
+    "description": "公孫淵の首を洛陽に送り、遼東・帯方・楽浪・玄菟はすべて平定された。",
+    "source": "『三国志』巻8 魏書・二公孫陶四張伝・公孫淵伝・景初二年8月"
+  },
+  "C007": {
+    "original_sha256": "50ebb0c9dac405a0daa9919f25b1a01588a828b2a538bbe8d5e5405cef84a169",
+    "fixed_path": "/year/238.html#C007",
+    "description": "公孫氏三代が遼東を領したため東夷との往来が途絶えていた。景初中に公孫淵を討ち、海上から密かに軍を出して楽浪・帯方両郡を収め、東夷が服したとする。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・東夷伝序"
+  },
+  "C008": {
+    "original_sha256": "5ca7ae39ce829b789bd4b820db0ef13d835ea40d91540aafa5f68efd54394967",
+    "fixed_path": "/year/238.html#C008",
+    "description": "司馬懿が公孫淵を討つ際、王宮は主簿・大加に数千人を率い加勢させた。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・高句麗・景初二年"
+  },
+  "C009": {
+    "original_sha256": "1f8215ee237cf9e3a27efc7f0945832e4ada69f21c1c16319651ce00b80985e2",
+    "fixed_path": "/year/238.html#C009",
+    "description": "位宮は主簿・大加を遣わし兵千人で加勢。",
+    "source": "『梁書』巻54 諸夷伝・東夷・高句驪・景初二年"
+  },
+  "C010": {
+    "original_sha256": "7ee43c87ef08c3234499f44ddd97f34ba0c6db0da48edfeadad3d91715884928",
+    "fixed_path": "/year/238.html#C010",
+    "description": "位宮は主簿・大加に数千人を率いさせ援軍を送った。",
+    "source": "『北史』巻94 四夷列伝・高麗・高麗・景初二年"
+  },
+  "C011": {
+    "original_sha256": "3e5b85a3407c2c9d51b7caab2068894ec01c22f06bba09206f7b70e5fb252464",
+    "fixed_path": "/year/238.html#C011",
+    "description": "卑弥呼が難升米らを帯方郡に遣わし朝献を求めた。太守劉夏が吏に洛陽へ送らせ、12月、親魏倭王の金印紫綬を帯方太守を経て授与する詔。難升米・都市牛利に官爵・印綬を授け、絹織物、金、刀、鏡、真珠、鉛丹等を賜る。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・倭人・景初二年6月・12月"
+  },
+  "C058": {
+    "original_sha256": "3070a92957b4bea70f9361c460d970f53964bbc57b1b2c4a7ee085018900c9b4",
+    "fixed_path": "/year/238.html#C058",
+    "description": "春正月、太尉司馬宣王に遼東討伐を命じた。後の丙寅に司馬宣王は公孫淵を破り、その首を都に送り、海東諸郡が平定された。",
+    "source": "『三国志』巻3 魏書・明帝紀・景初二年（関連部分）"
+  },
+  "K-BAEKJE-238-01": {
+    "original_sha256": "3292dc4eab1494510153c40ca4375c89e92b47c325d6815e0ae15d029d655840",
+    "fixed_path": "/year/238.html#K-BAEKJE-238-01",
+    "description": "春正月、太鼓や笛を用いて天地を祭る。2月、釜山で狩猟し50日で帰る。夏4月、王宮門柱に落雷し黄龍が門から飛び出す。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-BAEKJE-238-02": {
+    "original_sha256": "2588744c22ef1fe1723c9158c23abaa980dcf91983062f81cdb957e8637744d8",
+    "fixed_path": "/year/238.html#K-BAEKJE-238-02",
+    "description": "春正月、壇を設け天地を祭る。雑志の列挙を本紀と照合して比定。",
+    "source": "三国史記 巻32 雑志 第一（祭祀）・古尒王"
+  },
+  "K-GOG-238-01": {
+    "original_sha256": "02bcf58fbaee20c3e411502fc24ae1752f5ef78a2aa5cb97c8f614449a4c7fe3",
+    "fixed_path": "/year/238.html#K-GOG-238-01",
+    "description": "魏の太傅司馬宣王（司馬懿）が公孫淵を討つ。王は主簿や大加を派遣し、兵1000人を率いさせ援軍とした。",
+    "source": "三国史記 巻17 高句麗本紀 第五・東川王"
+  },
+  "P032": {
+    "original_sha256": "52f68811e3825df29b3b37a772e80807d13b625f7cc85731c97cff5c3f0a3c2a",
+    "fixed_path": "/year/238.html#P032",
+    "description": "莫護跋が魏初に遼西に移住し司馬懿の公孫氏討伐に従った功で率義王となり棘城の北に国を建てた。",
+    "source": "晋書 巻108 載記第8・慕容廆・魏の公孫氏征討時"
+  },
+  "C044": {
+    "original_sha256": "e19aa1eaf4a20f84ff6ca18d3283c667be993cdb42a3b3c0e76fe32111748516",
+    "fixed_path": "/year/239.html#C044",
+    "description": "3月、孫権は使者の羊衜・鄭冑と将軍孫怡を遼東に派遣した。魏の守将張持・高慮らを攻撃し、男女を捕らえた。",
+    "source": "『三国志』巻47 呉書・呉主伝・赤烏二年3月"
+  },
+  "K-BAEKJE-239-01": {
+    "original_sha256": "e19a210729db4057b3e88d4ddeaa5a8dc4ea48221806a30c6090eecabfa082d6",
+    "fixed_path": "/year/239.html#K-BAEKJE-239-01",
+    "description": "春正月から雨がなく、夏5月になって降雨。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "C012": {
+    "original_sha256": "63ec778a57eaffbc674cd67c5c9a034684a73bd13405a39fc2692487d9950c04",
+    "fixed_path": "/year/240.html#C012",
+    "description": "太守弓遵は建中校尉梯儁らを倭に遣わし詔書・印綬・金帛・錦罽・刀鏡などを授与。倭王は使いに謝恩の上表をさせた。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・倭人・正始元年"
+  },
+  "K-BAEKJE-240-01": {
+    "original_sha256": "6d863418c2bc483e0263f13c499116773f660d68f45fda89b47ba9132c1e6006",
+    "fixed_path": "/year/240.html#K-BAEKJE-240-01",
+    "description": "新羅に出兵。夏4月、真忠を左将に任命、内外軍事を委ねる。秋7月、石川で大閲兵、川上で飛び立つ2羽の雁を王が射て両方命中。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-SILLA-240-01": {
+    "original_sha256": "70d2d8827ed844fe62c06e71e9153415fbe842d71e34455315368b882c5fa9a1",
+    "fixed_path": "/year/240.html#K-SILLA-240-01",
+    "description": "百済が西辺に侵入。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "C013": {
+    "original_sha256": "eca76c6ba76fb472e186674e9378c0aec152727f7784772ef4a26693d54a4d7d",
+    "fixed_path": "/year/242.html#C013",
+    "description": "王宮が西安平を侵した。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・高句麗・正始三年"
+  },
+  "C014": {
+    "original_sha256": "17b45cab1f40ddd4b63f8a7aece7081475ca5e1152f6ac85a307de4fea9b6f49",
+    "fixed_path": "/year/242.html#C014",
+    "description": "位宮が西安・嘉平を侵した。",
+    "source": "『梁書』巻54 諸夷伝・東夷・高句驪・正始三年"
+  },
+  "C015": {
+    "original_sha256": "3bb8bb9e34db52fadde2b4d4c2ec593474e981de724a65826e3d267dca78e228",
+    "fixed_path": "/year/242.html#C015",
+    "description": "位宮が遼西安平を侵した。",
+    "source": "『北史』巻94 四夷列伝・高麗・高麗・正始三年"
+  },
+  "C064": {
+    "original_sha256": "21a03c2ad87c54514db14744e428d9546b52f36662564a22a93a77d8a1de0b65",
+    "fixed_path": "/year/242.html#C064",
+    "description": "秋7月、孫権は将軍聶友・校尉陸凱に兵を率いさせ、珠崖・儋耳を討たせた。",
+    "source": "三国志 巻47 呉書・呉主伝・赤烏五年7月"
+  },
+  "K-BAEKJE-242-01": {
+    "original_sha256": "dab4d22b45f8b9cf7a06746947ade66348dc5537091478522c414b4b1c081b5f",
+    "fixed_path": "/year/242.html#K-BAEKJE-242-01",
+    "description": "春2月、南沢に水田を開くよう国人に命じる。夏4月、叔父質を右輔に任命。質は忠毅で計策に失敗がなかった。秋7月、西門に出て弓射を観覧。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-GOG-242-01": {
+    "original_sha256": "18f4f8c7561f7abdbfd04557f5f3cb213161d8e3b865c996498211c901172549",
+    "fixed_path": "/year/242.html#K-GOG-242-01",
+    "description": "将を派遣し遼東の西安平を襲撃して占領した。",
+    "source": "三国史記 巻17 高句麗本紀 第五・東川王"
+  },
+  "K-SILLA-242-01": {
+    "original_sha256": "fbe20a2f22dab5311c68a4d641d211c3421c6d6f9b70220fbbc0a1f20000c679",
+    "fixed_path": "/year/242.html#K-SILLA-242-01",
+    "description": "秋、大豊作。古陀郡が嘉禾を献上。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "C016": {
+    "original_sha256": "5224663f37986d778a8a5bdf27229e5f784cfdb2ea4d08736cd586a1f6703502",
+    "fixed_path": "/year/243.html#C016",
+    "description": "倭王が伊声耆・掖邪拘ら8人を遣わし、生口・倭錦・絳青縑・綿衣・帛布・丹木・獣・短弓矢などを献じ、掖邪狗らが率善中郎将印綬を授かった。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・倭人・正始四年"
+  },
+  "K-BAEKJE-243-01": {
+    "original_sha256": "19486fe9bde507faf770829d0eea58b9174434cd1fb200f0cc8b6d0e4b6bcf8d",
+    "fixed_path": "/year/243.html#K-BAEKJE-243-01",
+    "description": "春正月、大壇を設け天地山川を祭る。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-BAEKJE-243-02": {
+    "original_sha256": "1e64e30e84185b4deddfce4ef9d1d8d5d6a4cac1064231bb4c4e28cb9d64b28b",
+    "fixed_path": "/year/243.html#K-BAEKJE-243-02",
+    "description": "春正月、壇を設け天地を祭る。雑志の列挙を本紀と照合して比定。",
+    "source": "三国史記 巻32 雑志 第一（祭祀）・古尒王"
+  },
+  "K-GOG-243-01": {
+    "original_sha256": "0504c7712edaae97684fd2cc6e21736e12083b24ec7c6a7a6d62f0c3af1f4ef3",
+    "fixed_path": "/year/243.html#K-GOG-243-01",
+    "description": "春正月、王子然弗を太子に立て国内を赦免。",
+    "source": "三国史記 巻17 高句麗本紀 第五・東川王"
+  },
+  "C017": {
+    "original_sha256": "cd5fada348ff4852545fd5a752f3035f4bae22c4e688332ce1e08fcdbb535e5b",
+    "fixed_path": "/year/244.html#C017",
+    "description": "王宮は幽州刺史毌丘儉に破られた。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・高句麗・正始五年"
+  },
+  "C018": {
+    "original_sha256": "d870752c35b263ab92fbb067b284a4329fb57455a26fbd02a796f7a2c17679da",
+    "fixed_path": "/year/244.html#C018",
+    "description": "毌丘儉は高句麗の侵叛を理由に玄菟から出兵。王宮は沸流・梁口で戦うが敗れ丸都も陥落。王を諫めた沛者得来が意見を容れられず絶食して死に、国人が賢者とした。儉は得来の墓を壊さず、妻子を解放するよう命じた。王宮は妻子と逃れ儉は帰軍。",
+    "source": "『三国志』巻28 魏書・王毌丘諸葛鄧鍾伝・毌丘儉伝・正始中（巻30の正始五年に対照）"
+  },
+  "C019": {
+    "original_sha256": "b17ebda70eff4a0c0c5d833c8529fefa4192a463f51dcd9572befa06dfcaa278",
+    "fixed_path": "/year/244.html#C019",
+    "description": "毌丘儉が玄菟から位宮を討つ。位宮は沸流で戦い敗れ、丸都が陥落し妻子と逃れた。",
+    "source": "『梁書』巻54 諸夷伝・東夷・高句驪・正始五年"
+  },
+  "C020": {
+    "original_sha256": "1206d2d5cf7a9d92e1c49d0889ee62f36551af064abc955c9e9295a2fbe8b743",
+    "fixed_path": "/year/244.html#C020",
+    "description": "毌丘儉が玄菟から位宮を攻め、沸流の戦いの後に丸都が陥落、位宮は妻子と逃れた。",
+    "source": "『北史』巻94 四夷列伝・高麗・高麗・正始五年"
+  },
+  "K-SILLA-244-01": {
+    "original_sha256": "99b703049480cb0d41c151d95faa49e9b583e7492fed07f4a63c2bbf83717c75",
+    "fixed_path": "/year/244.html#K-SILLA-244-01",
+    "description": "春正月、伊飡于老を舒弗邯とし軍事を兼掌させる。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "K-SILLA-244-02": {
+    "original_sha256": "996d93cebfcb03828fca201bffbafa9a25fba0c607fd489e9ca8bc361ff0c6e6",
+    "fixed_path": "/year/244.html#K-SILLA-244-02",
+    "description": "助賁王15年正月、舒弗邯に昇進し軍事を兼掌。",
+    "source": "三国史記 巻45 列伝 第五・昔于老伝"
+  },
+  "C021": {
+    "original_sha256": "cd0db1b1bf8e1ec4dda7008e06e5e75e6071242b1abc42d3bc3dd429c04bfcd4",
+    "fixed_path": "/year/245.html#C021",
+    "description": "毌丘儉が再征、王宮は買溝へ逃れ、王頎が沃沮を経て肅慎の南界まで追った。丸都山・不耐城等に記功、論功行賞が行われ、治水灌漑で民が利益を受けたと記す。",
+    "source": "『三国志』巻28 魏書・王毌丘諸葛鄧鍾伝・毌丘儉伝・正始六年"
+  },
+  "C022": {
+    "original_sha256": "c9379256ce69ffbda6cc0f9b1dc491eafb45286ef17fe56bc88a730783f8fbdb",
+    "fixed_path": "/year/245.html#C022",
+    "description": "高句麗王宮は沃沮へ逃れ、魏軍は沃沮を攻撃。さらに北沃沮へ逃走した。北沃沮は置溝婁ともいい、挹婁と接し、海上からの襲撃を恐れ夏は岩穴へ冬は村に住む。王頎は東界まで追った。長老は漂着した島、女人国、長い袖の衣、異相の漂流者等を語った。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・東沃沮（巻28追撃記事に対照）"
+  },
+  "C023": {
+    "original_sha256": "6de1103caedc2ebf65d2535275561d1263139664291dac773bd19d4081c05767",
+    "fixed_path": "/year/245.html#C023",
+    "description": "楽浪太守劉茂・帯方太守弓遵が、高句麗に服属した嶺東の濊を討ち、不耐侯らが邑ごと降った。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・濊・正始六年"
+  },
+  "C024": {
+    "original_sha256": "c718b2f83cab530784a0694090bf1ac84867c8aa3ff79c2280f66b60a169eb7c",
+    "fixed_path": "/year/245.html#C024",
+    "description": "位宮は沃沮へ逃れ、王頎が肅慎南界まで追い、丸都・不耐に記功。",
+    "source": "『梁書』巻54 諸夷伝・東夷・高句驪・正始六年"
+  },
+  "C025": {
+    "original_sha256": "fcbe81e04ca4cc7f5241e27cd4dabc34e621259af91043fe73ce5207988f03cd",
+    "fixed_path": "/year/245.html#C025",
+    "description": "位宮が沃沮へ逃れ、王頎が肅慎南界まで追い、丸都・不耐に銘を刻んで帰った。",
+    "source": "『北史』巻94 四夷列伝・高麗・高麗・正始六年"
+  },
+  "C026": {
+    "original_sha256": "d375816fe5b3afbf28da883ed357ca10dbb73fda68fad0987445c7e5730e227a",
+    "fixed_path": "/year/245.html#C026",
+    "description": "魏は難升米に黄幢を授けるよう詔し、郡に託した。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・倭人・正始六年"
+  },
+  "C045": {
+    "original_sha256": "4a85ff35eba59122f05f4148cfcdfb8d54fdb3700dc7265c03d81752c87ac5ac",
+    "fixed_path": "/year/245.html#C045",
+    "description": "残存文字から、正始3年の高句麗の反抗、句麗討伐、正始6年5月の帰還、討寇将軍・威寇将軍等の職名が読み取れる。欠損部は確定不能。第2行の「五」を五年とする復元、第3行の冒頭を「無復遺寇」とする復元などがあるが、補字は現物に残る確実な文字ではない。",
+    "source": "毌丘儉紀功碑（中国吉林省集安市出土、韓国国史編纂委員会・金石文文字資料 gskh_008_0010_0040_0020）"
+  },
+  "K-GOG-245-01": {
+    "original_sha256": "f8a8dee2a69e190d8a84273f65ba85089360c0dcaf8c2b6ebf2e2b415b544946",
+    "fixed_path": "/year/245.html#K-GOG-245-01",
+    "description": "春3月、東海人が美女を献上し後宮に納める。冬10月、出兵して新羅の北辺を侵す。",
+    "source": "三国史記 巻17 高句麗本紀 第五・東川王"
+  },
+  "K-SILLA-245-01": {
+    "original_sha256": "52eebe73a17ab4b81b8a4371ede4af2a335e2e5b4a65e38464620d89d4da49bf",
+    "fixed_path": "/year/245.html#K-SILLA-245-01",
+    "description": "冬10月、高句麗が北辺に侵入。于老は迎撃するが勝てず馬頭柵を守る。夜の厳寒に自ら薪を焚き兵士を暖めたので、軍心が感激した。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "K-SILLA-245-02": {
+    "original_sha256": "ea51b8a4393c199f31c9d22405fe381f1939649b21bbac309f8d8d7c83e6820d",
+    "fixed_path": "/year/245.html#K-SILLA-245-02",
+    "description": "助賁王16年冬10月、高句麗の北辺侵入時に迎撃するが勝てず馬頭柵を守る。夜、兵の寒さに自ら薪を燃やして暖め、兵は綿入れを着たように喜んだ。",
+    "source": "三国史記 巻45 列伝 第五・昔于老伝"
+  },
+  "C027": {
+    "original_sha256": "9fda8efe757783cca4f8bb5702563028c468e9266c3814cbdb3e1a4ef8be24c5",
+    "fixed_path": "/year/246.html#C027",
+    "description": "2月、毌丘儉が高句麗を討ち、5月には濊貊を討ち破った。那奚など韓の数十国が部落を率い降った。",
+    "source": "『三国志』巻4 魏書・三少帝紀・斉王芳・正始七年2月・5月"
+  },
+  "C046": {
+    "original_sha256": "c583ddd21402c7c99c09de5561b04e1cef50a0d335536a5c25768d9757f2ea61",
+    "fixed_path": "/year/246.html#C046",
+    "description": "幽州刺史毌丘儉は高句麗王位宮のたび重なる侵反を理由に討伐し、位宮は敗走、丸都は攻略された。得来は王を何度も諫めたが容れられず、この地に草が生い茂るのを見るだろうと嘆き、食を断って死んだ。儉はその墓や樹木を損なわず妻子を放免した。位宮は妻子を連れて逃れ、儉は軍を引き揚げた。その後復た討伐し、位宮は買溝へ逃げた。王頎は沃沮を越え肅慎南界まで至って記功し帰還した。多くの人が誅殺・収容され、論功行賞で百余人が侯となったと記す。",
+    "source": "司馬光『資治通鑑』巻75 魏紀七・邵陵厲公中 正始七年"
+  },
+  "K-BAEKJE-246-01": {
+    "original_sha256": "3e9c20008524b4555a339f6ec70a2cfa2192ed715ecd7f68d5ec64f3991cee08",
+    "fixed_path": "/year/246.html#K-BAEKJE-246-01",
+    "description": "夏、大旱魃で麦の収穫なし。秋8月、魏幽州刺史毌丘儉と楽浪太守劉茂・帯方太守王遵が高句麗を討つ。王は虚をつき左将真忠に楽浪の辺民を襲取させるが、劉茂の怒りを知り討伐を恐れ、捕らえた人々を帰す。国史編纂委員会の原文には地名の異文もある。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-GOG-246-01": {
+    "original_sha256": "ce5b6331ff925be00323933dfee67e7775359e38159a8dfe1a9923b37c26abb4",
+    "fixed_path": "/year/246.html#K-GOG-246-01",
+    "description": "秋8月、魏の幽州刺史毌丘儉が1万人で玄菟から侵攻。王は歩騎2万を率い沸流水で勝利し3000余級を斬首、梁貊の谷でも勝ち3000余人を殺害または捕虜としたした。王は魏の大軍も高句麗の小兵に劣り名将毌丘儉の命も掌中にあると述べ、鉄騎5000で進撃したが魏軍の方陣と決死の戦いで大敗し1万8000余人が死んだと記す。王は騎兵1000余で鴨淥原に逃れた。冬10月、毌丘儉が丸都城を陥落・屠城し、王頎が追撃。王は南沃沮へ逃れ竹嶺で兵がほぼ四散。東部の密友が死を覚悟して決死隊を募り敵を防ぎ、王は谷間に逃れて散兵を集め自衛。王が密友を救う者に厚賞を約束すると、下部の劉屋句が戦地で倒れた密友を背負って帰り、王が膝枕をすると蘇生した。南沃沮へ赴いても魏軍の追撃が続く。東部の紐由は窮地にあって犠牲を無駄にせず魏将を死なせて王に勝機を与える策を進言。王の許可を得て魏軍に偽降伏し、魏将とともに死ぬ。その後、王は軍を三隊に分けて魏軍を破り、魏軍は楽浪から撤退。帰国後、密友・紐由を第一の功臣とし、密友に巨谷・青木谷、劉屋句に鴨淥江の杜訥河原を食邑として与え、紐由に九使者を追贈、子の多優を大使者とした。魏将は粛慎南境、丸都山、不耐城に功績を刻んで帰還。以前、臣の得来が中国に背く王を諫めたが聞かれず、当地に草が生えるだろうと嘆き絶食して死んだ。毌丘儉はその墓・樹を傷つけず妻子を解放するよう命じた。原注：『括地志』は不耐城を石を積んだ国内城とし丸都山との近接を示す。『梁書』は公孫淵討伐時に西安平を襲ったことを侵攻理由にし、『通鑑』は得来の諫言を位宮時とするのを誤りとする。史料間で年次に異同あり。",
+    "source": "三国史記 巻17 高句麗本紀 第五・東川王"
+  },
+  "K-GOG-246-02": {
+    "original_sha256": "589cb3c7fa2e79c6df0e4d67d3ab54750ed637976d6305681a7565bc449bc55c",
+    "fixed_path": "/year/246.html#K-GOG-246-02",
+    "description": "密友と紐由は高句麗人。東川王20年、毌丘儉が丸都城を陥れ、王頎が王を追撃。王が南沃沮へ逃れて竹嶺に至ると兵はほぼ四散。密友は決死隊を募って戦い、王の脱出を助けた。王が散兵を集め厚賞を約束すると劉屋句が戦地から密友を背負い帰り、王が膝に枕させて蘇生した。南沃沮まで追われ窮地となると紐由が魏将を倒す策を進言し、偽降伏して魏将とともに命を失う。王は魏軍を破って楽浪方面へ撤退させ、帰国して両名を最高の功とし、密友に巨谷・青木谷、劉屋句に鴨緑・豆訥河原を食邑として賜与、紐由には九使者を追贈し、子の多優を大使者に任じた。本紀の同事件と重複するが別出典として収録。",
+    "source": "三国史記 巻45 列伝 第五・密友・紐由伝"
+  },
+  "K-SILLA-246-01": {
+    "original_sha256": "2341b106f626a157d9fa668f0aa98db36f6544fca4100b49eda0bbd76021821d",
+    "fixed_path": "/year/246.html#K-SILLA-246-01",
+    "description": "冬10月、東南に練絹一匹のような白気が現れる。11月、都で地震。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "C028": {
+    "original_sha256": "5ab2b9aa6092432d792571c788ff579131e36d7bc72b22fa7dbe745362c0df6c",
+    "fixed_path": "/year/247.html#C028",
+    "description": "不耐侯らが朝貢し不耐濊王に改めて任命された。民間に住み四季ごとに郡へ朝謁、軍事・賦役に供給し民のように扱われた。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・濊・正始八年"
+  },
+  "C029": {
+    "original_sha256": "57e45450f7d3a5774c4dea35549b1a610c530930a683da7458859335dc7e920c",
+    "fixed_path": "/year/247.html#C029",
+    "description": "太守王頎が着任。卑弥呼と狗奴国王卑弥弓呼は不和で、倭載斯・烏越らが郡に報告。塞曹掾史張政らが詔書と黄幢を持参し難升米に授け告諭。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・倭人・正始八年"
+  },
+  "K-BAEKJE-247-01": {
+    "original_sha256": "18c9f34a8321dbc3eaf93f41a190f9812d14959e86e28287f03b404527125044",
+    "fixed_path": "/year/247.html#K-BAEKJE-247-01",
+    "description": "春正月、南壇で天地を祭る。2月、真忠を右輔、真勿を左将として軍事を委ねる。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-BAEKJE-247-02": {
+    "original_sha256": "19031aca8c4b7585f7aa91aca2eb88667459fbae509f993391c9b62d6b50348e",
+    "fixed_path": "/year/247.html#K-BAEKJE-247-02",
+    "description": "春正月、壇を設け天地を祭る。雑志の列挙を本紀と照合して比定。",
+    "source": "三国史記 巻32 雑志 第一（祭祀）・古尒王"
+  },
+  "K-GOG-247-01": {
+    "original_sha256": "e3812931767e9b81b9e520fe24f69f71049622660c8682d85232443c45471465",
+    "fixed_path": "/year/247.html#K-GOG-247-01",
+    "description": "春2月、戦乱後の丸都城は都にできないとして平壌城を築き、住民と宗廟・社稷を移す。平壌は仙人王儉の宅、また王の都である王儉ともいう。",
+    "source": "三国史記 巻17 高句麗本紀 第五・東川王"
+  },
+  "K-SILLA-247-01": {
+    "original_sha256": "25428245b2158b16e66e131115199b6606d5e1beaf26346ac266f8c9d790644d",
+    "fixed_path": "/year/247.html#K-SILLA-247-01",
+    "description": "夏5月、王が薨去。",
+    "source": "三国史記 巻2 新羅本紀 第二・助賁尼師今"
+  },
+  "K-SILLA-247-02": {
+    "original_sha256": "84401450d896859cf0afbdaa66de8cd3100c39a7b07837dd77b5fb6b20b3b3c9",
+    "fixed_path": "/year/247.html#K-SILLA-247-02",
+    "description": "助賁王の同母弟、沾解が即位。",
+    "source": "三国史記 巻2 新羅本紀 第二・沾解尼師今"
+  },
+  "K-SILLA-247-03": {
+    "original_sha256": "e84e57fa70a9e63e0cf6bf9fe8775454cc4c014627faf5042beb82d49e226603",
+    "fixed_path": "/year/247.html#K-SILLA-247-03",
+    "description": "秋7月、始祖廟を参拝。父骨正を世神葛文王に封ずる。",
+    "source": "三国史記 巻2 新羅本紀 第二・沾解尼師今"
+  },
+  "K-SILLA-247-04": {
+    "original_sha256": "6ed90922778a80f608965c0dccfe7a61f9d5319c77c15a512a50c0358f7af294",
+    "fixed_path": "/year/247.html#K-SILLA-247-04",
+    "description": "編者の論。漢宣帝の即位時、跡継ぎはその家の子となるので実父母への祭祀を降格して行えないものとし、父を親・諡を悼、母を悼后として諸侯王に準じた。これは経義に合し万世の法で、後漢光武帝・宋英宗も従った。新羅では王親から即位した者が実父を王とし、妻の父（外舅）までも王号で尊ぶ例があり、礼に反して模範となり得ないと批判。",
+    "source": "三国史記 巻2 新羅本紀 第二・沾解尼師今"
+  },
+  "P041": {
+    "original_sha256": "b995e6e6a14df6d774446e5a048000777818cf95042c08954575d074ed4d6aa4",
+    "fixed_path": "/year/247.html#P041",
+    "description": "正始8年、倭国の女王壹与が大夫掖邪狗らを都へ送り、男女30人、白珠5千枚、青い大きな勾玉2枚、異文の雑錦20匹を献上したと記す。",
+    "source": "冊府元亀 巻968 外臣部・朝貢・斉王正始八年"
+  },
+  "K-BAEKJE-248-01": {
+    "original_sha256": "786401d8bcd502e306875ca15a6ace38f68aad44c8bbf0b7255560c289a55ea3",
+    "fixed_path": "/year/248.html#K-BAEKJE-248-01",
+    "description": "春夏、旱魃。冬、飢民に倉を開き救済し、1年分の租調も免除。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-GOG-248-01": {
+    "original_sha256": "381d1ca4cef9c0ab1f8de91658dfac74ac052896fd0572b7d94693f2411651c8",
+    "fixed_path": "/year/248.html#K-GOG-248-01",
+    "description": "春2月、新羅が使者を遣わし和を結ぶ。秋9月、王薨去、柴原に葬り東川王と号す。民は恩徳を懐かしみ哀傷し、近臣の殉死を後継王が礼に反すると禁じたものの葬日に墓で自死する者が多数あり、民が柴を切り遺体を覆ったため柴原と呼んだとする。",
+    "source": "三国史記 巻17 高句麗本紀 第五・東川王"
+  },
+  "K-GOG-248-02": {
+    "original_sha256": "097bac24ce439f25bb03a25b26540d336d4ceaffbc75b6142fa0a319dce9acca",
+    "fixed_path": "/year/248.html#K-GOG-248-02",
+    "description": "中川王（中壌とも）、諱然弗、東川王の子。容貌俊爽で智略あり。東川王17年に太子となり22年秋9月の薨去により即位。冬10月、椽氏を王后に立てる。11月、王弟預物・奢句らが謀叛し誅殺。",
+    "source": "三国史記 巻17 高句麗本紀 第五・中川王"
+  },
+  "K-SILLA-248-01": {
+    "original_sha256": "c4453e429db61d65b120398cb5cbea29744e59fe829cbd6c749c2f597603fe98",
+    "fixed_path": "/year/248.html#K-SILLA-248-01",
+    "description": "春正月、伊飡長萱を舒弗邯にして国政に参画させる。2月、高句麗に使者を遣わし和を結ぶ。",
+    "source": "三国史記 巻2 新羅本紀 第二・沾解尼師今"
+  },
+  "C065": {
+    "original_sha256": "e7cebc784081043a6b57531e024bb434fef998ed8b97553f8c72e577c42cc157",
+    "fixed_path": "/year/249.html#C065",
+    "description": "杜恕は幽州刺史・建威将軍・持節・護烏丸校尉となった。着任後1年足らずで、鮮卑の大人の子が関塞を通らず州に来た際に随行者1人を処刑したことを上表しなかったため、征北将軍程喜に弾劾された。死罪に当たったが、父杜畿が公務で水死していたため庶人に落とされ章武郡へ移された。嘉平元年（249年）のこと。",
+    "source": "三国志 巻16 魏書・任蘇杜鄭倉伝・杜畿伝附杜恕伝・嘉平元年"
+  },
+  "K-BAEKJE-249-01": {
+    "original_sha256": "567658b9edf6afded2ea64ce190c9462c52d002bece8edd269e8e4179bc11206",
+    "fixed_path": "/year/249.html#K-BAEKJE-249-01",
+    "description": "春正月甲午、金星が月に接近。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-SILLA-249-01": {
+    "original_sha256": "071869d95bedf6d440d00cf7243be3ac2ea0893a4734f0329ae1d2a3f6a4c525",
+    "fixed_path": "/year/249.html#K-SILLA-249-01",
+    "description": "夏4月、倭人が舒弗邯于老を殺す。秋7月、宮南に南堂（都堂とも）を建設し、良夫を伊飡に任命。",
+    "source": "三国史記 巻2 新羅本紀 第二・沾解尼師今"
+  },
+  "K-GOG-250-01": {
+    "original_sha256": "317128fedad197c3a7d73241a86dd553f1bb1e35ab798ad94df955c9ade2b233",
+    "fixed_path": "/year/250.html#K-GOG-250-01",
+    "description": "春2月、国相明臨於漱に内外の軍事も統括させる。",
+    "source": "三国史記 巻17 高句麗本紀 第五・中川王"
+  },
+  "K-GOG-251-01": {
+    "original_sha256": "e7e780b04f3c9c3599dbc6bdfef0740e50836e85625c51aef04da6da3a020c9a",
+    "fixed_path": "/year/251.html#K-GOG-251-01",
+    "description": "夏4月、王は貫那夫人を革袋に入れて西海へ投じた。美貌で髪の長さ9尺の夫人を寵愛して少后にしようとすると椽氏后が嫉妬し、西方の魏（三国の魏）が長髪の女性を千金で求めると聞いた、先王が中国に礼を失し攻められ国を失いかけたため美女を献じれば侵攻がなくなると述べる。王は意図を知り無言。夫人は危害を恐れ、后が田舎娘と罵って帰らなければ後悔する、王の外出時に害するつもりだと讒言した。王が箕丘で狩猟して帰ると夫人は革袋を持って泣き迎え、后が自分を袋に入れ海に投じようとするので命を助けて家へ返してほしい、そばに仕えることは望まないと言った。王が問いただし虚偽と知って怒り、海へ行きたいのかと言い投じさせた。",
+    "source": "三国史記 巻17 高句麗本紀 第五・中川王"
+  },
+  "K-SILLA-251-01": {
+    "original_sha256": "093ac16ad9cfef26f3662db76f637ad562bbb5876b4da48d15f4a309893e4910",
+    "fixed_path": "/year/251.html#K-SILLA-251-01",
+    "description": "春正月、初めて南堂で政務を聴く。漢祇部の夫道は貧しくもへつらわず書算に巧みで名声があり、王は召して阿飡とし物蔵庫の事務を委ねた。",
+    "source": "三国史記 巻2 新羅本紀 第二・沾解尼師今"
+  },
+  "K-SILLA-253-01": {
+    "original_sha256": "e650259543722515f49f08b719c3f5ba948a924a7af7489e409d9c0947c32865",
+    "fixed_path": "/year/253.html#K-SILLA-253-01",
+    "description": "夏4月、宮東の池に龍が現れ、金城南の倒れた柳が自然に起立。5～7月無雨、始祖廟と名山で祈ると雨が降る。飢饉となり盗賊が多発。",
+    "source": "三国史記 巻2 新羅本紀 第二・沾解尼師今"
+  },
+  "K-SILLA-253-02": {
+    "original_sha256": "14250f40abdc0b32a8f32703540dd9d258ae4e9c40101cdf9cb6f297e100f610",
+    "fixed_path": "/year/253.html#K-SILLA-253-02",
+    "description": "沾解王7年癸酉、倭使葛耶古を接待した于老は冗談で倭王を塩を作る奴隷、王妃を炊事女にすると述べ、怒った倭王は将軍于道朱君を派遣。新羅王は柚村に出居。于老は自ら失言の責任を取ると倭軍に赴き、冗談にすぎず出兵するとは思わなかったと語ったが殺された。幼く歩けない子は人に抱かれ馬で帰り、後の訖解尼師今となった。本紀は死亡を249年とする。",
+    "source": "三国史記 巻45 列伝 第五・昔于老伝"
+  },
+  "C030": {
+    "original_sha256": "50ab5d4dc7bc4267e657827b10ce8928e8c438978bce5776f817b074064a8355",
+    "fixed_path": "/year/254.html#C030",
+    "description": "裴松之は許允がこの年春の李豊事件に連座し、鎮北将軍に出されたが、官物を散じたため廷尉に収められ、楽浪へ流され追って殺されたとする。",
+    "source": "『三国志』巻4 魏書・三少帝紀・斉王芳・嘉平六年・裴松之按"
+  },
+  "C047": {
+    "original_sha256": "15668d36eb8b0b9b684731205d8f35d497f07b9a29a9c97813aeffc0a745ea0d",
+    "fixed_path": "/year/254.html#C047",
+    "description": "高陽の中領軍許允は李豊・夏侯玄と親しかった。かつて偽詔に夏侯玄を大将軍、許允を太尉とし、ともに尚書事を統轄させると記された。使者が許允の門吏に渡したが、許允は文書を焼き、司馬景王に提示しなかった。李豊らの事件が発覚すると鎮北将軍となり、河北の軍事を督したが、赴任前に官物を散じた罪で廷尉に送られ、楽浪へ流刑となり途中で死んだ。",
+    "source": "『三国志』巻9 魏書・諸夏侯曹伝・夏侯玄伝（本文）・嘉平六年に関する記事"
+  },
+  "C048": {
+    "original_sha256": "b471fc36620ee5fadedb4de2058f7d68a347d0e2c2c8d6f70f89f2360f6d895f",
+    "fixed_path": "/year/254.html#C048",
+    "description": "官吏が、許允がかつて厨房の銭穀を勝手に俳優らや官属に与えたと奏上した。廷尉に送られ、取り調べののち死罪を減じて辺境へ流された。嘉平6年秋に移送され、妻子は同行を許されず、途上で到着せぬまま同年冬に死んだ。",
+    "source": "『三国志』巻9 魏書・諸夏侯曹伝・夏侯玄伝 裴注引『魏略』嘉平六年秋・冬"
+  },
+  "K-GOG-254-01": {
+    "original_sha256": "1081325d51aada7ff4513d00193fef4b87a59e5d0398feaef3da209e51ee7284",
+    "fixed_path": "/year/254.html#K-GOG-254-01",
+    "description": "夏4月、国相明臨於漱が死去。沸流部の沛者（官位）・陰友を国相とする。秋7月、地震。",
+    "source": "三国史記 巻17 高句麗本紀 第五・中川王"
+  },
+  "K-BAEKJE-255-01": {
+    "original_sha256": "a68f98bacc8a17a6426fdd2209846552a4855d0d1365211b78ef264fe40fe12c",
+    "fixed_path": "/year/255.html#K-BAEKJE-255-01",
+    "description": "秋9月、新羅を攻め、槐谷の西で勝利、新羅将翊宗を殺す。冬10月、新羅烽山城を攻めるが勝てず。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-GOG-255-01": {
+    "original_sha256": "f1e3d6e94a5df0528193282ee1f144034bf8acd0fda264cd1da0ff9c64456e78",
+    "fixed_path": "/year/255.html#K-GOG-255-01",
+    "description": "王子薬盧を太子に立て、国内を赦免。",
+    "source": "三国史記 巻17 高句麗本紀 第五・中川王"
+  },
+  "K-SILLA-255-01": {
+    "original_sha256": "8eecafdf8f88e618ecdaa191a0c2314df551abae5d6039b81a32eabdc9c9ff9b",
+    "fixed_path": "/year/255.html#K-SILLA-255-01",
+    "description": "秋9月、百済が侵入。一伐飡翊宗が槐谷の西で迎撃するが殺される。冬10月、百済が烽山城を攻めるが攻略できず。",
+    "source": "三国史記 巻2 新羅本紀 第二・沾解尼師今"
+  },
+  "K-GOG-256-01": {
+    "original_sha256": "5be78198b67f6a96537ff9c171f60e84b0acd0962e854619648771fa846a23a8",
+    "fixed_path": "/year/256.html#K-GOG-256-01",
+    "description": "冬11月、椽那部の明臨笏覩が公主（王女）を娶り駙馬都尉となる。12月、雪が降らず、疫病大流行。",
+    "source": "三国史記 巻17 高句麗本紀 第五・中川王"
+  },
+  "K-SILLA-256-01": {
+    "original_sha256": "a74f7cc1e487c7d09936df8175b9cae494e545abfd513215a4065321923facc6",
+    "fixed_path": "/year/256.html#K-SILLA-256-01",
+    "description": "春3月、東海に大魚3匹が出現。長さ3丈、高さ1丈2尺。冬10月晦、日食。",
+    "source": "三国史記 巻2 新羅本紀 第二・沾解尼師今"
+  },
+  "K-BAEKJE-257-01": {
+    "original_sha256": "705bea97cc6c47413dd6c5245b4913c26e97b7bc46c5c464ab3ae2096db6fdbd",
+    "fixed_path": "/year/257.html#K-BAEKJE-257-01",
+    "description": "春正月、大旱魃で樹木がすべて枯れる。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-BAEKJE-258-01": {
+    "original_sha256": "9c3dbf57f6825c1e5d5c90ec4a53733f1fe9f567fb832d923ea508afe8202b3f",
+    "fixed_path": "/year/258.html#K-BAEKJE-258-01",
+    "description": "春、靺鞨の酋長・羅渇が良馬10匹を献上。王は使者を厚遇して帰す。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-BAEKJE-259-01": {
+    "original_sha256": "a3b6ca71d2cb8286cf6d1aaf2b408c53fb7fe12955edee8bb96d77eced2bd2ab",
+    "fixed_path": "/year/259.html#K-BAEKJE-259-01",
+    "description": "秋9月、宮の東に青紫の楼閣のような雲が起こる。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-GOG-259-01": {
+    "original_sha256": "17c9fe266d6884a027f6c98c4c17a23a17f9dea0101f0af548198efe27940632",
+    "fixed_path": "/year/259.html#K-GOG-259-01",
+    "description": "冬12月、王が杜訥の谷で狩猟。魏将尉遅楷（名が長陵の諱を犯すとの原注）が侵攻し、王は精騎5000を選び梁貊の谷で破り8000余級を斬首したと記す。",
+    "source": "三国史記 巻17 高句麗本紀 第五・中川王"
+  },
+  "K-SILLA-259-01": {
+    "original_sha256": "7c0ac26dc0a573d18b365306f1f70c0043dd5539dc3688ac842619926ad44898",
+    "fixed_path": "/year/259.html#K-SILLA-259-01",
+    "description": "秋7月、旱魃と蝗害。凶作で盗賊が多発。",
+    "source": "三国史記 巻2 新羅本紀 第二・沾解尼師今"
+  },
+  "K-BAEKJE-260-01": {
+    "original_sha256": "63c8f8fdef5a69f33adc497a3211ce942059fa84157d539959acaac1f1eb9c0a",
+    "fixed_path": "/year/260.html#K-BAEKJE-260-01",
+    "description": "春正月、内臣佐平（宣納、王命等の伝達・取次）、内頭佐平（財政・庫蔵）、内法佐平（儀礼）、衛士佐平（近衛兵）、朝廷佐平（司法・刑獄）、兵官佐平（外の兵馬・軍事）を置く。六佐平を1品とし、達率2品、恩率3品、徳率4品、扞率5品、奈率6品、将徳7品、施徳8品、固徳9品、季徳10品、対徳11品、文督12品、武督13品、佐軍14品、振武15品、克虞16品を設置。2月、6品以上は紫衣・銀花の冠、11品以上は緋衣（7～11品）、16品以上は青衣（12～16品）と定める。3月、王弟優寿を内臣佐平とする。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-GOG-260-01": {
+    "original_sha256": "b91333e33989fa3b255fe7345230d4cf0c8b99a866bf5d8bef26abd6e9b7adc1",
+    "fixed_path": "/year/260.html#K-GOG-260-01",
+    "description": "秋9月、卒本に赴き始祖廟を祭る。",
+    "source": "三国史記 巻17 高句麗本紀 第五・中川王"
+  },
+  "K-GOG-260-02": {
+    "original_sha256": "e5b6feb9ff09a6b60209b52aaaa7e4c0e8d1eb66814063a0820bcd5b4624c19d",
+    "fixed_path": "/year/260.html#K-GOG-260-02",
+    "description": "秋9月、卒本で始祖廟を祭る。（雑志が各王代の同様の祭祀をまとめて記す。）",
+    "source": "三国史記 巻32 雑志 第一（祭祀）・中川王"
+  },
+  "K-SILLA-260-01": {
+    "original_sha256": "4e8dbd72dbaa1e080498599e93bc780c9a4c847b91856691f4e2c60c6fee1c46",
+    "fixed_path": "/year/260.html#K-SILLA-260-01",
+    "description": "夏、大雨で山崩れ40余か所。秋7月、東に彗星が現れ25日で消滅。",
+    "source": "三国史記 巻2 新羅本紀 第二・沾解尼師今"
+  },
+  "C031": {
+    "original_sha256": "33f3876ad021430e0f627799a075660236ddba759526398e1f29ddee405512c4",
+    "fixed_path": "/year/261.html#C031",
+    "description": "楽浪の外夷である韓・濊貊がそれぞれ属民を率いて朝貢。",
+    "source": "『三国志』巻4 魏書・三少帝紀・魏元帝・景元二年7月"
+  },
+  "K-BAEKJE-261-01": {
+    "original_sha256": "5c957e01aea1bae5090986f77a2ee58311efbed4692f29938e868e06b58bcf99",
+    "fixed_path": "/year/261.html#K-BAEKJE-261-01",
+    "description": "春正月初吉（1日と解する）、王は紫の大袖袍、青錦袴、金花で飾る烏羅冠、素皮帯、黒革靴を着用し、南堂で政務を聴く。2月、真可を内頭佐平、優豆を内法佐平、高寿を衛士佐平、昆奴を朝廷佐平、惟己を兵官佐平に任命。3月、新羅に和を請うが拒まれる。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-SILLA-261-01": {
+    "original_sha256": "dd59a2ff9388e3ab8c46d35e8cf116019712f9d95a7998c292e2b1956182d402",
+    "fixed_path": "/year/261.html#K-SILLA-261-01",
+    "description": "春2月、達伐城を築き奈麻克宗を城主とする。3月、百済が和を求めるが拒絶。冬12月28日、王が急病で薨去。",
+    "source": "三国史記 巻2 新羅本紀 第二・沾解尼師今"
+  },
+  "K-BAEKJE-262-01": {
+    "original_sha256": "a5bca6b02954cade64032c6ac072252b8089fb9fc26c3501ec4b9c772b69a0a9",
+    "fixed_path": "/year/262.html#K-BAEKJE-262-01",
+    "description": "春正月、官人の収賄と窃盗を禁じ、不正に得た財物の3倍を徴し終身禁錮とする。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-GOG-262-01": {
+    "original_sha256": "7213421a5c1fe0d1e0a40c2674aaa44ab7749cd408c110fcb41a271e60a3ce34",
+    "fixed_path": "/year/262.html#K-GOG-262-01",
+    "description": "秋7月、箕丘で狩猟し白いノロジカを獲る。冬11月、雷・地震。",
+    "source": "三国史記 巻17 高句麗本紀 第五・中川王"
+  },
+  "K-SILLA-262-01": {
+    "original_sha256": "4e7c177850475bdbd032dd36b6becf36361bb06268a8b1813d851eda651020e3",
+    "fixed_path": "/year/262.html#K-SILLA-262-01",
+    "description": "味鄒（味照とも）が即位。金姓。母は朴氏で葛文王伊柒の娘、妃は昔氏光明夫人（助賁王の娘）。祖先閼智は鶏林で脱解王に見出され宮中で育ち大輔となった。閼智―勢漢―阿道―首留―郁甫―仇道―味鄒の系譜。沾解に子がなく国人が味鄒を立て、金氏王統の始まりとする。",
+    "source": "三国史記 巻2 新羅本紀 第二・味鄒尼師今"
+  },
+  "K-SILLA-262-02": {
+    "original_sha256": "b1733ea4941782bd63718a1deb7caa149fdd8ee7480072515c29ce75455b0c8b",
+    "fixed_path": "/year/262.html#K-SILLA-262-02",
+    "description": "春3月、宮東の池に龍。秋7月、金城西門が火災、民家300余区に延焼。",
+    "source": "三国史記 巻2 新羅本紀 第二・味鄒尼師今"
+  },
+  "P040": {
+    "original_sha256": "e5dd9ac56760fd1c1a9d8fa1cda77e7c365b81ae1f3cae8b69e8aab4ab3faafe",
+    "fixed_path": "/year/262.html#P040",
+    "description": "夏4月、遼東郡は肅慎国が通訳を重ねて使者を送り、弓30張（長さ3尺5寸）、楛矢（長さ1尺8寸）、石の矢じり300枚、皮・骨・鉄を交えた鎧20領、貂の皮400枚を献上したと報告した。",
+    "source": "三国志 巻4 魏書・三少帝紀・陳留王・景元三年4月"
+  },
+  "P042": {
+    "original_sha256": "4ba3dd4b5773bfeb722fd323eb6b045c09c47fd85171905669011ffde59b67ce",
+    "fixed_path": "/year/262.html#P042",
+    "description": "景元3年夏4月、肅慎が楛矢・石の矢じり・弓・鎧・貂の皮などを献上し、魏の天子は大将軍府に帰属させるよう命じた。",
+    "source": "晋書 巻2 帝紀第二・文帝紀・景元三年4月"
+  },
+  "C066": {
+    "original_sha256": "a3b97b6e49ef51919906a74445099dd6b3c05286747508f353c658b9fa18e8e8",
+    "fixed_path": "/year/263.html#C066",
+    "description": "鍾会は蜀に向けた檄文で、魏の君主が徳を備え、宰輔が王室に尽力し、諸国が和し、広く徳を施したため肅慎も貢ぎ物を届けたと述べた。",
+    "source": "三国志 巻28 魏書・王毌丘諸葛鄧鍾伝・鍾会伝・景元四年の征蜀"
+  },
+  "K-SILLA-263-01": {
+    "original_sha256": "7e4b5a6fa1fd297f751c8542d0427444b30f1912d6418cada3c1d8a543da7b90",
+    "fixed_path": "/year/263.html#K-SILLA-263-01",
+    "description": "春正月、伊飡良夫を舒弗邯とし内外軍事も統括させる。2月、国祖廟を親祭、大赦。父仇道を葛文王に封ずる。",
+    "source": "三国史記 巻2 新羅本紀 第二・味鄒尼師今"
+  },
+  "K-SILLA-264-01": {
+    "original_sha256": "ffe60e1cdbad86432562c9640de6b5f12f5674f74d1e0fe51a0afddaeda3eebe",
+    "fixed_path": "/year/264.html#K-SILLA-264-01",
+    "description": "春2月、東方を巡幸して海を眺めた。3月、黄山へ行き、高齢者や貧しく自活できない者の事情を尋ね救済。",
+    "source": "三国史記 巻2 新羅本紀 第二・味鄒尼師今"
+  },
+  "K-BAEKJE-266-01": {
+    "original_sha256": "ce00bb412b1304470bb9fe5bfdd817da448ff665a0aab6e7ec0f51abc2d5cffb",
+    "fixed_path": "/year/266.html#K-BAEKJE-266-01",
+    "description": "秋8月、新羅烽山城を攻めるが城主直宣と壮士200人に撃退される。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-SILLA-266-01": {
+    "original_sha256": "29adea150dcf17a639a6dafc1d25b9ab6df4675aa3dbdb2df34ce3926616b52a",
+    "fixed_path": "/year/266.html#K-SILLA-266-01",
+    "description": "秋8月、百済が烽山城を攻める。城主直宣が壮士200で撃退。王は直宣を一吉飡に任命し兵士に厚賞。",
+    "source": "三国史記 巻2 新羅本紀 第二・味鄒尼師今"
+  },
+  "P037": {
+    "original_sha256": "b57a323fe8962e149d71568440c803826d80b05180509383eaa42cd8428b2969",
+    "fixed_path": "/year/266.html#P037",
+    "description": "倭人が来て方物を献じた。",
+    "source": "晋書 巻3 武帝紀・泰始二年11月己卯"
+  },
+  "P043": {
+    "original_sha256": "8d19f344eaeacffc13c12010662d94ddddd80e05052bf56dbe3fe3b0177ac9c9",
+    "fixed_path": "/year/266.html#P043",
+    "description": "『晋起居注』によれば、晋武帝の泰始2年10月、倭の女王が通訳を重ねて使者を遣わし貢献したという。",
+    "source": "日本書紀 巻9 神功皇后紀六十六年 注引『晋起居注』"
+  },
+  "K-SILLA-268-01": {
+    "original_sha256": "16e1b33f83d94027435d774569abcb4b2252b9c43f213f5281ce829ccb3a69b7",
+    "fixed_path": "/year/268.html#K-SILLA-268-01",
+    "description": "春夏に雨が降らず、南堂に群臣を集め政治・刑罰の得失を直接問い、使者5人を派遣して民の苦しみを巡察させる。",
+    "source": "三国史記 巻2 新羅本紀 第二・味鄒尼師今"
+  },
+  "K-BAEKJE-269-01": {
+    "original_sha256": "a3da0caf4b0f1b11df0c0507f0f03030ae1abc81969b20acf385e23add4bc1f4",
+    "fixed_path": "/year/269.html#K-BAEKJE-269-01",
+    "description": "秋9月、紫宮に彗星。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-GOG-270-01": {
+    "original_sha256": "b2f9a81ad7a8e9cb843aabcfc6db026dd7bb9ac8fce397fd0a73623eb7b7103c",
+    "fixed_path": "/year/270.html#K-GOG-270-01",
+    "description": "冬10月、王薨去。中川の原に葬り中川王と号した。",
+    "source": "三国史記 巻17 高句麗本紀 第五・中川王"
+  },
+  "K-GOG-270-02": {
+    "original_sha256": "1f5b89cba3ace050f1fac97a45d73479f7029333b111319986cf94f2837eb153",
+    "fixed_path": "/year/270.html#K-GOG-270-02",
+    "description": "西川王（西壌とも）、諱薬盧（若友とも）、中川王の第2子。聡明で仁慈、国人に敬愛された。中川王8年に太子となり23年冬10月の薨去で即位。",
+    "source": "三国史記 巻17 高句麗本紀 第五・西川王"
+  },
+  "C051": {
+    "original_sha256": "75ab5741cbcd330afed4d06da55052cb7f4b7b62568277ce92126b1e892ae945",
+    "fixed_path": "/year/271.html#C051",
+    "description": "8月丙戌に、征東大将軍衛瓘を征北大将軍・都督幽州諸軍事とした。",
+    "source": "『晋書』巻3 武帝紀・泰始七年8月丙戌"
+  },
+  "K-GOG-271-01": {
+    "original_sha256": "ebec52105e6c491a9831461fc19456c4349b0b15a71c05cd9e9692737335d2da",
+    "fixed_path": "/year/271.html#K-GOG-271-01",
+    "description": "春正月、西部の大使者（官位）・于漱の娘を王后とする。秋7月、国相陰友が死去し9月に尚婁（陰友の子）を国相とする。冬12月、地震。",
+    "source": "三国史記 巻17 高句麗本紀 第五・西川王"
+  },
+  "K-BAEKJE-272-01": {
+    "original_sha256": "e8b7f867687d12f9800a93e64a153b1d84406ce71e6081515ac17c9fd1329e67",
+    "fixed_path": "/year/272.html#K-BAEKJE-272-01",
+    "description": "冬11月、兵を派遣して新羅に侵入。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-GOG-272-01": {
+    "original_sha256": "63d3023e3e833ac5be2fefffb9b82acccf4cb29b5a6c12bf6b476bd3f19a47dd",
+    "fixed_path": "/year/272.html#K-GOG-272-01",
+    "description": "夏4月、霜が麦を害し、6月、大旱魃。",
+    "source": "三国史記 巻17 高句麗本紀 第五・西川王"
+  },
+  "K-SILLA-272-01": {
+    "original_sha256": "aa558d3efbe8b7967f25e933e122a54a7878ba8e7ab8d267d7007f73393a6b75",
+    "fixed_path": "/year/272.html#K-SILLA-272-01",
+    "description": "春2月、農事を害することをすべて除くよう命令。秋7月、霜・雹が穀物を害す。冬11月、百済が侵入。",
+    "source": "三国史記 巻2 新羅本紀 第二・味鄒尼師今"
+  },
+  "K-GOG-273-01": {
+    "original_sha256": "26e7512569a7e1419fe8333c0c31c4c84b7ea57b821d22034e7a1ac45a50bc6d",
+    "fixed_path": "/year/273.html#K-GOG-273-01",
+    "description": "秋7月丁酉朔、日食。飢民を倉を開いて救済。",
+    "source": "三国史記 巻17 高句麗本紀 第五・西川王"
+  },
+  "P033": {
+    "original_sha256": "9d69c48750bde04b074bf6258c628dd75c0242b6f869828648dfd12238306caf",
+    "fixed_path": "/year/273.html#P033",
+    "description": "鮮卑が広寧を侵し、多くの住民を殺害・拉致したと記す。",
+    "source": "晋書 巻3 武帝紀・泰始九年秋7月"
+  },
+  "C049": {
+    "original_sha256": "ca8da084d02599c848f98800705756fb5aeebb884a47396f600fb2cdc521e494",
+    "fixed_path": "/year/274.html#C049",
+    "description": "2月、幽州の五郡を分けて平州を置いた。",
+    "source": "『晋書』巻3 武帝紀・泰始十年2月"
+  },
+  "P034": {
+    "original_sha256": "15562f1fcc9308c0617561effae314b8e751670e054af5a544375e7dc058f10a",
+    "fixed_path": "/year/275.html#P034",
+    "description": "鮮卑力微が子を遣わし献上した。",
+    "source": "晋書 巻3 武帝紀・咸寧元年6月"
+  },
+  "C032": {
+    "original_sha256": "54b90fc9f187206e1d2c77aa0f3143a3ec5e123d90a3e296a993cf71ba6f1042",
+    "fixed_path": "/year/276.html#C032",
+    "description": "昌黎・遼東・玄菟・帯方・楽浪の五郡国を分け平州を置く。26県・1万8100戸を統べる。",
+    "source": "『晋書』巻14 地理志上・平州・咸寧二年10月"
+  },
+  "C033": {
+    "original_sha256": "7315182ee9b7d3721b3ffcfded1aa9d47413002a155f3b4df98c8e5566e9e7c1",
+    "fixed_path": "/year/276.html#C033",
+    "description": "2月に東夷8国、7月に17国が帰化・内附した。",
+    "source": "『晋書』巻3 武帝紀・咸寧二年2月・7月"
+  },
+  "C050": {
+    "original_sha256": "8f8121a659c7d66557bc0b3453ff6929166cd8ef901ab690ef7e9fa2129a028a",
+    "fixed_path": "/year/276.html#C050",
+    "description": "この月、平州刺史傅詢と前広平太守孟桓が清廉で名高かったため、傅詢に絹二百匹、孟桓に百匹を下賜した。",
+    "source": "『晋書』巻3 武帝紀・咸寧二年12月"
+  },
+  "K-GOG-276-01": {
+    "original_sha256": "59478f2e2212f176c33647e6a8bb22d1048107bdd3bb27dec8e58b3782c4f014",
+    "fixed_path": "/year/276.html#K-GOG-276-01",
+    "description": "夏4月、王は新城（国の東北の大鎮とも）へ赴き狩猟して白鹿を獲る。秋8月、帰還。9月、神雀が宮廷に集まる。",
+    "source": "三国史記 巻17 高句麗本紀 第五・西川王"
+  },
+  "K-SILLA-276-01": {
+    "original_sha256": "98219d34dc51e5e3135a037fd6a3d3f6ed003a6ebc51df7443303b8db091d4d0",
+    "fixed_path": "/year/276.html#K-SILLA-276-01",
+    "description": "春2月、臣下が宮室の改築を求めるが王は民を使役することを重く見て拒む。",
+    "source": "三国史記 巻2 新羅本紀 第二・味鄒尼師今"
+  },
+  "C034": {
+    "original_sha256": "d1ae5217dbe5eda8e649d9434c51fcd28fc94fc4f409f844f4626c9bc7c6f31d",
+    "fixed_path": "/year/277.html#C034",
+    "description": "馬韓が再び来朝した。",
+    "source": "『晋書』巻97 四夷伝・東夷・馬韓・咸寧三年"
+  },
+  "C035": {
+    "original_sha256": "1d5d8a1c13db98ac12fb7c29bb5b08f5894394464b5689696563e0251592e647",
+    "fixed_path": "/year/277.html#C035",
+    "description": "東夷三国など諸族が前後して部落を率い内附。",
+    "source": "『晋書』巻3 武帝紀・咸寧三年・是歳"
+  },
+  "P035": {
+    "original_sha256": "0a518e9a62bfe855e01670d1ca50eaa7f8ba0458baa434216b40c4a2c220e535",
+    "fixed_path": "/year/277.html#P035",
+    "description": "征北大将軍衛瓘に鮮卑力微を討たせた。",
+    "source": "晋書 巻3 武帝紀・咸寧三年春正月"
+  },
+  "C036": {
+    "original_sha256": "a82586579fed4fab951caacb5bd5cd76f8f95a9aa415d8f10bd57ea651558783",
+    "fixed_path": "/year/278.html#C036",
+    "description": "翌年、馬韓はさらに内附を求めた。",
+    "source": "『晋書』巻97 四夷伝・東夷・馬韓・咸寧四年"
+  },
+  "C037": {
+    "original_sha256": "4c3c1c0a91ce70c407eca520a50167ef3166fd03fc836955eee02a89fa2cbcb7",
+    "fixed_path": "/year/278.html#C037",
+    "description": "3月東夷6国が来献、この年9国が内附。",
+    "source": "『晋書』巻3 武帝紀・咸寧四年3月・是歳"
+  },
+  "C052": {
+    "original_sha256": "0f5d9306c44a249bbd0b1eedeea03e2a11cef2e727157100f7249850679225ac",
+    "fixed_path": "/year/278.html#C052",
+    "description": "冬10月、征北大将軍衛瓘を尚書令とした。",
+    "source": "『晋書』巻3 武帝紀・咸寧四年10月"
+  },
+  "K-BAEKJE-278-01": {
+    "original_sha256": "2ba59bc1a5136ee7e13b7bee6b267b0ec65287fabc9bff23d0d441c7b5c364bd",
+    "fixed_path": "/year/278.html#K-BAEKJE-278-01",
+    "description": "冬10月、出兵して新羅槐谷城を包囲。",
+    "source": "三国史記 巻24 百済本紀 第二・古尒王"
+  },
+  "K-SILLA-278-01": {
+    "original_sha256": "8f99a924c8de2718bbdd1a7d92e6bc68e22dca95aa1e81205b85f8eb5aacc7dd",
+    "fixed_path": "/year/278.html#K-SILLA-278-01",
+    "description": "夏4月、暴風で樹木が抜ける。冬10月、百済が槐谷城を包囲。波珍飡正源に迎撃させる。",
+    "source": "三国史記 巻2 新羅本紀 第二・味鄒尼師今"
+  },
+  "C038": {
+    "original_sha256": "6122c47a8967c30d883f6c3651d5068d61df7042bf7c519cdac27edba3b3cf2d",
+    "fixed_path": "/year/279.html#C038",
+    "description": "肅慎が楛矢・石砮を献上。",
+    "source": "『晋書』巻3 武帝紀・咸寧五年12月"
+  },
+  "C039": {
+    "original_sha256": "7d84d0bddab6f52b5ae703cd0a298d5854f756bf87c2234856bb7e9ea3028364",
+    "fixed_path": "/year/280.html#C039",
+    "description": "武帝太康元年・二年、馬韓の首長が頻繁に使者を遣わし方物を献じた（281年は対象外）。",
+    "source": "『晋書』巻97 四夷伝・東夷・馬韓・太康元年"
+  },
+  "C040": {
+    "original_sha256": "dcafd2d270f6f0cd0900e16a1ed99a344422cd1dba664c7fd0a70bf89840b33d",
+    "fixed_path": "/year/280.html#C040",
+    "description": "太康元年、辰韓王が使者を遣わして方物を献じた。",
+    "source": "『晋書』巻97 四夷伝・東夷・辰韓・太康元年"
+  },
+  "C041": {
+    "original_sha256": "4c88f96806e6d90d3b24236f32858f3a5cac84b591fa2f1a4a7ed47803779436",
+    "fixed_path": "/year/280.html#C041",
+    "description": "6月に東夷10国が帰化、7月に20国が朝献。",
+    "source": "『晋書』巻3 武帝紀・太康元年6月・7月"
+  },
+  "C062": {
+    "original_sha256": "5d6cf5529661953aae6c2844782b1a8d76d140fe4e2a54689dd0733d21ccef2c",
+    "fixed_path": "/year/280.html#C062",
+    "description": "西晋が呉を平定、中国三国の分立が終わる。",
+    "source": "晋書 巻3 武帝紀・太康元年"
+  },
+  "K-GOG-280-01": {
+    "original_sha256": "8ec6c235050078475ae50c57c45e0ff9a0dee189548665c0b6727a442c4ae0b1",
+    "fixed_path": "/year/280.html#K-GOG-280-01",
+    "description": "冬10月、粛慎が国境を侵して民を害した。王は自らの徳と威が不足して隣敵の侵入を招いたと述べ、智謀と武勇を備えた将を推薦させ、群臣は弟の達賈を推す。達賈を派遣すると檀盧城を攻略し酋長を殺害、600余家を扶余南の烏川に移し、6～7部落を服属させた。王は達賈を安国君に封じ、内外軍事と梁貊・粛慎の諸部落を統轄させた。",
+    "source": "三国史記 巻17 高句麗本紀 第五・西川王"
+  },
+  "K-SILLA-280-01": {
+    "original_sha256": "673edf275ec915c6d8cb32e610d29de36994a31e3d285bb9cada18bdec61778e",
+    "fixed_path": "/year/280.html#K-SILLA-280-01",
+    "description": "夏4月、旱魃。囚人の審査。",
+    "source": "三国史記 巻2 新羅本紀 第二・味鄒尼師今"
+  },
+  "K-U01": {
+    "original_sha256": "20fbe6661d343112c71b4b030af3bdbba09d10500e6217637d9a8bbb93793cb1",
+    "fixed_path": "/korean-supp.html#K-U01",
+    "description": "故国川王（国襄とも、諱男武・伊夷模とも）は新大王伯固の次子。伯固の死後、長子抜奇が不肖として伊夷模を王にした。建安初、抜奇は兄であり王位を得られなかったことを恨み、消奴部の加（部族の長）と、それぞれ下戸3万余人を率い、公孫康に降り沸流水上へ戻って住んだ。王は身長9尺で雄偉、鼎を持ち上げる力を持ち、政務の判断は寛厳中庸だった。即位自体は179年。年表からこの全文を参照する。山上王即位条（197年）と伝承の異同あり。",
+    "source": "三国史記 巻16 高句麗本紀 第四・故国川王即位条（179年の記事中の後日談）"
+  },
+  "K-U02": {
+    "original_sha256": "93afe7ca0383fb46be36365499488aa8f81939a411777c6ff89889c9b1730121",
+    "fixed_path": "/korean-supp.html#K-U02",
+    "description": "旧来新羅に属した沙梁伐国が突然百済に帰属したので、昔于老は兵を率いて討滅した。列伝の叙述順では于老死亡の前。",
+    "source": "三国史記 巻45 列伝 第五・昔于老伝"
+  },
+  "K-U03": {
+    "original_sha256": "c199bb42126c0af29fc8723dabc31762ef25fbce1c77b295dd3bacf1c7ca897d",
+    "fixed_path": "/korean-supp.html#K-U03",
+    "description": "倭の大臣が来聘。昔于老の妻が王に請い、私的に倭使を饗応し、泥酔すると壮士に引きずらせ庭で焼き殺して前の恨みを報いた。倭人は怒って金城を攻めたが攻略できず引き揚げた。年不明で281～284年の可能性がある。",
+    "source": "三国史記 巻45 列伝 第五・昔于老伝"
+  },
+  "K-U04": {
+    "original_sha256": "197b04e07ca5b14308a97311ae5a710b201bf561adf37d4442b03403a15b520c",
+    "fixed_path": "/korean-supp.html#K-U04",
+    "description": "于老は大臣として軍国を掌り、戦えば勝ち、勝てずとも敗れなかった点で並外れた計略があった。しかし一言の失言で死に、二国を戦わせ、妻の復讐も変事で正道ではない。それがなければ功績を記録するに足るとする。",
+    "source": "三国史記 巻45 列伝 第五・昔于老伝 論"
+  },
+  "K-U05": {
+    "original_sha256": "659dda6447f25d83d9702e3260d43f52866163354986e7249ab9e8549ba523d9",
+    "fixed_path": "/korean-supp.html#K-U05",
+    "description": "尚州は沾解王時に沙伐国を取って州とした。その後の法興王・真興王・神文王・景徳王時の沿革、領県についても原文にある。沙梁伐国との異同に注意。",
+    "source": "三国史記 巻34 雑志 第三・地理一（尚州）"
+  },
+  "K-U06": {
+    "original_sha256": "1ed9df2ee12deee0cdbd200b4976320bebc9dc6af47a0e989993ccb7a798eb46",
+    "fixed_path": "/korean-supp.html#K-U06",
+    "description": "臨皐郡の領県の一つ、臨川県は助賁王が骨火小国を討って県とした。景徳王が改名し編纂時には永州に合属。新羅本紀236年の骨伐国の帰降と同一かは断定しない。",
+    "source": "三国史記 巻34 雑志 第三・地理一（臨皐郡・臨川県）"
+  },
+  "K-U07": {
+    "original_sha256": "7e32281c49ac5213b5a9da5541c0c5dc51163a3aa18a11efd5b5cbe2ab881f20",
+    "fixed_path": "/korean-supp.html#K-U07",
+    "description": "古記に基づいて歴代王の卒本訪問と始祖廟祭祀などを列挙。故国川王の祭祀を元年9月とするが本紀は2年（180年）9月。東川王2年（228年）、中川王13年（260年）は本紀と一致する。中国史書が記す祭祀の概説も含む。",
+    "source": "三国史記 巻32 雑志 第一・祭祀"
+  },
+  "K-U08": {
+    "original_sha256": "550c2e6b83b9de5c1b93cba008701cc033244761b0d7e88e6edc84400949102d",
+    "fixed_path": "/korean-supp.html#K-U08",
+    "description": "古記の天地祭祀の例に古尒王5・10・14年（238・243・247年）を挙げる。冊府元亀の引用や始祖に関する編者の議論も含む。",
+    "source": "三国史記 巻32 雑志 第一・祭祀"
+  },
+  "K-U09": {
+    "original_sha256": "8341918193d83cc5a8ddc7304d96719db5d009ee554047bd5771e17cef382263",
+    "fixed_path": "/korean-supp.html#K-U09",
+    "description": "新羅古記によれば、初め晋人が七絃琴を高句麗に贈った。弾き方が分からず懸賞すると第二相王山岳が本来の形を保ちつつ制度を変えて作り、100余曲を奏したところ玄鶴が舞い、玄鶴琴（後に玄琴）と称した。以後の新羅伝承も原文に含む。晋代としか明記されないので西晋初期の出来事と断定できない。",
+    "source": "三国史記 巻32 雑志 第一・楽（玄琴の由来）"
+  },
+  "S001": {
+    "original_sha256": "706c7e351d89e492749ff6e5c41b4fe3a36cbfe436b8b87fb35565ccfd1d520e",
+    "fixed_path": "/supp-other.html#S001",
+    "description": "第13代末鄒尼叱今（末祖・末古とも）は金閼智の七世の孫で、聖徳があった。理解から譲位を受け王位に登った。金氏で最初に即位したので後世の金氏諸王が始祖とし、陵を始祖堂と称するのはもっともであると注記する。在位23年で死去し、陵は興輪寺の東にある。",
+    "source": "一然『三国遺事』巻一 紀異・末鄒王竹葉軍（冒頭）"
+  },
+  "S002": {
+    "original_sha256": "073ab116636b180ef5a2f166458ac97bcc78d8ea4c30e1f6181d6de1976c22a7",
+    "fixed_path": "/supp-other.html#S002",
+    "description": "（始祖鄒牟王は）世子の儒留王に後事を託して道をもって国を治めさせた。大朱留王がその基業を継承し、やがて十七世孫の国岡上広開土境平安好太王に至った。",
+    "source": "広開土王碑（好太王碑）・第1面第4行"
+  },
+  "S003": {
+    "original_sha256": "f5b94987029aa03403f9cf65da7d7332f96b92648d672ee6cb7660a3c653401e",
+    "fixed_path": "/supp-other.html#S003",
+    "description": "百済と新羅は、もと属民であり、以前から朝貢していたと碑文は述べる。",
+    "source": "広開土王碑（好太王碑）・第1面第8～9行"
+  },
+  "S004": {
+    "original_sha256": "68170e8bee8df104832bfe722268a5a92e85cdb5c22e2cf0d196fb740bd8310d",
+    "fixed_path": "/supp-other.html#S004",
+    "description": "永楽20年庚戌（410年）。東夫餘はもと鄒牟王の属民であったが、途中で背いて朝貢しなくなったと碑文は述べる。",
+    "source": "広開土王碑（好太王碑）・第3面第6行・永楽20年条"
+  },
+  "S005": {
+    "original_sha256": "5a7792efbdfbb733ee5c12d20d5f3fe61b6f1aa84d7f9e2aaff9d2f7d607c164",
+    "fixed_path": "/supp-other.html#S005",
+    "description": "また高句麗の教化を慕って官に従い来た者として、味仇婁鴨盧などを挙げる。",
+    "source": "広開土王碑（好太王碑）・第3面第7行・永楽20年条（抜粋）"
+  },
+  "S006": {
+    "original_sha256": "81768b8660d2e85350a11bedee2617a46aaa5995be5bc9a41ca2b09c81f36668",
+    "fixed_path": "/supp-other.html#S006",
+    "description": "守墓人の戸数。賣句余の民は国烟2戸、看烟3戸であった。",
+    "source": "広開土王碑（好太王碑）・第3面第8行・守墓人烟戸条（抜粋）"
+  },
+  "S007": {
+    "original_sha256": "a4a82f0402bfb3bc3a09253066af2ce567fd03bf351537b0b72f392d95e205ec",
+    "fixed_path": "/supp-other.html#S007",
+    "description": "永楽8年戊戌（398年）、王は命令して分遣隊を派遣し、肅慎の土地や谷を巡察させた。",
+    "source": "広開土王碑（好太王碑）・第2面第5～6行・永楽8年条（抜粋）"
+  },
+  "S008": {
+    "original_sha256": "7458f56eed6e2c4f2e855bf925628e2a3f78768972f3808f7f0cd24c40b503ab",
+    "fixed_path": "/supp-other.html#S008",
+    "description": "祖先の王や先王は、遠近の旧民を徴発し、墓を守り清掃させていたと述べる。",
+    "source": "広開土王碑（好太王碑）・第4面第5行"
+  },
+  "U001": {
+    "original_sha256": "c2f72ae3a74ed3d0db358e1507eeda0e087657b0e94598f7243393e1b2fe45de",
+    "fixed_path": "/undated-b-1.html#U001",
+    "description": "桓帝・霊帝末、韓と濊が強盛となり、郡県では制御できず、民が多く韓国へ流入した。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・韓"
+  },
+  "U002": {
+    "original_sha256": "89a4a2e51f419ad450a8148814e5c80784fc6cb72b5e1a9796302079942df970",
+    "fixed_path": "/undated-b-1.html#U002",
+    "description": "霊帝末、韓・濊がともに強盛となり、郡県は統制不能となった。百姓は乱に苦しみ韓へ流亡した。",
+    "source": "『後漢書』巻85 東夷列伝・韓"
+  },
+  "U003": {
+    "original_sha256": "65093eaf1f7a6a792cbfe8406326d51d88e5f8216e9d582422d53cc3c40dbad9",
+    "fixed_path": "/undated-b-1.html#U003",
+    "description": "東に高句麗を討ち、西に烏丸を攻め、威勢は海外に及んだ。",
+    "source": "『三国志』巻8 魏書・二公孫陶四張伝・公孫度伝"
+  },
+  "U004": {
+    "original_sha256": "86765d460c76acefdf4558f8ca1f02fb27f58224fdd2a60170733c24901dd055",
+    "fixed_path": "/undated-b-1.html#U004",
+    "description": "伯固は大加優居・主簿然人らを派遣して公孫度を助け、富山の賊を破った。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・高句麗"
+  },
+  "U005": {
+    "original_sha256": "a7b5d539687aba6032e013223e8256ccff74f4b769b158e3430e36795c205790",
+    "fixed_path": "/undated-b-1.html#U005",
+    "description": "本来玄菟に属した扶余の王尉仇台は遼東に帰属。高句麗と鮮卑が強く、扶余が両者の間にあったので公孫度は宗族の娘を妻に与えた。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・夫餘"
+  },
+  "U006": {
+    "original_sha256": "ce2e86e0a4a057aef0fc1621068a1e3805e1d88e2b59b1928f93b65f428060c1",
+    "fixed_path": "/undated-b-1.html#U006",
+    "description": "扶余はもと玄菟に属し、献帝期、その王が遼東に属することを求めた。",
+    "source": "『後漢書』巻85 東夷列伝・夫餘国"
+  },
+  "U007": {
+    "original_sha256": "1cda9f68dd8c4b88f21e7af933616baebfc0f9d3db058cbbbd839d4c6da723ec",
+    "fixed_path": "/undated-b-1.html#U007",
+    "description": "伯固の死後、兄の抜奇を立てず弟伊夷模を王とした。伯固の時から遼東をしばしば侵し、亡胡500余家を受け入れていた。公孫康が攻撃し国を破り集落を焼き、抜奇は涓奴加とともに下戸3万余口を率い康に降り、沸流水に戻る。帰順していた胡も離反、伊夷模は新たな国を建てた。抜奇は遼東に赴き、残った子が古雛加駮位居である。その後玄菟を攻めたが、玄菟と遼東の連合軍に敗れた。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・高句麗"
+  },
+  "U008": {
+    "original_sha256": "ed4f051d6412cbca2d70ec33641d390a23a2cc721561c682baeb6bf24d41b502",
+    "fixed_path": "/undated-b-1.html#U008",
+    "description": "公孫康が屯有県以南の荒地を分け帯方郡とし、公孫模・張敞らを遣わして遺民を集め韓・濊を攻めた。旧民がしだいに出てきて、その後倭・韓は帯方に属したとする。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・韓"
+  },
+  "U009": {
+    "original_sha256": "f08646b1e585337c3c07ff6e3593514518bb2532a536d844e5d68fc882ddd77b",
+    "fixed_path": "/undated-b-2.html#U009",
+    "description": "漢以来扶余に従属していた挹婁が、重い租賦のため黄初年間に離反。扶余はたびたび討ったが服属させられなかった。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・挹婁"
+  },
+  "U010": {
+    "original_sha256": "57580d1cde8a473716a635a27e85257748b28fc56157976ac0b244419f1542a4",
+    "fixed_path": "/undated-b-2.html#U010",
+    "description": "伊夷模は灌奴部の女性との間に位宮をもうけた。伊夷模の死後、位宮が立つ。曾祖父宮に似て生まれてすぐ目を開いたため、似る意の位を付けたという。騎馬・狩猟に長じた。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・高句麗"
+  },
+  "U011": {
+    "original_sha256": "25bdcac14d7ab7c8bcd4eceb43cbd07a0646672d140150da7ce9e57febaf33b7",
+    "fixed_path": "/undated-b-2.html#U011",
+    "description": "尉仇台が死に簡位居が立つ。嫡子がなく庶子麻餘がいた。簡位居の死後、諸加が麻餘を擁立。牛加の兄の子位居は大使となり、財を惜しまず施したので国人が従い、毎年都に使いを遣わして貢献した。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・夫餘"
+  },
+  "U012": {
+    "original_sha256": "dff197723c11ed5ebb5d11483c19dae0ca0f6e01481505fafb3b4da016ccd9f7",
+    "fixed_path": "/undated-b-2.html#U012",
+    "description": "孫権は謝宏・中書陳恂を使い王宮を単于に任命し衣物・財宝を賜った。王宮は魏の幽州刺史の意向を受け、呉使の処置で忠誠を示すよう求められた。呉使が高句麗の使者を拘束したため王宮は謝罪し馬数百匹を提供。謝宏は笮咨・帯固に詔と賜物を託し馬80匹を載せ帰還した。",
+    "source": "『三国志』巻47 呉書・呉主伝・嘉禾二年条・裴注引『呉書』"
+  },
+  "U013": {
+    "original_sha256": "111e81530b434a07a84174520b4035973ba00b02b5cb1c00cef5b59ed54ca423",
+    "fixed_path": "/undated-b-2.html#U013",
+    "description": "明帝は帯方太守劉昕・楽浪太守鮮于嗣を密かに海路で遣わして両郡を平定。韓諸国の臣智に邑君印綬、次級に邑長を与えた。臣民は衣幘を好み朝謁時に借用し、自ら印綬・衣幘をつける者が千余人いた。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・韓"
+  },
+  "U014": {
+    "original_sha256": "5bf3da28db9ea45d0744d475b50ca9dfbcf960cdde79147440113f76331cc244",
+    "fixed_path": "/undated-b-2.html#U014",
+    "description": "毌丘儉が高句麗を討つ際王頎が扶余に赴くと、位居は大加に迎えさせ、軍糧を供給。位居は二心のあった叔父牛加父子を殺し、財産を没収、官へ帳簿を送った。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・夫餘"
+  },
+  "U015": {
+    "original_sha256": "d860861c6541becef9c5dc9541411a8a8e427c2503e0debf13a575e206d002b4",
+    "fixed_path": "/undated-c-1.html#U015",
+    "description": "呉林が楽浪が本来韓を統べたとして辰韓八国を楽浪に付す。通訳を通す過程で相違が生じ、臣智が韓の怒りをあおって帯方の崎離営を攻撃。弓遵・劉茂が出兵、弓遵は戦死し二郡が韓を滅ぼしたとする。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・韓"
+  },
+  "U016": {
+    "original_sha256": "2a3d95b58946379413c348c69cc24bcfef27b90fa9b45cd718cf0ccd320f190c",
+    "fixed_path": "/undated-b-2.html#U016",
+    "description": "卑弥呼死後、男王を立てたが国内が乱れ、宗女壹与（臺与）13歳を王とした。張政らが告諭し、壹与は掖邪狗ら20人に張政らを送り返させ、都へ生口・珠・雑錦を献じた。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・倭人"
+  },
+  "U017": {
+    "original_sha256": "dd62b568f208fd26d12f5ff679501d63cfb734ca45031da21206cb6c96fccf5b",
+    "fixed_path": "/undated-b-2.html#U017",
+    "description": "武帝の時、扶余は頻繁に朝貢した。",
+    "source": "『晋書』巻97 四夷伝・東夷・夫餘国"
+  },
+  "U018": {
+    "original_sha256": "e64e507b87d96bb781d2f7e191536398c83c3041de85a4a0ac141e6f60586ae5",
+    "fixed_path": "/undated-b-3.html#U018",
+    "description": "司馬昭が相となっていた景元末、肅慎が楛矢・石砮・弓甲・貂皮等を献じた。魏帝は相府に帰属させ、王傉鶏に錦罽・綿帛を賜った。",
+    "source": "『晋書』巻97 四夷伝・東夷・肅慎氏"
+  },
+  "U019": {
+    "original_sha256": "66ed7a468de54a90f788d4191e4ebfd9af5d7f3f805c1fe9d585918bd2996593",
+    "fixed_path": "/undated-d-1.html#U019",
+    "description": "後漢末公孫度が平州牧を自称、公孫氏三代に東夷九種が服事。魏は東夷校尉を襄平に置き、五郡を平州とし再び幽州に合わせ、公孫淵滅亡後に護東夷校尉を襄平に置いた。",
+    "source": "『晋書』巻14 地理志上・平州・平州"
+  },
+  "U020": {
+    "original_sha256": "2b198398293dd1c4096534ac3a3393e3a60f385c0677cce5e03475a1977d4240",
+    "fixed_path": "/undated-d-1.html#U020",
+    "description": "魏の高句麗遠征を通じて沃沮・肅慎の方面に及び、長老に尋ね、諸国の風俗を採取して国ごとの名・大小・異同を記したと陳寿は説明する。東夷にも礼器の形が残っていると述べ、前史を補う目的で編纂。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・東夷伝序"
+  },
+  "U021": {
+    "original_sha256": "4c0ab67c8005b71b820987fe636aaa5f5ec2662b4c099b07c796ea0bbcb14b02",
+    "fixed_path": "/undated-d-1.html#U021",
+    "description": "玄菟の北、南に高句麗、東に挹婁、西に鮮卑、北に弱水。方二千里・八万戸。農耕、宮室、倉庫、牢獄があり、馬加・牛加・豬加・狗加・大使などの官を置く。諸加が諸集落を分領し、下戸が従属した。祭天の迎鼓、白衣、外交使の跪拝、厳しい刑罰、相続婚、名馬・赤玉・貂・珠、軍事の占い、歌、殉葬、喪葬などを記す。魏略注は五月間の停喪、祭祀・白い喪服を記す。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・夫餘"
+  },
+  "U022": {
+    "original_sha256": "9fc28138dec675f5ca24c162017c4a4def6b45d8016b9a02b07b533f8761a007",
+    "fixed_path": "/undated-b-3.html#U022",
+    "description": "水旱で収穫が悪いと王の責任とし交替・殺害を求める旧俗。麻餘の死後6歳の依慮が即位。漢代の王は玄菟に預けてある玉匣で葬られ、公孫淵滅亡後も玄菟庫に一具あった。扶余庫に玉器、印文「濊王之印」、故城濊城があった。注引魏略には富裕で破られなかったとの話、東明の誕生・逃亡・魚鼈の橋・夫餘建国伝承がある。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・夫餘"
+  },
+  "U023": {
+    "original_sha256": "0e7d5602b3bc081d17dd99338bd6dbff9948802cad9583c298d11c3ef95405f0",
+    "fixed_path": "/undated-d-1.html#U023",
+    "description": "遼東東方にあり南は朝鮮・濊貊、東は沃沮、北は扶余と接し、丸都の下に都し三万戸。山谷の居住、乏しい農地、祭祀、相加・対盧・沛者・古雛加などの官、五族（涓奴・絶奴・順奴・灌奴・桂婁）の王権交替と婚姻、玄菟から朝服などを受けた幘溝漊、諸加と王家・下戸の関係、歌舞、祭天東盟・隧神、衣、司法、婿屋での婚姻、厚葬・積石、馬、沃沮・東濊の服属、小水貊・貊弓を記す。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・高句麗"
+  },
+  "U024": {
+    "original_sha256": "3860b284e45e342f33b49ee450ac4ee9b1ffd5006751d480cb6b87abacfe22f9",
+    "fixed_path": "/undated-d-1.html#U024",
+    "description": "蓋馬大山東方にあり五千戸、邑落ごとに長帥。漢の四郡設置から玄菟移転、楽浪東部都尉と県侯への沿革を述べる。小国のため高句麗に従属し、現地の使者と大加を置かれ、布・魚・塩・海産品の租税や美女を徴収された。肥沃な土地、歩戦、高句麗に似た礼俗。魏略注には幼少時に取り決める婚姻と合葬木槨の風俗。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・東沃沮"
+  },
+  "U025": {
+    "original_sha256": "b93fe3fe4f524695ecf2f372bba53ef523c68a4da55aeeda15b7d3dde0ba3437",
+    "fixed_path": "/undated-d-1.html#U025",
+    "description": "扶余東北・北沃沮に接し、山険で扶余と外見は似るが言語は異なる。穀物・牛馬・麻布、穴居、養豚、寒さを防ぐ生活、弓矢、赤玉・貂、扶余への反抗、海上からの寇盗を記す。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・挹婁"
+  },
+  "U026": {
+    "original_sha256": "2feeb343d7bf54d6d2dc1b197b6f018a2bebba37e780866811734797f2a41190",
+    "fixed_path": "/undated-d-1.html#U026",
+    "description": "辰韓・高句麗・沃沮と接する二万戸。箕子・衛満・四郡の沿革から、漢末に高句麗へ属したこと、侯邑君・三老、言語・服装、山川の境界、同姓不婚、忌諱と住居、麻・養蚕・星占い、舞天・虎の祭祀、責禍、長矛・檀弓、班魚皮・文豹・果下馬を記す。裴注は果下馬の名を説明する。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・濊"
+  },
+  "U027": {
+    "original_sha256": "a3adf8d730203a42a38b10b03a065854fa4ae5a819581b4d4e004383cf1bd7f5",
+    "fixed_path": "/undated-d-1.html#U027",
+    "description": "帯方の南、海に囲まれ南は倭と接する。馬韓・辰韓・弁韓に区分し、馬韓は西、農耕・養蚕、臣智・邑借、集落ごとの首長。原文に伯済国を含む50余国の国名を列挙。大国万余家、小国数千家、計十余万戸。辰王は月支国を治め、各称号・魏からの官爵を記す。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・韓"
+  },
+  "U028": {
+    "original_sha256": "a62e858ed620295b870a2f8a5f57c95513bbedf0f20f9405d623d34c3f580d86",
+    "fixed_path": "/undated-d-2.html#U028",
+    "description": "草屋・土室、葬制、牛馬・珠玉、衣服、共同労働、五月・十月の歌舞祭祀、天君と蘇塗、亡命者、郡に近い諸国の礼俗、栗・長尾鶏、文身、馬韓西方の島の州胡の髪形・言語・畜産・船による韓との交易を記す。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・韓"
+  },
+  "U029": {
+    "original_sha256": "7dd4e0f83592fa35935ff517ff10a2fa0d286d670a84e9ecc73606112e113515",
+    "fixed_path": "/undated-d-2.html#U029",
+    "description": "辰韓の秦からの移民伝承、言語の違い、楽浪人を阿残と呼ぶこと、六国から十二国への分化。弁辰と辰韓の二十四国名（斯盧国・狗邪国等）、戸数、王と馬韓との関係、農耕・養蚕・婚葬・鳥羽、鉄を韓・濊・倭が求め、貨幣のように用い二郡にも供給、歌舞・瑟・扁頭・文身、道を譲る習慣、倭と接界する瀆盧国、言語・祭祀・竈の差など。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・韓"
+  },
+  "U030": {
+    "original_sha256": "b1f96e3bbd206863c9a93d33e54e6fa124015f6ff086c01b212d1bc35349fd17",
+    "fixed_path": "/undated-d-2.html#U030",
+    "description": "倭は帯方東南の海中にある。郡から海岸に沿って韓国を経由し、狗邪韓国に至るまで七千余里。そこから海を渡り対馬国へ至る。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・倭人"
+  },
+  "U031": {
+    "original_sha256": "18a3bdde3f412a10e159ecd7c29e430aed616fd6cc29e43e47954ae64719c3b6",
+    "fixed_path": "/undated-d-2.html#U031",
+    "description": "女王国以北に一大率を置き、伊都国に駐在、諸国を検察した。都・帯方郡・諸韓国への倭の使者や郡からの使者は渡津で検査を受け、文書・賜物を女王へ間違いなく送った。",
+    "source": "『三国志』巻30 魏書・烏丸鮮卑東夷伝・倭人"
+  },
+  "U032": {
+    "original_sha256": "a899d4e7e0e88b0a0a0e38dc8b7489b6bbd4ede66ddac64c0dcca8b3a4726720",
+    "fixed_path": "/undated-d-2.html#U032",
+    "description": "玄菟北にあり高句麗・挹婁・鮮卑に接する。東明建国伝承、農業・物産・城郭・宮室・官名・迎鼓・刑法・婚姻・葬制・王の玉匣を記す。",
+    "source": "『後漢書』巻85 東夷列伝・夫餘国"
+  },
+  "U033": {
+    "original_sha256": "53c3b80b9f34fa5cf747be62866435960f9ad8ca3383b163736fd456f3767e38",
+    "fixed_path": "/undated-d-2.html#U033",
+    "description": "扶余東北、北沃沮に接する挹婁を古の肅慎とする。山地の穴居、養豚、物産、言語、扶余との従属関係、海上の活動、風俗等を記す。",
+    "source": "『後漢書』巻85 東夷列伝・挹婁"
+  },
+  "U034": {
+    "original_sha256": "352d21b7ebf877f7df253fce7da881ebf1ed7fd9749e9e83b7bb3bcd17c6ffee",
+    "fixed_path": "/undated-d-2.html#U034",
+    "description": "遼東東方の高句麗、五族と王権交替、官名、漢の玄菟所属と賜物、歌舞・祭天東盟、隧神、司法、婿方が女家に住む婚姻、厚葬・積石、沃沮・東濊の服属、小水貊と貊弓の説明。",
+    "source": "『後漢書』巻85 東夷列伝・高句麗"
+  },
+  "U035": {
+    "original_sha256": "50702e900e60a0faee10905c3466e36639781baf624c5afccaf23244958f3dfa",
+    "fixed_path": "/undated-d-2.html#U035",
+    "description": "東沃沮の地理・農耕・風俗・合葬、玄菟から楽浪への所属の変遷、高句麗の従属化と租税、北沃沮の挹婁との関係・海上の伝聞を記す。",
+    "source": "『後漢書』巻85 東夷列伝・東沃沮"
+  },
+  "U036": {
+    "original_sha256": "9a97fa3ddb6be0566562f194218e15ed2a9b39cde0c08c52e3fdffbdc0c424b5",
+    "fixed_path": "/undated-d-3.html#U036",
+    "description": "濊の位置、箕子・衛満・四郡、単単大領と七県・県侯への沿革、官名、山川・不婚・忌諱、養蚕・星占い、舞天、虎の祭祀、責禍、歩戦・物産を記す。",
+    "source": "『後漢書』巻85 東夷列伝・濊"
+  },
+  "U037": {
+    "original_sha256": "642a0a8b2788279019b7a0514c484df802a9c40554334034f9e4f9ed6bd1f49f",
+    "fixed_path": "/undated-d-3.html#U037",
+    "description": "三韓78国の内訳（馬韓54、辰韓12、弁辰12）、伯済国・目支国と辰王、農耕・養蚕・衣服・祭祀・天君・蘇塗、秦人由来伝承、条項・鉄交易・扁頭・文身、州胡の海上交易を記す。",
+    "source": "『後漢書』巻85 東夷列伝・三韓"
+  },
+  "U038": {
+    "original_sha256": "d0f421d56347d107d5efc6735c8947a1e2a25796af442ab12b5159a4063a55fc",
+    "fixed_path": "/undated-d-3.html#U038",
+    "description": "倭は韓東南の海中、漢朝と通じる三十許国。大倭王の邪馬臺国まで楽浪郡境から一万二千里、倭の西北界拘邪韓国まで七千余里。",
+    "source": "『後漢書』巻85 東夷列伝・倭"
+  },
+  "U039": {
+    "original_sha256": "b553473f53fa7d527c2e871976525c13135695d653723ad866fccb5262cafdf3",
+    "fixed_path": "/undated-d-3.html#U039",
+    "description": "玄菟北、八万戸。地理、農耕、礼儀、刑法、軍事の牛占、殉葬、服喪、物産、濊王印・濊城を記す。",
+    "source": "『晋書』巻97 四夷伝・東夷・夫餘国"
+  },
+  "U040": {
+    "original_sha256": "f0c16c4686c35763e752c8c92d2235400ba13bb1ffe56e7c5467354fa768fbe5",
+    "fixed_path": "/undated-d-3.html#U040",
+    "description": "韓を馬韓・辰韓・弁韓に三区分。馬韓には56小国。集落と住居、衣服・珠、牛馬の利用、労役・武器、五月と十月の祭祀、天君と蘇塗を記す。",
+    "source": "『晋書』巻97 四夷伝・東夷・三韓・馬韓"
+  },
+  "U041": {
+    "original_sha256": "f7041fe2db18d385fb66506900a7addd2a9b822e75b3fedd5ec58a906d833026",
+    "fixed_path": "/undated-d-3.html#U041",
+    "description": "秦人の避役移住伝承、馬韓との関係、六国から十二国、弁辰十二国、戸数、農耕養蚕・騎乗、扁頭・歌舞・楽器を記す。",
+    "source": "『晋書』巻97 四夷伝・東夷・三韓・辰韓"
+  },
+  "U042": {
+    "original_sha256": "55e1d4f478157031535f282df3ee85b1c6e27d5b97baca3fb2e6860c4cbdbff7",
+    "fixed_path": "/undated-d-3.html#U042",
+    "description": "肅慎は挹婁とも称される。扶余からの距離・山谷、生活・畜産・服装・食・塩鉄の有無、婚姻・葬俗・刑法・弓矢と物産を記す。",
+    "source": "『晋書』巻97 四夷伝・東夷・肅慎氏"
+  },
+  "U043": {
+    "original_sha256": "f82e73cad116365707d77abd304e575a59bb6966b7ced2f6148e85f601f117d0",
+    "fixed_path": "/undated-d-3.html#U043",
+    "description": "州の五郡国の戸数、県名、沿革。楽浪6県3700戸、玄菟3県3200戸、帯方7県4900戸。帯方設置者を公孫度とする。",
+    "source": "『晋書』巻14 地理志上・平州・平州"
+  },
+  "U044": {
+    "original_sha256": "fe2c83d26d71e500f96fd4c8eb1e2d1671266a3ce5d050d9e383d2d1ade33be7",
+    "fixed_path": "/undated-b-3.html#U044",
+    "description": "伯固が公孫度と通好。伯固死後伊夷摸が立ち、亡胡500余戸を受け入れ、建安中に公孫康に破られ新たな国を作る。その後玄菟・遼東軍に敗れた。",
+    "source": "『梁書』巻54 諸夷伝・東夷・高句驪"
+  },
+  "U045": {
+    "original_sha256": "54e0178c7b9c78a36a6af9b194b8cfb01fbc8a6987e28b05e8e6817cdba0da4b",
+    "fixed_path": "/undated-b-3.html#U045",
+    "description": "伯固死後伊夷摸が立ち、遼東を寇し亡胡500余戸を受け入れた。建安中、公孫康が国を破って集落を焼いた。伊夷摸が新たな国を作り、後に玄菟・遼東連合軍に敗れた。",
+    "source": "『北史』巻94 四夷列伝・高麗・高麗"
+  },
+  "U046": {
+    "original_sha256": "4e450ef29787843bd06f0f97a7c15ea89818c1181ea8472b1275ec13c1bfa8b3",
+    "fixed_path": "/undated-b-3.html#U046",
+    "description": "その後再び中国（中夏）と通交した。",
+    "source": "『梁書』巻54 諸夷伝・東夷・高句驪"
+  },
+  "U047": {
+    "original_sha256": "ec0a851c8953cba3c67c0423a84bbc7891412c1e89e6d44ebf6d860786b92be0",
+    "fixed_path": "/undated-d-4.html#U047",
+    "description": "馬韓54国・辰韓と弁韓各12国のうち百済はその一国で、のちしだいに強大となり小国を併合した。",
+    "source": "『梁書』巻54 諸夷伝・東夷・百濟"
+  },
+  "U048": {
+    "original_sha256": "2e34bdd0cecfe1d498663c86b8e50e8a3371a63f905996a0b7e4b83e2172fef2",
+    "fixed_path": "/undated-d-4.html#U048",
+    "description": "新羅は辰韓の種とし、秦人の移住伝承・言語、馬韓から辰韓王を出したとする由来、辰韓六国から十二国への分化、新羅はその一国、魏時に新盧、宋時に新羅または斯羅と称したと記す。",
+    "source": "『梁書』巻54 諸夷伝・東夷・新羅"
+  },
+  "U049": {
+    "original_sha256": "460f6e4cef350b5310e003035a9396a8fe6ffbf216cc07c168a907f60515e65c",
+    "fixed_path": "/undated-b-3.html#U049",
+    "description": "新羅は高麗東南、漢の楽浪に居たとする。魏の毌丘儉に破られた高麗人が沃沮へ逃れ、帰国しなかった者が新羅になったと述べ、その住民を華夏・高麗・百済などの混在とする。王は百済人で海から逃れ新羅王になったという。",
+    "source": "『隋書』巻81 東夷列伝・新羅・新羅"
+  },
+  "U050": {
+    "original_sha256": "fae0b4aa1e7ef83b5f5723d09e7aa36a953c092afe93f62c233ab1bb7de7190f",
+    "fixed_path": "/undated-b-3.html#U050",
+    "description": "魏の正始年間、位宮が遼西安平を侵し、幽州刺史毌丘儉に破られた。",
+    "source": "『魏書』巻100 列伝第88・高句麗（四庫全書本）・高句麗"
+  },
+  "U051": {
+    "original_sha256": "8d6a527b4fa6ae15fd44a543eefeb1ade5b03a5291fb51ed533b59a3fe53ce8f",
+    "fixed_path": "/undated-e-1.html#U051",
+    "description": "劉虞は孝廉に推挙され、次第に幽州刺史に昇進した。民・諸民族が徳化に感じ、鮮卑・烏桓・扶余・濊貊らは時々朝貢し、辺境を侵す者がいなかったという。公事で離職した。中平初に黄巾が乱を起こし冀州諸郡を攻め落とすと、劉虞を甘陵相として荒廃を慰撫させ、のち宗正に遷った。",
+    "source": "『後漢書』巻73 劉虞公孫瓚陶謙列伝・劉虞伝"
+  },
+  "U052": {
+    "original_sha256": "1dc4d77008337c0a0e30b76404254ce292b5001aac0c0b898dbb1c5571d427a8",
+    "fixed_path": "/undated-b-3.html#U052",
+    "description": "征北大将軍・都督幽州諸軍事・幽州刺史・護烏桓校尉となり、赴任後に平州の設置を上表し、のち平州を兼督した。咸寧初に召され尚書令・侍中となった。",
+    "source": "『晋書』巻36 衛瓘伝（泰始初以降、咸寧初以前の叙述）"
+  },
+  "U053": {
+    "original_sha256": "f4494ce82c3b13c77d6c3cd5a603c3e85174503daf3e2972899b93eeaf784d68",
+    "fixed_path": "/undated-d-4.html#U053",
+    "description": "遼東の東千里、王都は丸都の下、広さ二千里、三万戸と記す。山林が多く水沢がない。国は貧しく倹約し、定住して宮室・宗廟を造り、霊星・社稷を祀る。吉凶の風俗があり、略奪を好むという。官には相如・軍盧・沛者・古鄒加があり上下の等級がある。もと損奴部が王だったが衰えて桂婁部が代わる。大家は農耕せず下戸が賦税を供給し、奴客のようである。歌舞を好み、一脚を伸ばし跪拝し、扶余と異なる。歩行は走る。10月に祭天し東盟という。軍事には祭天して牛の蹄で吉凶を占う。加と小加の冠は異なる。牢獄がなく諸加が罪を議し、妻子を奴婢に没する。盗みには十二倍を課す。婚姻では女家の後方に壻屋を設け、婿が女家に泊まり子を生んでから妻を連れ帰る。相奔誘の習俗、棺なく槨を用いる葬、百日の喪、厚葬、石を積む墓と松柏、兄死後の嫂との婚姻を記す。身体強健で弓矢等を扱い、戦いに習熟するという。小水貊は良弓を産し、馬は小さく山に適する。扶余は高句麗を臣属させられず、沃沮・東濊は高句麗に属す。都は大河のほとり。王莽時代の徴発と下句驪改称を回顧する。",
+    "source": "『太平御覧』巻783 四夷部四・東夷四・高句驪 引『魏略』"
+  },
+  "U054": {
+    "original_sha256": "6c65c749912df185918d479e23662f8b700b29c4fb1f0529263f993209dcf1b2",
+    "fixed_path": "/undated-d-4.html#U054",
+    "description": "魚豢『魏略』によれば、高句麗国は遼東から千里、南は朝鮮・濊貊、東は沃沮、北は扶余に接する。",
+    "source": "『翰苑』蕃夷部 高麗「境連穢貊, 地接扶餘」注引 魚豢『魏略』"
+  },
+  "U055": {
+    "original_sha256": "a5e3394bb37e3d9ff9efe2cf10364ad88ae86afa4640b9b09407a8f4b845fc63",
+    "fixed_path": "/undated-d-4.html#U055",
+    "description": "高麗の習俗は歌舞・跪拝を好むという。10月に祭天して東盟といい、軍事にも祭天し牛の蹄で吉凶を占う。大加・主簿と小加の冠を記し、隧穴の神は国の東の水上で祭る。牢獄を設けず諸加で有罪者を議し処刑、妻子を奴婢に没する。男女の習俗と棺を用いず槨を用いる葬法を記す。",
+    "source": "『翰苑』蕃夷部 高麗「饗帝列東盟之祠, 延神宗禭穴之醮」注引『魏略』"
+  },
+  "U056": {
+    "original_sha256": "fc928850f23aa2e90879447da2d33eb443f8e2ac72b0cf66e0ec49df0319d25f",
+    "fixed_path": "/undated-b-4.html#U056",
+    "description": "その後、宣信校尉に任じられて公孫淵を救援しようとしたが、すでに魏に破られており、帰還して執金吾に遷った。",
+    "source": "『三国志』巻47 呉書・呉主伝・赤烏二年条 裴注引『文士伝』"
+  },
+  "U057": {
+    "original_sha256": "9ed44446158d8efef102c03b15d84ccdf0ab3b9c0e9c1ceabf61e4e771bc1044",
+    "fixed_path": "/undated-b-4.html#U057",
+    "description": "曹操が袁譚を討とうとしたとき、柳城の烏丸が袁譚を助けようとして、牽招は柳城に遣わされた。峭王は兵を送ろうとしていた。平州牧を自称する遼東太守公孫康も韓忠を遣わして単于の印綬を授けようとした。峭王が袁氏、曹氏、遼東のうちどれが正当か問うと、牽招は天子の命を奉ずる曹操が正当で、遼東が勝手に任命するのは不当と答えた。韓忠は遼東が大勢力を持ち、扶余・濊貊を役立てられると主張して反論した。牽招は韓忠を叱責し、峭王らに成敗・禍福を説いた。烏丸の諸長は命を受け、公孫康の使者を退けて袁譚への派兵を取りやめた。",
+    "source": "『三国志』巻26 魏書・満田牽郭伝・牽招伝"
+  },
+  "U058": {
+    "original_sha256": "61e41a4e921802740ec72d060e76e26a9d4fd2fcf2b0d8e921fd96127a642c95",
+    "fixed_path": "/undated-b-4.html#U058",
+    "description": "伯固が玄菟への所属を願う。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・高句麗"
+  },
+  "U059": {
+    "original_sha256": "bcd57b5a6b534b682a177c3ec0fe61b83d2f0ec788690c57aff6a775b171fb66",
+    "fixed_path": "/undated-b-4.html#U059",
+    "description": "霊帝初期、難楼・丘力居・蘇僕延・烏延の各勢力が王を称した。",
+    "source": "後漢書 巻90 烏桓鮮卑列伝・烏桓"
+  },
+  "U060": {
+    "original_sha256": "4b63ef77247712eca02f114bf0f8a536b66087b3c670cee562e2318c7073a723",
+    "fixed_path": "/undated-b-4.html#U060",
+    "description": "檀石槐が鮮卑を三部に分け、右北平から遼東まで東部とし夫餘・濊貊に接した。",
+    "source": "後漢書 巻90 烏桓鮮卑列伝・鮮卑"
+  },
+  "U061": {
+    "original_sha256": "1738fd7bb8367cf10356fa034b92942a12129802fe2c0dd82576f7ad59197bdf",
+    "fixed_path": "/undated-b-4.html#U061",
+    "description": "檀石槐は食糧不足に対応し、漁に長けた倭人国を攻め、その人々を秦水へ移住させたという。",
+    "source": "後漢書 巻90 烏桓鮮卑列伝・鮮卑"
+  },
+  "U062": {
+    "original_sha256": "9f3872be0e377f0e88036492290e5828f846037fb2b634c3ccd46af2faa73bf6",
+    "fixed_path": "/undated-b-4.html#U062",
+    "description": "光和年間に檀石槐が死去し和連が継承。和連死後、魁頭、騫曼の争いを経て歩度根が継承した。",
+    "source": "後漢書 巻90 烏桓鮮卑列伝・鮮卑"
+  },
+  "U063": {
+    "original_sha256": "9b41d393b415c1c088243528143a69ac9740165cdb0e3e09824c65cf197a47b6",
+    "fixed_path": "/undated-b-4.html#U063",
+    "description": "桓帝・霊帝の頃、倭国は長年の内乱を経て卑弥呼を王に立てたという。",
+    "source": "後漢書 巻85 東夷列伝・倭"
+  },
+  "U064": {
+    "original_sha256": "c308e83b2eb231970a790f4136f721dd3af776788b838c2033e0f51dea6f41e0",
+    "fixed_path": "/undated-b-5.html#U064",
+    "description": "丘力居の死後、蹋頓が幼い楼班に代わり諸部を統率。袁紹を支援し単于の印綬を受けた。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・烏丸"
+  },
+  "U065": {
+    "original_sha256": "e25e4762420646a39fc7b3dae406841febe7f24e5a4e62ec4104786ca8cf9143",
+    "fixed_path": "/undated-b-5.html#U065",
+    "description": "歩度根・軻比能、遼西・右北平・漁陽塞外の素利・弥加・厥機が閻柔を通じ貢献・交易。曹操は東部大人を王とした。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・鮮卑"
+  },
+  "U066": {
+    "original_sha256": "7236e4d13ec18238711ac2915037fc4f9ef4260a72e721489020762ece9a1b44",
+    "fixed_path": "/undated-b-5.html#U066",
+    "description": "漢末倭国の乱、卑弥呼共立、魏の公孫氏平定後の外交、司馬昭執政中と西晋泰始初の遣使を回顧する。",
+    "source": "晋書 巻97 四夷伝・倭人"
+  },
+  "U067": {
+    "original_sha256": "799d79d239c99023edd34a3d4dcbf5859c447f71846b00affc960c5efe967be9",
+    "fixed_path": "/undated-b-5.html#U067",
+    "description": "慕容氏の名の由来に二説を挙げ、木延・涉帰の継承と遼東北への移住を記す。",
+    "source": "晋書 巻108 載記・慕容廆"
+  },
+  "U068": {
+    "original_sha256": "4d7c15246dffd233010b3112b22bd8bfbf680d5c44d706d1d52ee14840103a40",
+    "fixed_path": "/undated-d-4.html#U068",
+    "description": "東胡の一支とし、烏桓と似る言語・習俗、婚姻集会、野馬などの動物・毛皮を記す。",
+    "source": "後漢書 巻90 烏桓鮮卑列伝・鮮卑"
+  },
+  "U069": {
+    "original_sha256": "cd3bea3c49cc3f3b4c30ab205b14223b2941b6831db3b0fa6d0f2cd721309351",
+    "fixed_path": "/undated-b-5.html#U069",
+    "description": "兵馬は盛んで、南では漢の辺境を侵し、北では丁令を退け、東では夫餘を退け、西では烏孫を攻め、匈奴の旧地を占めた。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・鮮卑 裴注引『魏書』"
+  },
+  "U070": {
+    "original_sha256": "55b973e77b299baf111a2769f3b968b4d2c43e3e8fdad33ea6b12bf4688adb45",
+    "fixed_path": "/undated-b-5.html#U070",
+    "description": "宿舒は呉の孫権の軍勢・府庫を見て頼むに足らないと判断したため、公孫淵は呉使の殺害を決めた。高句麗と濊貊も淵と敵対して侵攻している。呉の援助を失い内部にも敵がいる今こそ、魏が使者を遣わして利害を説くべきだと夏侯献は上表した。",
+    "source": "三国志 巻8 魏書・二公孫陶四張伝・公孫淵伝 裴注引『魏名臣奏』"
+  },
+  "U071": {
+    "original_sha256": "1ba1acb560008a73cb41d12d6553b91a1096c8e741db111f8663d1f1b6c55a49",
+    "fixed_path": "/undated-d-4.html#U071",
+    "description": "晋灼は、東夷伝でいう現在の挹婁の地で、夫餘の東北千余里、大海のほとりにあると説明した。",
+    "source": "漢書 巻6 武帝紀・元光元年「海外肅眘」顔師古注所引晋灼"
+  },
+  "U072": {
+    "original_sha256": "48d4ab98e319c24764cc50d28623c1417c11f719610779131f73fbf97fde3114",
+    "fixed_path": "/undated-d-4.html#U072",
+    "description": "『魏略』は、挹婁には肅慎氏という別名もあると記す。",
+    "source": "後漢書 巻70 孔融伝・李賢注引『魏略』"
+  },
+  "U073": {
+    "original_sha256": "669dc894a1daedcc34af7a65d5b407368c0971f8a3da7340fae25f9753fb0aa0",
+    "fixed_path": "/undated-b-5.html#U073",
+    "description": "文帝初年、北方諸族が強盛となり辺境を侵したため、田豫を持節・護烏丸校尉とし、牽招・解儁も鮮卑を担当した。高柳の東、濊貊の西には鮮卑数十部があり、軻比能・弥加・素利が分割統治して各々境界を持った。諸部は中国と馬を取引しないと盟約した。田豫は一体化を魏の不利益と考え、離間して相争わせた。",
+    "source": "三国志 巻26 魏書・満田牽郭伝・田豫伝"
+  },
+  "U074": {
+    "original_sha256": "2d2d70276a67b4e81803b23191ed025c6ae95c5a24217506143c848647fdaf95",
+    "fixed_path": "/undated-d-5.html#U074",
+    "description": "服虔の注によると、濊貊は辰韓の北、高句麗・沃沮の南にあり、東は大海に至る。",
+    "source": "漢書 巻6 武帝紀・元朔元年「東夷薉君南閭等」顔師古注所引服虔"
+  },
+  "U075": {
+    "original_sha256": "363d7e429cc4b5a296756027e14ddd24a0d6e8ee0480cc9f9a7db7dbc714b886",
+    "fixed_path": "/undated-d-5.html#U075",
+    "description": "道のりを計算すると、倭は会稽・東冶の東に位置するはずだという。武器には矛・盾・木の弓があり、弓は下が短く上が長い。竹矢には鉄または骨の矢じりを用いる。物産の有無は儋耳・朱崖と同じだと記す。",
+    "source": "三国志 巻30 魏書・烏丸鮮卑東夷伝・倭人"
+  }
+}

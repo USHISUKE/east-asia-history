@@ -1,0 +1,15 @@
+/dist/
+/.venv/
+/preview/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+# CSV exports are private, on-demand deliverables; do not commit them.
+*.[cC][sS][vV]
+# Owner's local-only files: the original kit ZIP and the migration procedure (never publish).
+*.zip
+/docs/移行手順.md
+/.claude/

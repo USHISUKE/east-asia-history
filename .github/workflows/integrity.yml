@@ -1,0 +1,35 @@
+name: Daily integrity
+on:
+  schedule:
+    - cron: '23 18 * * *' # 03:23 JST
+  workflow_dispatch:
+permissions:
+  contents: read
+  deployments: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && vars.PAGES_READY == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      SITE_URL: ${{ vars.PAGES_URL }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Rebuild last successful published revision and compare public files
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha="$(python tools/latest_deployment.py)"
+          git merge-base --is-ancestor "$sha" HEAD
+          git worktree add --detach "$RUNNER_TEMP/published-site" "$sha"
+          cd "$RUNNER_TEMP/published-site"
+          python -m pip install --require-hashes --only-binary=:all: -r requirements-ci.txt
+          python tools/build_pages.py --site-url "$SITE_URL" --release-sha "$sha"
+          python tools/verify_release.py --manifest dist/integrity.json

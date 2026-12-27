@@ -1,0 +1,107 @@
+"""Build the preserved site, then adapt URLs for any GitHub Pages project path."""
+from pathlib import Path
+from urllib.parse import urlsplit,urljoin,unquote
+from lxml import html,etree
+import argparse, hashlib,json,os,re,shutil,subprocess,sys
+from records import ROOT,extract,validate
+DIST=ROOT/'dist'
+POLICY="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; font-src 'self'"
+def site_url(s):
+ u=urlsplit(s)
+ if u.scheme!='https' or not re.fullmatch(r'[A-Za-z0-9-]+\.github\.io',u.netloc) or u.query or u.fragment or not re.fullmatch(r'/(?:[A-Za-z0-9_.-]+/)?',u.path or '/') or '..' in u.path:raise ValueError('Use https://OWNER.github.io/REPOSITORY/ (no custom domain/query/fragment)')
+ return 'https://'+u.netloc+(u.path or '/')
+def hash_file(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def ensure_safe(doc):
+ for x in doc.xpath('//*'):
+  tag=x.tag.lower() if isinstance(x.tag,str) else ''
+  if tag in ('iframe','object','embed','base','svg','math'):raise ValueError('Unexpected active element '+tag)
+  if tag=='script' and (x.get('src')!='/app.js' or (x.text or '').strip()):raise ValueError('Unexpected script')
+  for k,v in x.attrib.items():
+   if k.lower().startswith('on') or k.lower() in ('srcdoc','style'):raise ValueError('Unexpected active attribute '+k)
+   if k.lower() in ('href','src','action','formaction') and re.match(r'\s*(javascript|vbscript|data):',v,re.I):raise ValueError('Unexpected URI scheme '+v)
+def root_href(s,prefix):
+ if s.startswith('//'):raise ValueError('Protocol-relative URL: '+s)
+ return prefix+s.lstrip('/') if s.startswith('/') else s
+def canonical_path(rel):
+ return '' if rel=='index.html' else rel
+def build(url,sha,strict):
+ url=site_url(url);prefix=urlsplit(url).path
+ # dist is generated; avoid stale asset/HTML retention.
+ if DIST.exists():shutil.rmtree(DIST)
+ DIST.mkdir()
+ for p in (ROOT/'assets').iterdir():
+  if p.is_file():shutil.copyfile(p,DIST/p.name)
+ subprocess.run([sys.executable,'build.py'],cwd=ROOT,check=True,env={**os.environ,'PYTHONDONTWRITEBYTECODE':'1','PYTHONUTF8':'1'})
+ rows=extract(DIST);baseline=json.loads((ROOT/'baseline/records.json').read_text(encoding='utf-8'))
+ counts=validate(rows,baseline,{k:v['original_sha256'] for k,v in baseline.items()})
+ if strict:
+  if set(baseline)!={r['id'] for r in rows}:raise ValueError('migration: IDs differ')
+  for r in rows:
+   b=baseline[r['id']]
+   for k in ('fixed_path','description','source'):
+    if b[k]!=r[k]:raise ValueError(f'migration: {r["id"]} {k} differs')
+ print('validated records:',dict(counts),len(rows))
+ if any(p.is_file() and p.suffix.lower()=='.csv' for p in DIST.rglob('*')):raise ValueError('CSV files must not be published')
+ # Adapt only local navigational references/metadata; do not rewrite quoted content.
+ htmlfiles=sorted(DIST.rglob('*.html'))
+ for p in htmlfiles:
+  doc=html.parse(str(p),html.HTMLParser(encoding='utf-8')).getroot()
+  ensure_safe(doc)
+  rel=p.relative_to(DIST).as_posix()
+  head=doc.xpath('./head')[0]
+  if head.xpath('./link[@rel="icon"]/@href')!=['/favicon.ico','/favicon-32.png'] or head.xpath('./link[@rel="apple-touch-icon"]/@href')!=['/apple-touch-icon.png'] or doc.xpath('//a[@class="brand"]/img[@class="emblem"]/@src')!=['/icon-192.png']:
+   raise ValueError('Missing shared header/favicon assets: '+rel)
+  head.insert(1,html.Element('meta',{'http-equiv':'Content-Security-Policy','content':POLICY}))
+  for node in doc.xpath('//*[@href or @src or @action]'):
+   for attr in ('href','src','action'):
+    val=node.get(attr)
+    if val:node.set(attr,root_href(val,prefix))
+  head.append(html.Element('link',rel='canonical',href=url+canonical_path(rel)))
+  desc=head.xpath('./meta[@name="description"]')
+  heading=doc.xpath('//main//h1')
+  if desc and heading:
+   desc[0].set('content',' '.join(heading[0].text_content().split())+'｜中国・朝鮮史料対照年表（168～280年）')
+  footer=doc.xpath('//footer')
+  if footer:
+   p0=html.Element('p',{'class':'canonical-site'});a=html.Element('a',href=url);a.text='正規URL：'+url;p0.append(a);footer[0].append(p0)
+  p.write_text('<!doctype html>\n'+html.tostring(doc,encoding='unicode',method='html')+'\n',encoding='utf-8',newline='\n')
+ index=DIST/'search-index.json'
+ data=json.loads(index.read_text(encoding='utf-8'))
+ for row in data:
+  if not row['url'].startswith('/') or row['url'].startswith('//'):raise ValueError('Unexpected search URL')
+  row['url']=root_href(row['url'],prefix)
+ index.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8',newline='\n')
+ ns='http://www.sitemaps.org/schemas/sitemap/0.9'
+ sitemap=etree.Element('{'+ns+'}urlset',nsmap={None:ns})
+ for p in htmlfiles:
+  z=etree.SubElement(sitemap,'{'+ns+'}url');etree.SubElement(z,'{'+ns+'}loc').text=url+canonical_path(p.relative_to(DIST).as_posix())
+ etree.ElementTree(sitemap).write(str(DIST/'sitemap.xml'),encoding='utf-8',xml_declaration=True,pretty_print=True)
+ # Validate all internal resource and fragment references, including the client-side index.
+ ids={}
+ for p in htmlfiles:
+  root=html.parse(str(p),html.HTMLParser(encoding='utf-8'))
+  ids[p.relative_to(DIST).as_posix()]=set(root.xpath('//*[@id]/@id'))
+ def check(h,current):
+  if urlsplit(h).path.lower().endswith('.csv'):raise ValueError('CSV links must not be published: '+h)
+  if h.startswith(('http:','https:','mailto:','tel:')):return
+  u=urlsplit(h)
+  if u.scheme or u.netloc:raise ValueError('unknown URI '+h)
+  if u.path:
+   if not u.path.startswith(prefix):raise ValueError('base path escape: '+h)
+   rel=unquote(u.path[len(prefix):]) or 'index.html'
+  else:rel=current
+  if not (DIST/rel).is_file():raise ValueError('broken target '+h)
+  if u.fragment and unquote(u.fragment) not in ids.get(rel,set()):raise ValueError('broken fragment '+h)
+ for p in htmlfiles:
+  current=p.relative_to(DIST).as_posix();root=html.parse(str(p))
+  for h in root.xpath('//@href|//@src|//@action'):
+   if h:check(h,current)
+ for row in data:check(row['url'],'search.html')
+ # All files except the manifest itself; compare its bytes separately during deployment checks.
+ files={p.relative_to(DIST).as_posix():hash_file(p) for p in sorted(DIST.rglob('*')) if p.is_file()}
+ manifest={'schema':1,'commit_sha':sha,'site_url':url,'files':files,'record_count':len(rows),'counts':dict(counts),'records':{r['id']:{'original_sha256':r['original_sha256'],'content_sha256':hashlib.sha256(json.dumps(r,ensure_ascii=False,sort_keys=True).encode()).hexdigest()} for r in rows}}
+ (DIST/'integrity.json').write_text(json.dumps(manifest,ensure_ascii=False,sort_keys=True,indent=2)+'\n',encoding='utf-8',newline='\n')
+ print(f'{len(htmlfiles)} HTML pages; {len(data)} search entries; {len(files)} file digests; all local links valid.')
+if __name__=='__main__':
+ arg=argparse.ArgumentParser();arg.add_argument('--site-url',required=True);arg.add_argument('--release-sha',default='local-preview');arg.add_argument('--strict-baseline',action='store_true');a=arg.parse_args()
+ build(a.site_url,a.release_sha,a.strict_baseline)

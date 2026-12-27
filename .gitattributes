@@ -1,0 +1,4 @@
+# Keep LF on every OS: assets are copied byte-for-byte and compared by SHA-256.
+* text=auto eol=lf
+*.png binary
+*.ico binary
