@@ -141,8 +141,9 @@ def make_events(p,arts,ids):
         events.append((d,title,summary,group))
     return events
 def catalog(doc):
-    arts={a.get('id'):a for a in doc.xpath('//article[@id][.//*[@class="original"]]')}
-    assert len(arts)==405,len(arts)
+    records=doc.xpath('//article[@id][.//*[@class="original"]]')
+    arts={a.get('id'):a for a in records}
+    assert len(arts)==len(records),(len(arts),len(records))
     persons=[]
     for p in deepcopy(PROTOTYPES):
         p['scope']='活動'

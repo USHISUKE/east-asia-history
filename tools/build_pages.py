@@ -29,6 +29,7 @@ def ensure_safe(doc):
 def root_href(s,prefix):
  if s.startswith('//'):raise ValueError('Protocol-relative URL: '+s)
  return prefix+s.lstrip('/') if s.startswith('/') else s
+def record_hash(r):return hashlib.sha256(json.dumps(r,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
 def canonical_path(rel):
  return '' if rel=='index.html' else rel
 def build(url,sha,strict):
@@ -42,9 +43,10 @@ def build(url,sha,strict):
  rows=extract(DIST);baseline=json.loads((ROOT/'baseline/records.json').read_text(encoding='utf-8'))
  counts=validate(rows,baseline,{k:v['original_sha256'] for k,v in baseline.items()})
  if strict:
-  if set(baseline)!={r['id'] for r in rows}:raise ValueError('migration: IDs differ')
+  # Missing IDs were already rejected by validate(); later additions are allowed, but no existing record may change.
   for r in rows:
-   b=baseline[r['id']]
+   b=baseline.get(r['id'])
+   if b is None:print('added since migration:',r['id']);continue
    for k in ('fixed_path','description','source'):
     if b[k]!=r[k]:raise ValueError(f'migration: {r["id"]} {k} differs')
  print('validated records:',dict(counts),len(rows))
@@ -107,7 +109,7 @@ def build(url,sha,strict):
  for row in data:check(row['url'],'search.html')
  # All files except the manifest itself; compare its bytes separately during deployment checks.
  files={p.relative_to(DIST).as_posix():hash_file(p) for p in sorted(DIST.rglob('*')) if p.is_file()}
- manifest={'schema':1,'commit_sha':sha,'site_url':url,'files':files,'record_count':len(rows),'counts':dict(counts),'records':{r['id']:{'original_sha256':r['original_sha256'],'content_sha256':hashlib.sha256(json.dumps(r,ensure_ascii=False,sort_keys=True).encode()).hexdigest()} for r in rows}}
+ manifest={'schema':1,'commit_sha':sha,'site_url':url,'files':files,'record_count':len(rows),'counts':dict(counts),'records':{r['id']:{'original_sha256':r['original_sha256'],'content_sha256':record_hash(r),'review_sha256':record_hash({**r,'related_urls':re.sub(r'(/person/[^"#]+)#event-\d+',r'\1',r['related_urls'])})} for r in rows}}
  (DIST/'integrity.json').write_text(json.dumps(manifest,ensure_ascii=False,sort_keys=True,indent=2)+'\n',encoding='utf-8',newline='\n')
  print(f'{len(htmlfiles)} HTML pages; {len(data)} search entries; {len(files)} file digests; all local links valid.')
 if __name__=='__main__':
