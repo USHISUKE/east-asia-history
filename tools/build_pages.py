@@ -2,10 +2,17 @@
 from pathlib import Path
 from urllib.parse import urlsplit,urljoin,unquote
 from lxml import html,etree
-import argparse, hashlib,json,os,re,shutil,subprocess,sys
+import argparse, base64, hashlib,json,os,re,shutil,subprocess,sys
 from records import ROOT,extract,validate
 DIST=ROOT/'dist'
-POLICY="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; font-src 'self'"
+POLICY="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' {goatcounter}; object-src 'none'; base-uri 'none'; form-action 'self'; font-src 'self'"
+# GoatCounter access counting. Only this one endpoint is opened in the CSP; the script itself is self-hosted.
+GOATCOUNTER_CODE='ushisuke'
+COUNT_JS_SHA384='atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ' # official count.v5.js, unmodified
+def goatcounter_url():
+ if not re.fullmatch(r'[a-z0-9][a-z0-9-]*',GOATCOUNTER_CODE):raise ValueError('Set GOATCOUNTER_CODE to the site code registered at goatcounter.com')
+ if base64.b64encode(hashlib.sha384((ROOT/'assets/count.js').read_bytes()).digest()).decode()!=COUNT_JS_SHA384:raise ValueError('assets/count.js differs from the official count.v5.js')
+ return f'https://{GOATCOUNTER_CODE}.goatcounter.com/count'
 def site_url(s):
  u=urlsplit(s)
  if u.scheme!='https' or not re.fullmatch(r'[A-Za-z0-9-]+\.github\.io',u.netloc) or u.query or u.fragment or not re.fullmatch(r'/(?:[A-Za-z0-9_.-]+/)?',u.path or '/') or '..' in u.path:raise ValueError('Use https://OWNER.github.io/REPOSITORY/ (no custom domain/query/fragment)')
@@ -25,7 +32,7 @@ def root_href(s,prefix):
 def canonical_path(rel):
  return '' if rel=='index.html' else rel
 def build(url,sha,strict):
- url=site_url(url);prefix=urlsplit(url).path
+ url=site_url(url);prefix=urlsplit(url).path;counter=goatcounter_url()
  # dist is generated; avoid stale asset/HTML retention.
  if DIST.exists():shutil.rmtree(DIST)
  DIST.mkdir()
@@ -51,7 +58,8 @@ def build(url,sha,strict):
   head=doc.xpath('./head')[0]
   if head.xpath('./link[@rel="icon"]/@href')!=['/favicon.ico','/favicon-32.png'] or head.xpath('./link[@rel="apple-touch-icon"]/@href')!=['/apple-touch-icon.png'] or doc.xpath('//a[@class="brand"]/img[@class="emblem"]/@src')!=['/icon-192.png']:
    raise ValueError('Missing shared header/favicon assets: '+rel)
-  head.insert(1,html.Element('meta',{'http-equiv':'Content-Security-Policy','content':POLICY}))
+  head.insert(1,html.Element('meta',{'http-equiv':'Content-Security-Policy','content':POLICY.format(goatcounter=counter)}))
+  head.append(html.Element('script',{'src':'/count.js','data-goatcounter':counter,'async':'async'}))
   for node in doc.xpath('//*[@href or @src or @action]'):
    for attr in ('href','src','action'):
     val=node.get(attr)

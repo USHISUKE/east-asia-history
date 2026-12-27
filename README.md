@@ -25,6 +25,7 @@ python -m http.server 8000 --directory dist
 - chronology.py / indexes.py / people_full.py / people_poc.py：暦法・索引・人物の生成。
 - person_catalog.tsv / person_reading_review.json：人物正本・読み確認（321人全員確認済み。索引用の読み）。
 - assets/：既存CSS/JS・異体字辞書（GitHub Pages用のパス調整済み）と所有者指定のアイコン（favicon.ico、favicon-32.png、apple-touch-icon.png、icon-192.png）。
+- assets/count.js：GoatCounter公式のアクセス計測プログラム（count.v5.js、ISC License、無改変）。サイトコードと公式ハッシュはtools/build_pages.pyで指定し、一致しなければ生成を止める。
 - tools/build_pages.py：既存生成器を呼び出し、URL・CSP・canonical・サイトマップ・ハッシュを生成し検査。
 - baseline/records.json：v12の405件の照合基準。勝手に上書きしない。
 - baseline/records-preview.json：既存記事の検証用JSON。**移行第1段階では読み取り専用**。
