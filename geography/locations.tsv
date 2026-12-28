@@ -66,7 +66,7 @@
 州胡国	C				済州島（耽羅との関係説）	韓国民族文化大百科事典 済州特別自治道	https://encykorea.aks.ac.kr/Article/E0051414	原史料に島の固有名がないため地図への配置は留保。
 烽山	C				慶尚北道栄州方面説・位置未詳	韓国国史編纂委員会 三国史記255年10月注	https://db.history.go.kr/ancient/level.do?levelId=sg_024r_0030_0220	異説・未詳。烽山と烽山城の位置が同一かは未確定。
 槐谷	C				具体地点未詳	韓国国史編纂委員会 三国史記283年10月注	https://db.history.go.kr/ancient/level.do?levelId=sg_002r_0070_0210	対象期間外の注記は地名の照合にのみ参照。記事は対象期間に維持。
-遼西安平	C				遼西安平の分節・西安平との異同	韓国国史編纂委員会 三国史記242年条注	https://db.history.go.kr/ancient/level.do?levelId=sg_017r_0020_0100	異なる本文表記を維持。西安平と自動で統合しない。
+遼西安平	C				遼西安平の分節・西安平との異同	韓国国史編纂委員会 三国史記242年条注	https://db.history.go.kr/ancient/level.do?levelId=sg_017r_0020_0100	異なる本文表記を維持。西安平と自動で統合しない。典拠は西安平の注を参照。
 # E分類追加典拠（2026-12-28、索引のみのCを含む）
 安市	B	40.8	122.8	25000	遼寧省海城付近	譚其驤主編『中国歴史地図集』第3冊（提供画像：PDF02・262年「幽州」東部）	https://ndlsearch.ndl.go.jp/books/R100000002-Ia0000019379	262年図の安市（遼東郡県名）。後代の安市城と同一視しない。 典拠URLは書誌。地図の画像自体は非公開。
 新昌	B	40.9	122.9	25000	遼寧省海城北側付近	譚其驤主編『中国歴史地図集』第3冊（提供画像：PDF02・262年「幽州」東部）	https://ndlsearch.ndl.go.jp/books/R100000002-Ia0000019379	262年の遼東郡県名の記号による概略。 典拠URLは書誌。地図の画像自体は非公開。
@@ -132,7 +132,7 @@
 青驍県	B	36.33	128.14	12000	慶尚北道尚州市青里面周辺	韓国国史編纂委員会 韓国史DB・史料注釈	https://db.history.go.kr/ancient/level.do?levelId=sg_034r_0020_0230	音里火県の後代名称、統一新羅期に関する注。
 東海	C				朝鮮半島東海岸方面	韓国国史編纂委員会 韓国史DB・史料注釈	https://db.history.go.kr/ancient/level.do?levelId=sg_017r_0020_0120	245年の東海人記事注。特定地域名の可能性があり、新羅の東海記事との同一地点は不明。
 東扶余	C				北沃沮・咸鏡北道／北間島方面など	韓国国史編纂委員会 韓国史DB・史料注釈	https://db.history.go.kr/diachronic/level.do?levelId=jo_004_0010_0040_0070	中国正史朝鮮伝の東沃沮注。東扶余の所在地に三説、広開土王碑との関係・時期を留保。
-杜訥河原	C				鴨緑江支流方面（具体地点未詳）	韓国国史編纂委員会 韓国史DB・史料注釈	https://db.history.go.kr/ancient/level.do?levelId=sg_017r_0030_0110	豆・杜の異表記。食邑の通治単位か、位置未詳。
+杜訥河原	C				鴨緑江支流方面（具体地点未詳）	韓国国史編纂委員会 韓国史DB・史料注釈	https://db.history.go.kr/ancient/level.do?levelId=sg_017r_0030_0110	豆・杜の異表記。位置未詳。
 道同県	C				慶尚北道永川南方道同説	韓国国史編纂委員会 韓国史DB・史料注釈	https://db.history.go.kr/ancient/level.do?levelId=sg_010r_0050_0550	後代道冬峴との関連説。地理志の県名で3世紀に遡及しない。
 南沢	C				百済王都漢城南方の湿地説	韓国国史編纂委員会 韓国史DB・史料注釈	https://db.history.go.kr/ancient/level.do?levelId=sg_024r_0030_0100	242年記事の注。固有地名か一般方位記述かも未確定。
 南沃沮	D	39.9	127.6	120000	朝鮮半島東北部・咸興周辺を代表点	韓国国史編纂委員会 韓国史DB・史料注釈	https://db.history.go.kr/ancient/level.do?levelId=sg_023r_0020_0620	南北沃沮の区別に基づく概略。東沃沮全域と同一とは断定しない。
