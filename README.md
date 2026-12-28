@@ -26,6 +26,8 @@ python -m http.server 8000 --directory dist
 - source.html：既存の正本（基礎資料）。加筆用Pythonモジュールと組み合わせて生成する。
 - additions.py / photo_audit.py / biography_audit.py / shirai_audit.py / goguryeo_stele.py：追加採録・校合の履歴。
 - new_records.json：移行後に追加する記事。new_records.pyが検査して所定の場所に載せる。
+- record_edits.json：移行した記事の見出し・出典・内容訳・注記などへの修正と理由。record_edits.pyが反映する。漢文原文は対象外。
+- tools/record.py：記事の追加・修正の下書き、検査、反映、仕上がりの確認。
 - chronology.py / indexes.py / people_full.py / people_poc.py：暦法・索引・人物の生成。
 - person_catalog.tsv / person_reading_review.json：人物正本・読み確認（321人全員確認済み。索引用の読み）。
 - assets/：既存CSS/JS・異体字辞書（GitHub Pages用のパス調整済み）と所有者指定のアイコン（favicon.ico、favicon-32.png、apple-touch-icon.png、icon-192.png）。
@@ -41,21 +43,8 @@ python -m http.server 8000 --directory dist
 - .github/workflows/：PR検証・公開承認・公開後検査・定期検査の実行候補。
 - dist/：生成される配信ファイル（Git管理対象外）。
 
-## 記事の追加
-new_records.jsonの一覧に1件ずつ加える。原文と出典は原典で確認したものだけを入れる。
-
-| 欄 | 内容 |
-| --- | --- |
-| id | 掲載場所に合わせた未使用のID。中国の年表はC、周辺諸族の年表はP、三国の年表はK-GOG-200-01の形、年代不詳はU、三国史記の補遺はK-U、その他の朝鮮史料はS |
-| place | annual（年表）／undated（年代不詳）／korean-supp（三国史記の補遺）／supp-other（その他の朝鮮史料） |
-| region | china／gog／silla／baekje／peoples |
-| year | 年表の記事だけに付ける。168～280の数値 |
-| date | 年代の確度。A～E |
-| span | 年代の説明。年表以外の記事では必須 |
-| title、source、url、original、translation、type | 見出し、出典、原典URL（https）、漢文原文、内容訳、史料の種別 |
-| note | 注記。任意 |
-
-三国の本紀の年表記事は、在位期間で参照している王の人物ページにも自動で載る。他の人物との関連付けはperson_catalog.tsvで行う。更新履歴はbuild.pyに書く。
+## 記事の追加と修正
+tools/record.pyで下書きを作り、検査してからデータに反映する。手順は[docs/記事の追加と修正.md](docs/記事の追加と修正.md)。原文と出典は原典で確認したものだけを入れる。
 
 ## 記事の削除・取り消し
 移行した405件は削除できない。追加した記事を取り消すと、公開処理は一度停止する。意図した削除であれば、所有者がActionsの「Publish Pages」で「Run workflow」を開き、停止時に表示された記事IDを「削除を認める記事ID」に入力して実行し、その後に公開を承認する。入力したIDと削除された記事が完全に一致しなければ公開されない。

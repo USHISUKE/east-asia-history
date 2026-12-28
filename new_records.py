@@ -11,16 +11,20 @@ def expected_id(r):
  """ID pattern for a record; existing naming is kept so that the ID shows where a record belongs."""
  if r['place']=='annual':return {'china':r'C\d{3,}','peoples':r'P\d{3,}'}.get(r['region'],rf"K-{r['region'].upper()}-{r['year']}-\d{{2}}")
  return {'undated':r'U\d{3,}','korean-supp':r'K-U\d{2,}','supp-other':r'S\d{3,}'}[r['place']]
-def check(r):
- name=r.get('id','(IDなし)')
+def problems(r):
+ """Return every problem in one record, so that a draft can be corrected in one pass."""
+ found=[]
  def need(ok,message):
-  if not ok:raise ValueError(f'new_records.json {name}: {message}')
+  if not ok:found.append(message)
+  return ok
  need(REQUIRED<=set(r),'必須欄がない '+str(sorted(REQUIRED-set(r))))
  need(set(r)<=REQUIRED|OPTIONAL,'不明な欄 '+str(sorted(set(r)-REQUIRED-OPTIONAL)))
- need(all(isinstance(r[k],str) and r[k].strip() for k in REQUIRED),'必須欄が空、または文字列でない')
+ need(all(isinstance(r[k],str) and r[k].strip() for k in REQUIRED&set(r)),'必須欄が空、または文字列でない')
  need(all(isinstance(r.get(k,''),str) for k in ('span','note')),'span・noteは文字列')
+ if found:return found
  need(r['place'] in ('annual','undated','korean-supp','supp-other'),'placeが不正')
  need(r['region'] in REGIONS,'regionが不正')
+ if found:return found
  need(r['date'] in tuple('ABCDE'),'date（年代の確度）はA～E')
  need(r['url'].startswith('https://'),'urlはhttps://で始める')
  if r['place']=='annual':need(type(r.get('year')) is int and 168<=r['year']<=280,'yearは168～280の数値')
@@ -28,7 +32,11 @@ def check(r):
   need('year' not in r,'年表以外の記事にyearは付けない')
   need(r.get('span','').strip(),'年表以外の記事にはspan（年代の説明）が必要')
  if r['place']=='korean-supp':need(r['region'] in ('gog','silla','baekje'),'三国史記の補遺のregionはgog・silla・baekje')
- need(re.fullmatch(expected_id(r),r['id']),'IDの形式が掲載場所と合わない')
+ if not found:need(re.fullmatch(expected_id(r),r['id']),'IDの形式が掲載場所と合わない')
+ return found
+def check(r):
+ found=problems(r)
+ if found:raise ValueError(f"new_records.json {r.get('id','(IDなし)')}: "+'／'.join(found))
 def apply_new_records(doc,records=None):
  records=json.loads(PATH.read_text(encoding='utf-8')) if records is None else records
  def get(i):return doc.xpath('//*[@id=$i]',i=i)[0]

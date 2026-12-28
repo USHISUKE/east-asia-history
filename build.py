@@ -13,6 +13,7 @@ from biography_audit import apply_biography_audit, HISTORY as BIO_HISTORY
 from shirai_audit import apply_shirai
 from goguryeo_stele import apply_stele
 from new_records import apply_new_records
+from record_edits import apply_edits
 from indexes import add_person_links, build_indexes
 from people_full import catalog
 from geography import create_data, attach, records_from_doc, search_entries
@@ -88,6 +89,7 @@ for a in doc.xpath('//article[@id]'):
     has_original=bool(a.xpath('.//*[@class="original"]'))
     assert len(a.xpath('./p[contains(concat(" ",normalize-space(@class)," ")," translation ")]'))==int(has_original),a.get('id')
 
+apply_edits(doc)
 def get(i):return doc.xpath('//*[@id=$i]',i=i)[0]
 def outer(e):return html.tostring(e,encoding='unicode',method='html',with_tail=False)
 def inner(e):return (escape(e.text or '')+''.join(html.tostring(c,encoding='unicode',method='html') for c in e))
