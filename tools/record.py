@@ -173,6 +173,7 @@ def preview(a):
  where={r['id']:r['url'] for r in json.loads((ROOT/'dist/geography-data.json').read_text(encoding='utf-8'))['articles']}
  for label,k in (('追加','added'),('変更','changed'),('削除','removed')):
   for i in d[k]:print(f' {label} {i}',base+where[i].lstrip('/').removeprefix('east-asia-history/') if i in where else '')
+ if now['files']!=old['files'] and now['files']['history.html']==old['files']['history.html']:print('注意: 公開される内容が変わるが、更新履歴（history.md）は公開中の版と同じ')
  if a.no_serve:return
  print(f'このPCのブラウザで見られる: {base}\n終わるときは Ctrl+C を押す。',flush=True)
  with http.server.ThreadingHTTPServer(('127.0.0.1',a.port),functools.partial(Preview,directory=str(ROOT/'dist'))) as s:

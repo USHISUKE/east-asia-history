@@ -60,3 +60,11 @@ ids=set(base)|{r['id'] for r in json.loads(PATH.read_text(encoding='utf-8'))}
 for where in [('annual','china',246),('annual','peoples',170),('annual','gog',246),('undated','china',None),('korean-supp','silla',None),('supp-other','gog',None)]:
  if next_id(*where) in ids:raise AssertionError('used ID suggested')
 print('PASS drafts, unused IDs')
+# Update history: the file itself, then malformed examples.
+import history
+history.render();ok='## 2026-12-28｜題\n- 甲[乙](/map.html)丙 & 丁\n'
+if history.render(ok)!='<h1>更新履歴</h1><section class="panel"><h2>2026年12月28日｜題</h2><ul><li>甲<a href="/map.html">乙</a>丙 &amp; 丁</li></ul></section>':raise AssertionError('history rendering')
+for label,text in [('later date below',ok+'## 2026-12-29｜題二\n- 甲\n'),('impossible date',ok.replace('12-28','13-28')),('duplicate entry',ok+ok),('no text','## 2026-12-28｜題\n'),('HTML',ok+'- <b>甲</b>\n'),('unsafe link',ok.replace('/map.html','javascript:x')),('broken link syntax',ok+'- [甲](/a b)\n'),('no heading','- 甲\n')]:
+ try:history.render(text)
+ except ValueError:print('PASS reject history:',label);continue
+ raise AssertionError('did not reject history: '+label)

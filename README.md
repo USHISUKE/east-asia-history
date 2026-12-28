@@ -27,6 +27,7 @@ python -m http.server 8000 --directory dist
 - additions.py / photo_audit.py / biography_audit.py / shirai_audit.py / goguryeo_stele.py：追加採録・校合の履歴。
 - new_records.json：移行後に追加する記事。new_records.pyが検査して所定の場所に載せる。
 - record_edits.json：移行した記事の見出し・出典・内容訳・注記などへの修正と理由。record_edits.pyが反映する。漢文原文は対象外。
+- history.md / history.py：更新履歴の文章と、それをページにする処理。書き方はdocs/記事の追加と修正.md。
 - tools/record.py：記事の追加・修正の下書き、検査、反映、仕上がりの確認。
 - chronology.py / indexes.py / people_full.py / people_poc.py：暦法・索引・人物の生成。
 - person_catalog.tsv / person_reading_review.json：人物正本・読み確認（321人全員確認済み。索引用の読み）。
@@ -40,7 +41,7 @@ python -m http.server 8000 --directory dist
 - baseline/records-preview.json：既存記事の検証用JSON。**移行第1段階では読み取り専用**。
 - tools/verify_release.py：信頼できるローカルマニフェストに基づく公開ファイル照合。
 - tools/backup.py：全履歴と公開中の版をGitHubの外に保存し、復元できるか確かめる。手順はdocs/バックアップと復元.md。
-- .github/workflows/：PR検証・公開承認・公開後検査・定期検査の実行候補。
+- .github/workflows/：PR検証・公開承認・公開後検査・定期検査。
 - dist/：生成される配信ファイル（Git管理対象外）。
 
 ## 記事の追加と修正
@@ -52,6 +53,6 @@ tools/record.pyで下書きを作り、検査してからデータに反映す�
 ## 運用
 人物読み確認用・記事一覧のCSVは公開用ビルドでは生成せず、公開リポジトリにも含めない。所有者の依頼時のみ、公開作業フォルダ外で個別に生成する。GitHub Pagesは閲覧用の静的サイトであり、公開された内容や公開リポジトリのソースの取得・再加工そのものを禁止する仕組みではない。
 
-所有者以外にリポジトリの変更権限を付けない。AIには原則GitHub認証情報を渡さず、ローカル作業ブランチの差分生成までを担当させ、所有者がpush、PR確認、merge、公開承認を行う。公開が完了するまで旧サイトを残す。運用開始後はGitHubを正本とし、二重更新しない。
+所有者以外にリポジトリの変更権限を付けない。AIはローカルの作業ブランチまでを担当し、認証情報を取得・表示しない。作業ブランチのpushは、所有者がその都度承認したときだけ行う。PRの作成・確認、merge、公開承認は所有者が行う。AI向けのルールはAGENTS.mdにまとめる。公開が完了するまで旧サイトを残す。運用開始後はGitHubを正本とし、二重更新しない。
 
 © USHISUKE（現Siteの表示を維持）。公開ソースの二次利用許諾・第三者データの利用条件は別途所有者が確認・決定する。
