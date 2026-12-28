@@ -54,10 +54,13 @@ if(searchForm){
     const responses=await Promise.all([fetch(sitePath('search-index.json')),fetch(sitePath('variants.json'))]);
     if(responses.some(r=>!r.ok))throw Error('load');
     [data,variants]=await Promise.all(responses.map(r=>r.json()));
-    indexed=data.map(r=>({exact:basic(r.title+' '+r.text),folded:fold(r.title+' '+r.text)}));
+    indexed=data.map(r=>({exact:basic(r.title+' '+r.text),folded:fold(r.title+' '+r.text),terms:r.terms||[]}));
    }
    if(current!==request)return;
-   const words=norm(query).split(/\s+/);matches=data.filter((r,i)=>words.every(w=>indexed[i][exact?'exact':'folded'].includes(w)));render();
+   const words=norm(query).split(/\s+/);const whole=norm(query);
+   // Person and place entries named by the query come first: 0 exact, 1 starts with it (two characters or more), 2 the rest in the usual order.
+   const rank=i=>{let best=2;for(const t of indexed[i].terms){const n=norm(t);if(n===whole)return 0;if(Array.from(whole).length>1&&n.startsWith(whole))best=1}return best};
+   matches=data.map((r,i)=>i).filter(i=>words.every(w=>indexed[i][exact?'exact':'folded'].includes(w))).map(i=>[rank(i),i]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).map(x=>data[x[1]]);render();
   }catch(err){if(current===request)status.textContent='史料データを読み込めませんでした。再度検索してください。'}
  }
  searchForm.addEventListener('submit',e=>{e.preventDefault();run()});

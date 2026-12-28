@@ -84,4 +84,12 @@ assert len([p for p in ps.values() if 'U027' in p['articleIds'] and p['type']=='
 assert len([p for p in ps.values() if 'U029' in p['articleIds'] and p['type']=='三韓の小国'])>=23
 metrics={'articles':len(records),'places':len(ps),'certainty':dict(Counter(p['certainty'] for p in ps.values())),'mapped':sum(bool(p['coord']) for p in ps.values()),'references':sum(len(p['articleIds']) for p in ps.values()),'article_years':len({r['year'] for r in records.values() if r['year']}),'mapped_years':len({r['year'] for r in records.values() if r['year'] and any(ps[p]['coord'] for p in by_record[r['id']])}),'html_pages':len(htmls),'mapped_articles':sum(any(ps[p]['coord'] for p in ids) for ids in by_record.values()),'linked_articles':len([i for i in records if by_record[i]])}
 print(json.dumps(metrics,ensure_ascii=False,indent=2))
+# Every place can be found from the site search and opens its own entry.
+found={}
+for row in json.loads((DIST/'search-index.json').read_text(encoding='utf8')):
+ if row['kind']=='地名索引':
+  q=parse_qs(urlsplit(row['url']).query);p=ps[q['place'][0]];found[p['id']]=row
+  assert urlsplit(row['url']).path==prefix+'map.html' and row['title']==p['name']+'｜地名索引' and p['name'] in row['text']
+  assert q['mode']==['all' if any(records[i]['year'] for i in p['articleIds']) else 'undated'],p['name']
+assert set(found)==set(ps)
 print('PASS geography links, IDs, source, coordinates, thresholds, tabs, CSP and CSV prohibition.')
