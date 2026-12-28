@@ -27,7 +27,7 @@ def extract(base):
    orig=a.xpath('.//*[@class="original"]')[0].text_content()
    people=[x.text_content() for x in a.xpath('.//*[contains(concat(" ",normalize-space(@class)," ")," person-related ")]//a')]
    notes='\n'.join(x.text_content() for x in a.xpath('./p[@class="note"]|./details[contains(@class,"date-detail")]'))
-   links=a.xpath('.//a[starts-with(@href,"/")]/@href')
+   links=a.xpath('.//a[starts-with(@href,"/") and not(ancestor::*[contains(concat(" ",normalize-space(@class)," ")," geo-related ") or contains(concat(" ",normalize-space(@class)," ")," article-map-row ")])]/@href')
    rows.append(dict(id=i,collection=coll,year=y[1] if y else '',date_text=date,certainty=a.get('data-date',''),region=group_id(a),title=title,description=jp(a),source=source(a),source_url=srclink[0] if srclink else '',original_text=orig,note=notes,people=json.dumps(people,ensure_ascii=False),related_urls=json.dumps(links,ensure_ascii=False),fixed_path='/'+rel+'#'+i,last_updated='',original_sha256=digest(orig)))
  return sorted(rows,key=lambda r:(r['collection'],r['year'],r['id']))
 def validate(rows,required_ids=(),previous_originals=None):

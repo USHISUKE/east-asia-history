@@ -1,0 +1,363 @@
+[
+  {
+    "id": "wandu",
+    "name": "丸都城",
+    "reading": "がんとじょう",
+    "aliases": "丸都・丸都山・丸都山城・환도산성",
+    "type": "都城・遺跡",
+    "certainty": "A",
+    "modern": "中国吉林省集安市・丸都山城遺跡",
+    "overview": "高句麗の都城跡。中国側・高句麗側の遠征記事と関連する。",
+    "note": "丸都山城の遺跡範囲（OpenStreetMap）の中心付近を表示。UNESCOの座標（北緯41度9分51.20秒、東経126度6分55.90秒）は広い登録範囲の代表点で城跡から約4km離れるため、位置には用いない。碑の正確な出土地や古代の城域を示すものではない。 紀功碑記事は地理的な関連参照であり、碑の出土地点を丸都山城のこの座標に同定しない。",
+    "sources": [
+      [
+        "OpenStreetMap 遺跡範囲（世界遺産登録番号1135-003）",
+        "https://www.openstreetmap.org/way/688549214"
+      ],
+      [
+        "ICOMOS評価書（UNESCO世界遺産1135、2004年）",
+        "https://whc.unesco.org/archive/advisory_body_evaluation/1135.pdf"
+      ],
+      [
+        "UNESCO・高句麗の都城と古墳群（座標表）",
+        "https://whc.unesco.org/en/list/1135/maps/"
+      ],
+      [
+        "UNESCO・高句麗の都城と古墳群（解説）",
+        "https://whc.unesco.org/en/list/1135/"
+      ]
+    ],
+    "coord": [
+      41.1467,
+      126.1628
+    ],
+    "radius": null,
+    "related": null
+  },
+  {
+    "id": "guonei",
+    "name": "国内城",
+    "reading": "こくないじょう",
+    "aliases": "國內城・国內城・Guonei City・국내성",
+    "type": "都城・遺跡",
+    "certainty": "A",
+    "modern": "中国吉林省集安市・国内城遺跡",
+    "overview": "丸都山城に近接する高句麗の都城跡。",
+    "note": "246年高句麗本紀の原注に不耐城を国内城とみる記述があるが、両者の同定を確定しない。国内城の遺跡範囲（OpenStreetMap）の中心付近を表示。ICOMOS評価書は国内城を現在の集安市街の中とする。UNESCOの座標は約2km北の市街の外を指すため、位置には用いない。",
+    "sources": [
+      [
+        "OpenStreetMap 遺跡範囲（世界遺産登録番号1135-002）",
+        "https://www.openstreetmap.org/way/500981495"
+      ],
+      [
+        "ICOMOS評価書（UNESCO世界遺産1135、2004年）",
+        "https://whc.unesco.org/archive/advisory_body_evaluation/1135.pdf"
+      ],
+      [
+        "UNESCO・高句麗の都城と古墳群（座標表）",
+        "https://whc.unesco.org/en/list/1135/maps/"
+      ],
+      [
+        "UNESCO・高句麗の都城と古墳群（解説）",
+        "https://whc.unesco.org/en/list/1135/"
+      ]
+    ],
+    "coord": [
+      41.1208,
+      126.1786
+    ],
+    "radius": null,
+    "related": null
+  },
+  {
+    "id": "xuantu",
+    "name": "玄菟郡",
+    "reading": "げんとぐん",
+    "aliases": "玄莬・玄菟・玄兔・현도군",
+    "type": "郡・行政地域",
+    "certainty": "D",
+    "modern": "遼東・渾河流域（現遼寧省撫順周辺）",
+    "overview": "魏の高句麗遠征に関連する郡。郡の所在地は時代によって移っている。",
+    "note": "渾河上流方面への移動を述べる地理研究を参照。地図の円は地域の目安であり、244～246年時点の郡治位置や行政境界を確定しない。",
+    "sources": [
+      [
+        "韓国民族文化大百科事典「玄菟郡」",
+        "https://encykorea.aks.ac.kr/Article/E0063309"
+      ]
+    ],
+    "coord": [
+      41.9,
+      124.0
+    ],
+    "radius": 60000,
+    "related": null
+  },
+  {
+    "id": "lelang",
+    "name": "楽浪郡",
+    "reading": "らくろうぐん",
+    "aliases": "樂浪・楽浪・乐浪・낙랑군",
+    "type": "郡・行政地域",
+    "certainty": "D",
+    "modern": "平壌・平安南道周辺から黄海道北部",
+    "overview": "魏の楽浪太守に関する記事、高句麗・百済との関係記事に登場する。",
+    "note": "一般的な比定地域を概略表示。円は郡の領域でも特定の地震・戦闘地点でもない。別の比定説の存在も百科事典に記される。",
+    "sources": [
+      [
+        "韓国民族文化大百科事典「楽浪郡」",
+        "https://encykorea.aks.ac.kr/Article/E0011576"
+      ]
+    ],
+    "coord": [
+      39.05,
+      125.8
+    ],
+    "radius": 55000,
+    "related": null
+  },
+  {
+    "id": "daifang",
+    "name": "帯方郡",
+    "reading": "たいほうぐん",
+    "aliases": "帶方・带方・帯方・대방군",
+    "type": "郡・行政地域",
+    "certainty": "B",
+    "modern": "黄海道・沙里院（鳳山）周辺",
+    "overview": "楽浪郡南部に置かれた中国の郡。濊・韓・倭との関係記事に現れる。",
+    "note": "鳳山の唐土城を郡治遺址とみる説を参考とし、沙里院周辺の概略位置を表示。郡治の厳密な座標ではない。百済本紀の東洋文庫版に「朔方」の異文があるため独断で統一しない。",
+    "sources": [
+      [
+        "韓国民族文化大百科事典「帯方郡」",
+        "https://encykorea.aks.ac.kr/Article/E0014398"
+      ]
+    ],
+    "coord": [
+      38.5,
+      125.8
+    ],
+    "radius": 35000,
+    "related": null
+  },
+  {
+    "id": "eastokjeo",
+    "name": "東沃沮",
+    "reading": "ひがしよくそ",
+    "aliases": "沃沮・東沃沮・옥저・동옥저",
+    "type": "居住地域",
+    "certainty": "D",
+    "modern": "咸興周辺・咸鏡南道東海岸",
+    "overview": "沃沮のうち咸興周辺を中心とする集団の地域。",
+    "note": "韓国民族文化大百科事典の地域説明に基づく概略表示。「南沃沮」との同一視は行わない。地域の境界は未確定。 単に「沃沮」と記す記事も関連参照に含むが、すべての沃沮記事が東沃沮を指すとは限らない。",
+    "sources": [
+      [
+        "韓国民族文化大百科事典「沃沮」",
+        "https://encykorea.aks.ac.kr/Article/E0038760"
+      ]
+    ],
+    "coord": [
+      39.9,
+      127.5
+    ],
+    "radius": 65000,
+    "related": null
+  },
+  {
+    "id": "northokjeo",
+    "name": "北沃沮",
+    "reading": "きたよくそ",
+    "aliases": "置溝婁・置構婁・置溝楼・치구루・북옥저",
+    "type": "居住地域",
+    "certainty": "D",
+    "modern": "豆満江流域",
+    "overview": "『三国志』東沃沮伝で置溝婁とも記される。",
+    "note": "豆満江流域の概略位置。買溝と関連づける説があるが、同名・同地点の確定ではない。円は流域全体や古代境界を表さない。",
+    "sources": [
+      [
+        "韓国民族文化大百科事典「沃沮」",
+        "https://encykorea.aks.ac.kr/Article/E0038760"
+      ],
+      [
+        "韓国民族文化大百科事典「買溝婁」",
+        "https://encykorea.aks.ac.kr/Article/E0017931"
+      ]
+    ],
+    "coord": [
+      42.6,
+      130.1
+    ],
+    "radius": 75000,
+    "related": null
+  },
+  {
+    "id": "silla-capital",
+    "name": "新羅の都",
+    "reading": "しらぎのみやこ",
+    "aliases": "慶州・경주・徐羅伐・斯盧",
+    "type": "都城・文脈参照",
+    "certainty": "B",
+    "modern": "韓国慶尚北道慶州市周辺",
+    "overview": "246年新羅本紀に「都」での地震が記される。",
+    "note": "慶州歴史地域の月城周辺を都の概略位置として表示。UNESCO登録地域は広い時期に及び、246年当時の都城域そのものではない。地震の震源も示さない。",
+    "sources": [
+      [
+        "UNESCO・慶州歴史地域（座標表）",
+        "https://whc.unesco.org/en/list/0976/maps/"
+      ],
+      [
+        "UNESCO・慶州歴史地域（登録資料）",
+        "https://whc.unesco.org/uploads/activities/documents/activity-21-20.pdf#page=115"
+      ]
+    ],
+    "coord": [
+      35.83,
+      129.22
+    ],
+    "radius": 10000,
+    "related": null
+  },
+  {
+    "id": "maegu",
+    "name": "買溝",
+    "reading": "ばいこう",
+    "aliases": "買溝婁・卖沟・置溝婁・매구루",
+    "type": "地名",
+    "certainty": "C",
+    "modern": "候補：豆満江流域",
+    "overview": "『三国志』毌丘儉伝に見える地名。北沃沮の別称との関連を指摘する研究がある。",
+    "note": "買溝と北沃沮を同じ一点に置くことは避け、候補地域「北沃沮」にリンクする。広開土王碑の味仇婁・賣句余との照合も研究上の課題。",
+    "sources": [
+      [
+        "韓国民族文化大百科事典「買溝婁」",
+        "https://encykorea.aks.ac.kr/Article/E0017931"
+      ]
+    ],
+    "coord": null,
+    "radius": null,
+    "related": "northokjeo"
+  },
+  {
+    "id": "bunai",
+    "name": "不耐城",
+    "reading": "ふたいじょう",
+    "aliases": "不耐・不耐城・불내성",
+    "type": "城郭・比定地",
+    "certainty": "C",
+    "modern": "候補：国内城（原注の一説）",
+    "overview": "中国側記事の紀功地点として現れる。",
+    "note": "高句麗本紀の原注は『括地志』による国内城説を掲げる。不耐侯の濊の地域と同一かも含め、候補地点は確定せず、国内城の項目を参照。",
+    "sources": [],
+    "coord": null,
+    "radius": null,
+    "related": "guonei"
+  },
+  {
+    "id": "madu",
+    "name": "馬頭柵",
+    "reading": "ばとうさく",
+    "aliases": "馬頭・馬頭柵・马头栅・마두책",
+    "type": "柵・地名",
+    "certainty": "E",
+    "modern": "未特定",
+    "overview": "245年新羅本紀と昔于老伝に登場する地名。",
+    "note": "同じ「馬頭」を含む馬頭城の地名だけで同定しない。この試作では位置未確定。",
+    "sources": [
+      [
+        "韓国民族文化大百科事典「馬頭城」（参考、馬頭柵の同定根拠ではない）",
+        "https://encykorea.aks.ac.kr/Article/E0017318"
+      ]
+    ],
+    "coord": null,
+    "radius": null,
+    "related": null
+  },
+  {
+    "id": "biryu",
+    "name": "沸流水",
+    "reading": "ふつりゅうすい",
+    "aliases": "沸流・沸流水・비류수",
+    "type": "河川",
+    "certainty": "E",
+    "modern": "未特定",
+    "overview": "高句麗・魏の対照記事に現れる河川。",
+    "note": "河川の比定説と史料の表記をさらに照合する必要があるため、特定の河川にプロットしない。",
+    "sources": [],
+    "coord": null,
+    "radius": null,
+    "related": null
+  },
+  {
+    "id": "liangkou",
+    "name": "梁口",
+    "reading": "りょうこう",
+    "aliases": "梁口・양구",
+    "type": "地名",
+    "certainty": "E",
+    "modern": "未特定",
+    "overview": "毌丘儉伝の地名。",
+    "note": "高句麗本紀の梁貊の谷と別表記である。史料の対応関係と地理的同一性は別途検討する。",
+    "sources": [],
+    "coord": null,
+    "radius": null,
+    "related": null
+  },
+  {
+    "id": "liangmo",
+    "name": "梁貊の谷",
+    "reading": "りょうばくこく",
+    "aliases": "梁貊・양맥",
+    "type": "地域・谷",
+    "certainty": "E",
+    "modern": "未特定",
+    "overview": "246年高句麗本紀に登場する。",
+    "note": "梁口との同定を確定しない。今後の地理比定課題。",
+    "sources": [],
+    "coord": null,
+    "radius": null,
+    "related": null
+  },
+  {
+    "id": "yalu-plain",
+    "name": "鴨淥原",
+    "reading": "おうりょくげん",
+    "aliases": "鴨淥・鴨緑・鴨淥原・압록",
+    "type": "地域",
+    "certainty": "E",
+    "modern": "鴨淥流域との関係は要検討",
+    "overview": "246年高句麗本紀に見える地名。",
+    "note": "鴨淥原を鴨緑江の任意の一点に置かない。本紀と列伝の食邑の記事にも異文がある。",
+    "sources": [],
+    "coord": null,
+    "radius": null,
+    "related": null
+  },
+  {
+    "id": "jukryeong",
+    "name": "竹嶺",
+    "reading": "ちくれい",
+    "aliases": "竹嶺・죽령",
+    "type": "峠・地名",
+    "certainty": "E",
+    "modern": "未特定",
+    "overview": "高句麗本紀と密友・紐由伝に登場する。",
+    "note": "同名の現代地名をそのまま比定地とするのは避ける。",
+    "sources": [],
+    "coord": null,
+    "radius": null,
+    "related": null
+  },
+  {
+    "id": "southokjeo",
+    "name": "南沃沮",
+    "reading": "みなみよくそ",
+    "aliases": "南沃沮・남옥저",
+    "type": "居住地域",
+    "certainty": "E",
+    "modern": "比定未確認",
+    "overview": "高句麗本紀・列伝に登場する。",
+    "note": "東沃沮との関係を別途検討。地図では未特定として登録。",
+    "sources": [],
+    "coord": null,
+    "radius": null,
+    "related": null
+  }
+]
