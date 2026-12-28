@@ -141,7 +141,7 @@
   {
     "id": "eastokjeo",
     "name": "東沃沮",
-    "reading": "とうよくそ",
+    "reading": "ひがしよくそ",
     "aliases": "沃沮・東沃沮・옥저・동옥저",
     "type": "居住地域",
     "certainty": "D",
@@ -164,7 +164,7 @@
   {
     "id": "northokjeo",
     "name": "北沃沮",
-    "reading": "ほくよくそ",
+    "reading": "きたよくそ",
     "aliases": "置溝婁・置構婁・置溝楼・치구루・북옥저",
     "type": "居住地域",
     "certainty": "D",
@@ -303,7 +303,7 @@
   {
     "id": "liangmo",
     "name": "梁貊の谷",
-    "reading": "りょうばくのたに",
+    "reading": "りょうばくこく",
     "aliases": "梁貊・양맥",
     "type": "地域・谷",
     "certainty": "E",
@@ -348,7 +348,7 @@
   {
     "id": "southokjeo",
     "name": "南沃沮",
-    "reading": "なんよくそ",
+    "reading": "みなみよくそ",
     "aliases": "南沃沮・남옥저",
     "type": "居住地域",
     "certainty": "E",

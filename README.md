@@ -30,7 +30,7 @@ python -m http.server 8000 --directory dist
 - person_catalog.tsv / person_reading_review.json：人物正本・読み確認（321人全員確認済み。索引用の読み）。
 - assets/：既存CSS/JS・異体字辞書（GitHub Pages用のパス調整済み）と所有者指定のアイコン（favicon.ico、favicon-32.png、apple-touch-icon.png、icon-192.png）。
 - assets/count.js：GoatCounter公式のアクセス計測プログラム（count.v5.js、ISC License、無改変）。サイトコードと公式ハッシュはtools/build_pages.pyで指定し、一致しなければ生成を止める。
-- geography.py / geography/：地図・地名索引の生成と正本。catalog.tsv（地名・異表記・種別）、locations.tsv（位置の区分・座標・典拠・留意点）、readings.tsv（索引用の暫定読み）、review.tsv（記事ごとの抽出の補正）、poc-locations.json（先行して調査した地名）、map-page.html（地図ページの本文）。
+- geography.py / geography/：地図・地名索引の生成と正本。catalog.tsv（地名・異表記・種別）、locations.tsv（位置の区分・座標・典拠・留意点）、readings.tsv（小国名などの索引用読み）、reading_review.json（所有者が確認した読み。一致しない読みは画面に「暫定」と出る）、review.tsv（記事ごとの抽出の補正）、poc-locations.json（先行して調査した地名）、map-page.html（地図ページの本文）。
 - assets/geography.js / geography.css / vendor/leaflet/：地図の画面と、サイト内に置いた地図プログラム（Leaflet）。背景地図はOpenStreetMapから読み込み、通信を許可するのはmap.htmlだけ。
 - tools/check_geography.py / check_map_logic.cjs：地名・リンク・座標・通信制限・画面処理の検査（buildの後に実行）。
 - tools/build_pages.py：既存生成器を呼び出し、URL・CSP・canonical・サイトマップ・ハッシュを生成し検査。

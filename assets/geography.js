@@ -134,7 +134,7 @@ function appendRefs(el,rs,limit=4){
 function renderDetail(){
  const el=$("detail");el.replaceChildren();const p=placeById.get(selected);
  if(!p){el.append(elem("h2","","地名を選択"),elem("p","","地図上の地点か地名索引を選ぶと、位置の典拠と関連記事を表示します。"));return}
- el.append(elem("div","reading",p.reading+"（索引用・暫定）"),elem("h2","",p.name),badge(p),elem("p","",p.overview),detailField("現代地理との対応",p.modern),detailField("史料上の異表記・関連表記",p.aliases),elem("p","note",p.note));
+ el.append(elem("div","reading",p.reading+(p.readingConfirmed?"（索引用）":"（索引用・暫定）")),elem("h2","",p.name),badge(p),elem("p","",p.overview),detailField("現代地理との対応",p.modern),detailField("史料上の異表記・関連表記",p.aliases),elem("p","note",p.note));
  const dl=elem("div","detail-links");if(p.related){const related=placeById.get(p.related);if(related)dl.append(button("関連候補："+related.name,"secondary",()=>focusPlace(p.related)))}
  if(!p.coord&&!p.related)dl.append(elem("span","reading","位置の比定・典拠の確定待ちのため地図には表示していません。"));
  if(dl.childNodes.length)el.append(dl);

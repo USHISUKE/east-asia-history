@@ -17,6 +17,7 @@ assert set(records)==set(manifest['records'])
 prefix=urlsplit(manifest['site_url']).path
 by_record=defaultdict(set)
 for p in ps.values():
+ assert not (p['readingConfirmed'] and '暫定表記' in p['note']),p['name']
  assert p['name'] and p['reading'] and p['aliases'] and p['certainty'] in 'ABCDE'
  assert bool(p['coord'])==(p['certainty'] in 'ABD'),p['name']
  assert p['sources'] or not p['coord'],p['name']

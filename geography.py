@@ -164,9 +164,13 @@ def create_data(records):
  used=defaultdict(list);recmap={r['id']:r for r in records}
  for rid,evidence in by_id.items():
   for n in evidence:used[n].append(rid)
- out=[]
+ out=[];confirmed=json.loads((GEO/'reading_review.json').read_text(encoding='utf8'))['places']
  for n,ids in used.items():
-  p=places[n]; p['articleIds']=ids;p['evidence']={i:by_id[i][n] for i in ids}
+  p=places[n]; p['articleIds']=ids
+  # A reading is confirmed only while it equals the one the owner reviewed.
+  p['readingConfirmed']=confirmed.get(p['id'])==[p['name'],p['reading']]
+  if p['readingConfirmed']:p['note']=re.sub(r' ?日本語読みは索引用の暫定表記。','',p['note']).strip()
+  p['evidence']={i:by_id[i][n] for i in ids}
   if not p['reading']:p['reading']=''
   # This does not imply the primary source identifies a modern location.
   if not p['sources']:p['overview']='収録記事に関係する名称（位置の追加調査対象）。'
