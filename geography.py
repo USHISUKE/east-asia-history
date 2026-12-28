@@ -180,6 +180,12 @@ def create_data(records):
  articles=[dict(id=r['id'],year=int(r['year']) if r['year'] else None,collection=r['collection'],group=r['region'],title=r['title'],summary=r['description'],source=r['source'],sourceUrl=r['source_url'],url=r['fixed_path'],date=r['date_text']) for r in records]
  return {'places':out,'articles':articles},by_id
 
+def search_entries(data):
+ from indexes import index_terms
+ level={'A':'遺跡位置','B':'概略・有力説','C':'異説・候補','D':'地域の目安','E':'未確定'}
+ dated={r['id'] for r in data['articles'] if r['year']}
+ return [dict(url='/map.html?mode='+('all' if dated.intersection(p['articleIds']) else 'undated')+'&place='+p['id'],title=p['name']+'｜地名索引',
+  text=' '.join([p['name'],p['reading'],p['aliases'],p['type'],level[p['certainty']],p['modern'],p['note']]),kind='地名索引',terms=index_terms(p['name'],p['reading'],p['aliases'])) for p in data['places']]
 def attach(doc,where,data):
  idmap={r['id']:r for r in data['articles']};lookup=defaultdict(list)
  for p in data['places']:

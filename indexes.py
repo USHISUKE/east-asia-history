@@ -88,6 +88,9 @@ def add_person_links(doc,PERSONS):
             a.append(fragment('<div class="person-related"><span>関連人物</span> '+link_html+'</div>'))
     return len(back),sum(map(len,back.values()))
 
+def index_terms(name,*groups):
+    """Names, aliases and readings that put an index entry at the top of the search results."""
+    return list(dict.fromkeys(t.strip() for g in (name,*groups) for t in re.split(r'[・／/、，,；;｜|\s]+',g or '') if t.strip()))
 def build_indexes(doc,where,save,search,PERSONS):
     arts=doc.xpath('//article[@id][.//*[@class="original"]]')
     assert all(a.get('id') in where for a in arts),[a.get('id') for a in arts if a.get('id') not in where]
@@ -175,5 +178,5 @@ def build_indexes(doc,where,save,search,PERSONS):
         body+='</div></section><p class="note">本サイト収録記事の範囲内での整理。関連記事には本人の直接事績だけでなく、治世・系譜・比較の記録も含む。リンク先の漢文原文・日本語内容訳・注記を参照してください。</p><a class="button secondary" href="/people.html">人物索引へ</a>'
         url=f'/person/{p["slug"]}.html'
         save(url,name+'｜人物索引',body,'/people.html')
-        search.append({'url':url,'title':name+'｜人物索引','text':' '.join([name,p['reading'],p['aliases'],p['role'],p['period'],p['overview'],p['details']]),'kind':'人物索引'})
+        search.append({'url':url,'title':name+'｜人物索引','text':' '.join([name,p['reading'],p['aliases'],p['role'],p['period'],p['overview'],p['details']]),'kind':'人物索引','terms':index_terms(name,p['reading'],p['aliases'])})
     return {'source_index_counts':counts,'topic_counts':topic_counts,'persons':len(PERSONS),'person_events':sum(len(p['events']) for p in PERSONS)}

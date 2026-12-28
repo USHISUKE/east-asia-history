@@ -37,6 +37,7 @@ python -m http.server 8000 --directory dist
 - baseline/records.json：v12の405件の照合基準。勝手に上書きしない。
 - baseline/records-preview.json：既存記事の検証用JSON。**移行第1段階では読み取り専用**。
 - tools/verify_release.py：信頼できるローカルマニフェストに基づく公開ファイル照合。
+- tools/backup.py：全履歴と公開中の版をGitHubの外に保存し、復元できるか確かめる。手順はdocs/バックアップと復元.md。
 - .github/workflows/：PR検証・公開承認・公開後検査・定期検査の実行候補。
 - dist/：生成される配信ファイル（Git管理対象外）。
 
