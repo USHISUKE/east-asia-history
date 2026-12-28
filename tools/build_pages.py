@@ -4,6 +4,7 @@ from urllib.parse import urlsplit,urljoin,unquote
 from lxml import html,etree
 import argparse, base64, hashlib,json,os,re,shutil,subprocess,sys
 from records import ROOT,extract,validate
+from record_edits import expected_values
 DIST=ROOT/'dist'
 POLICY="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' {goatcounter}; object-src 'none'; base-uri 'none'; form-action 'self'; font-src 'self'"
 # GoatCounter access counting. Only this one endpoint is opened in the CSP; the script itself is self-hosted.
@@ -49,7 +50,7 @@ def build(url,sha,strict):
    b=baseline.get(r['id'])
    if b is None:print('added since migration:',r['id']);continue
    for k in ('fixed_path','description','source'):
-    if b[k]!=r[k]:raise ValueError(f'migration: {r["id"]} {k} differs')
+    if r[k] not in expected_values(r['id'],k,b[k]):raise ValueError(f'migration: {r["id"]} {k} differs')
  print('validated records:',dict(counts),len(rows))
  if any(p.is_file() and p.suffix.lower()=='.csv' for p in DIST.rglob('*')):raise ValueError('CSV files must not be published')
  # Adapt only local navigational references/metadata; do not rewrite quoted content.

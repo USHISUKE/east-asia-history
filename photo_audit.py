@@ -148,7 +148,6 @@ REVISIONS = [
  ('K-BAEKJE-262-01',[('盗品の3倍を徴し','不正に得た財物の3倍を徴し')],'法制用語','307','贓は窃盗品のみでなく不正取得財物を含む。終身禁錮は現代の自由刑と同一と断定しない。'),
 ]
 
-PHOTO_HISTORY = '''<section class="panel"><h2>2026年12月26日｜東洋文庫版との記事照合</h2><p>提供写真の三国本紀を168～280年の年表と記事単位で照合。国別照合一覧、訳語・人名・官職の修正、異文・解釈差を記録。既存の漢文原文と年次配置は保持。</p><p><a href="/audit.html#photo-audit">東洋文庫版との照合結果</a></p></section>'''
 
 def apply_photo_audit(doc):
     from collections import defaultdict
