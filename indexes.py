@@ -118,7 +118,7 @@ def build_indexes(doc,where,save,search,PERSONS):
         return body
     # Primary placement follows the five columns; Chinese-side undated items are in China.
     descriptions={'china':'中国側史料・中国側の年代不詳記事（周辺諸族・諸国に関する別掲も含む）','gog':'高句麗本紀・高句麗関係の列伝・雑志・補遺・金石文','silla':'新羅本紀・新羅関係の列伝・雑志・補遺および三国遺事','baekje':'百済本紀・百済関係の雑志・補遺','peoples':'周辺列の年次記事と8主題の関連史料'}
-    hub=f'<h1>史料索引</h1><p class="lead">原文収録{len(arts)}単位への入口。分野を選び、書名・巻または主題から探せます。</p><div class="index-home">'
+    hub=f'<h1>史料索引</h1><p class="lead">収録した原文への入口です。分野を選び、書名・巻または主題から探せます。</p><div class="index-home">'
     for g,n in GROUPS:
         text=descriptions[g]
         count=f'{counts[g]}件'+('＋関連史料' if g=='peoples' else '')
@@ -156,7 +156,7 @@ def build_indexes(doc,where,save,search,PERSONS):
     save('peoples.html','周辺諸族・諸国の史料索引',topicbody,'/source-index.html')
     # Full person catalogue, with an independent compact name/reading filter.
     all_people=sorted(PERSONS,key=sort_person)
-    peoplebody=f'<h1>人物索引</h1><p class="lead">{len(all_people)}人物項目。日本語の読み順。複数の読みは先頭の読みで配列し、いずれの読みでも絞り込めます。</p><div class="controls"><button type="button" class="secondary" data-people-layout aria-pressed="false">五列表示</button><label for="people-q" class="visually-hidden">人物名・読みで絞り込み</label><input id="people-q" class="people-q" type="search" placeholder="人物名・よみ" autocomplete="off"><label class="people-scope"><input type="checkbox" id="people-context" checked> 系譜・時代外の参考人物も表示</label></div><p id="people-count" class="people-count" aria-live="polite"></p><div class="people-grid" data-people-grid>'
+    peoplebody=f'<h1>人物索引</h1><p class="lead">収録した史料に現れる人物を、日本語の読み順に並べています。複数の読みがある人物は先頭の読みで配列し、いずれの読みでも絞り込めます。</p><div class="controls"><button type="button" class="secondary" data-people-layout aria-pressed="false">五列表示</button><label for="people-q" class="visually-hidden">人物名・読みで絞り込み</label><input id="people-q" class="people-q" type="search" placeholder="人物名・よみ" autocomplete="off"><label class="people-scope"><input type="checkbox" id="people-context" checked> 系譜・時代外の参考人物も表示</label></div><p id="people-count" class="people-count" aria-live="polite"></p><div class="people-grid" data-people-grid>'
     peoplebody=peoplebody.replace('<div class="people-grid" data-people-grid>', '<nav class="index-nav" aria-label="人物の分野">'+''.join(f'<a href="#people-{g}">{escape(n)}</a>' for g,n in GROUPS)+'</nav><div class="people-grid" data-people-grid>')
     for g,n in GROUPS:
         group_people=[p for p in all_people if p['group']==g]

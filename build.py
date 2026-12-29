@@ -207,7 +207,7 @@ save('index.html','年一覧',body)
 cat_names={'A':'年明記','B':'年代幅・在位期間等','C':'先行研究による比定','D':'地誌・制度・風俗','E':'年代不明・範囲不確実'}
 navcat='<div class="catlist">'+''.join(f'<a href="/undated-{c.lower()}-1.html"><span class="date-tag date-{c}">{c}</span><span><b>{cat_names[c]}</b><small>{len(a)}件</small></span></a>' for c,a in cats.items() if a)+'</div>'
 p=get('undated').xpath('./p')[0]
-save('undated.html','中国・周辺の年代不詳記事',f'<h1>中国・周辺諸族・諸国：年代幅・年未詳等</h1><p class="lead">{escape(ctext(p))}</p><p>{len(units)}件の史料を年代分類ごとに分けて表示します。</p>{navcat}{legend}', '/undated.html')
+save('undated.html','中国・周辺の年代不詳記事',f'<h1>中国・周辺諸族・諸国：年代幅・年未詳等</h1><p class="lead">{escape(ctext(p))}</p><p>史料を年代分類ごとに分けて表示します。</p>{navcat}{legend}', '/undated.html')
 for c,items in cats.items():
  if not items:continue
  np=(len(items)+7)//8
